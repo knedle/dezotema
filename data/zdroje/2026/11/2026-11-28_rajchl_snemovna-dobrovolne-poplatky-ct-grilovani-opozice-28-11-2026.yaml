@@ -1,0 +1,97 @@
+zdroj:
+  id: 2026-11-28_rajchl_snemovna-dobrovolne-poplatky-ct-grilovani-opozice-28-11-2026
+  mluvci: rajchl
+  kanal: Jindřich Rajchl
+  titul: 'Moc rád griluju… opozici si rád propékám až na well-done (sestřih ze Sněmovny)'
+  datum: 2026-11-28
+  url: https://www.facebook.com/100063460865205/videos/1455908253332089
+  prepis: prepisy/done/2026-11-28_Jindřich-Rajchl_201K-views-16K-reactions-Moc-rád-griluju-Steaky-si-ne.txt
+  delka: "00:10:23"
+  rezim: standard
+  poznamka: Sestřih Rajchlových faktických poznámek ve Sněmovně (debata ke služebnímu zákonu odbočila
+    k ČT) proti Jurečkovi, Pirátům a dalším opozičním poslancům. Repliky opozičních poslanců (srovnání
+    s pojištěním, ČT/ČRo jako krizová infrastruktura, „extremistický slovník“) jen jako kontext. Zpracována
+    všechna 4 témata; stochastický teror nezazněl.
+vyroky:
+- id: rajchl-2026-11-28-01
+  typ: postoj
+  temata:
+  - media-propaganda
+  podtema: Česká televize a mainstreamová média
+  nadpis: 'Dobrovolné poplatky = ČT bez politické kontroly; zvýšení poplatků za Fialovy vlády bylo „kontrolou“
+    (Rajchl, 28. 11. 2026)'
+  text: |-
+    Ve Sněmovně opakuje návrh dobrovolných koncesionářských poplatků „v libovolné výši“ — ať ČT klidně
+    má rozpočet 30–50 mld. ročně, ale jen od těch, kdo platit chtějí. Odmítá výtku opozice, že chce ČT
+    dostat pod kontrolu: povinné poplatky i státní rozpočet může Sněmovna zvýšit či snížit, dobrovolné
+    ne — politici tím ztratí „absolutně jakoukoliv kontrolu“ a ČT bude muset bojovat o diváka. Nově
+    argumentuje, že kontrolou ČT bylo naopak zvýšení poplatků za Fialovy vlády půl roku před volbami,
+    které nebylo ve vládním prohlášení ani v předvolebních slibech.
+  citace:
+  - text: V momentě, kdy ty poplatky budou dobrovolné, na dobrovolné bázi, v libovolné výši, ztrácíme
+      absolutně jakoukoliv kontrolu nad veřejnoprávními médii.
+    cas: "09:54"
+  - text: Když tam uvidím Markétu Dobiášovou v investigativě a nikoli pana Moláčka, budu první.
+    cas: "01:38"
+  osoby:
+  - {osoba: petr-fiala, vztah: negativni, kontext: 'Jeho vláda podle Rajchla zvýšila poplatky půl roku před volbami v rozporu se sliby — „to je přece také kontrola ČT“'}
+  - {osoba: marketa-dobijasova, vztah: pozitivni, kontext: 'Uvedena jako investigativní novinářka, za kterou by si ČT rád zaplatil'}
+  - {osoba: jan-molacek, vztah: negativni, kontext: 'Uveden jako protiklad obsahu, za který platit nechce'}
+  vazby:
+  - {na: rajchl-2026-04-19-02, typ: posun}
+- id: rajchl-2026-11-28-02
+  typ: postoj
+  temata:
+  - media-propaganda
+  - suverenita-eu
+  podtema: Česká televize a mainstreamová média
+  nadpis: ČT vysílá „eurounijní prokyjevskou propagandu“ a uráží vlastní plátce; stávka porušila etický
+    kodex (Rajchl, 28. 11. 2026)
+  text: |-
+    Tvrdí, že ČT vysílá jen pro voliče opozice, kteří „rádi poslouchají eurounijní prokyjevskou
+    propagandu“, a lidé, kteří ji odmítají, ji nemají být nuceni platit — tím spíš, že je v ní
+    označuje za „dezoláty“ a uráží. Stávkou, kterou opozice podporovala, podle něj ČT porušila čl. 23.4
+    vlastního etického kodexu (zákaz zneužívat vysílání k prosazování institucionálních zájmů).
+  citace:
+  - text: Proč oni mají platit za to, že tam v České televizi o nich mluví jako o dezolátech a podobné
+      věci, podobné urážky?
+    cas: "04:28"
+  - text: Chci si zaplatit za službu, která mě bude nějakým způsobem obohacovat, a ne která mě bude pomlouvat
+      a urážet.
+    cas: "10:17"
+  osoby:
+  - {osoba: marian-jurecka, vztah: negativni, kontext: 'Zesměšněn citátem z Cimrmana o „neschopnosti myšlenku udržet a neschopnosti myšlenku opustit“, když debatu odvedl od služebního zákona k ČT'}
+- id: rajchl-2026-11-28-03
+  typ: postoj
+  temata:
+  - media-propaganda
+  podtema: Česká televize a mainstreamová média
+  nadpis: Poplatek za ČT nelze srovnávat s pojištěním; přirovnání k platbě za odpad je „trefné“ (Rajchl,
+    28. 11. 2026)
+  text: |-
+    Na námitku opozice, že by stejnou logikou šlo zrušit povinné zdravotní či sociální pojištění,
+    odpovídá, že srovnávat platbu do pojistného systému s platbou za službu „kulhá na obě nohy“ —
+    odmítá nutit občany platit za službu, kterou nevyužívají. Přirovnání platby za ČT k platbě za odpad
+    (připisuje ho koaličnímu kolegovi Němcovi) označil za „docela trefné“; když mu opozice vytkla
+    extremistický slovník a přirovnání ČT k odpadu, odkázal na kolegu a přirovnání znovu obhájil.
+  citace:
+  - text: Mimochodem musím přiznat, že přirovnat platbu za Českou televizi k platbě za odpad je docela
+      trefné.
+    cas: "03:47"
+- id: rajchl-2026-11-28-04
+  typ: tvrzeni
+  temata:
+  - media-propaganda
+  podtema: Česká televize a mainstreamová média
+  nadpis: Při povodních bylo zpravodajství Primy a Novy kvalitnější než ČT (Rajchl, 28. 11. 2026)
+  text: |-
+    Zesměšňuje argument Pirátů, že ČT a ČRo jsou kritickou informační infrastrukturou při povodních
+    a dalších katastrofách („když bude blackout, koho si pustíme — Českou televizi“). Sám se při povodních
+    díval na Primu a Novu, jejichž zpravodajství bylo podle něj kvalitnější. U Pirátů si prý „zvykl, že
+    už to příliš nemá smysl“.
+  citace:
+  - text: Já teda, když byly povodně, tak jsem se díval na Primu, na Novu. Myslím, že to zpravodajství
+      bylo stejně kvalitnější.
+    cas: "08:36"
+  osoby:
+  - {osoba: pirati, vztah: negativni, kontext: 'Jejich argument o ČT jako krizové infrastruktuře zesměšněn'}
