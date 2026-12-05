@@ -1,0 +1,280 @@
+zdroj:
+  id: 2026-12-01_zitko_uterni-vakcina-informaci-1-12-2026-19-52
+  mluvci: zitko
+  kanal: Československo TV2 (jana peterkova official 3)
+  titul: Úterní vakcína informací
+  datum: 2026-12-01
+  cas: "19:52"
+  url: https://m.facebook.com/watch/?v=1872997430713939&_rdr
+  prepis: prepisy/done/2026-12-02_Československo-TV2_22-reactions-14-comments-jana-peterkova-official-3.txt
+  delka: "01:17:10"
+  rezim: standard
+  poznamka: Vysílání 1. 12. v 19:52 (soubor 2. 12. = datum stažení). Jde o komentované procházení příspěvků.
+    Čtené cizí texty (slovenský dokument o rodném listu a CUSIP, Jana Jílková o Q-phonu, executive orders o IRS
+    a Fedu) zapsány jen tam, kde je Zítko přejímá. Zpracováno podle vlastního uvážení, převážně opakování.
+    Vynechány reklama BEWIT, nejasná zmínka o „levé z 24. září“ a osobní postřehy. Hraniční stoch. teror zapsán
+    u souhlasu s „exekucí“ Fauciho a „popravami“ Vance, Obamy a Clintonových. Výzvy postavit před tribunál
+    „všechny spolupachatele“ a ty, „kdo ukradli volby“ (bez jmen), a „banda placených kreténů“ nezapsány.
+    Rozbor pomocným agentem.
+vyroky:
+- id: zitko-2026-12-01-01
+  typ: predikce
+  temata:
+  - konspirace-deep-state-qanon
+  nadpis: Zítko — „končí to 18. 12.“, do té doby všichni uvidí, „co se spustí za jízdu“; na Vánoce se svět dozví
+    pravdu (1. 12. 2026)
+  text: Trump podle něj podepsal dva klíčové dokumenty a odpočítávají se „dny odplaty, vendety“. Lhůta k obvinění
+    těch, kdo „ukradli americké volby“ v letech 2020 i 2026, vyprší 18. 12. a na Vánoce se svět dozví pravdu.
+  citace:
+  - text: Tiktak, odpočítávají se dny odplaty, vendety, protože končí to 18. 12. A do té doby to určitě všichni uvidíte,
+      co se spustí za jízdu.
+    cas: "01:41"
+  - text: Na Vánoce se už svět dozví pravdu, protože 18. vyprší lhůta pro napadnutí podvodu s volbami ukradenými
+      v Americe.
+    cas: "53:55"
+  osoby:
+  - {osoba: donald-trump, vztah: pozitivni, kontext: 'Podepsal „klíčové dokumenty“, vede odplatu'}
+  vazby:
+  - {na: zitko-2026-11-13-06, typ: opakovani}
+  - {na: zitko-2026-11-28-08, typ: opakovani}
+  predikce:
+    horizont: 18. 12. 2026; Vánoce 2026
+    horizont_do: 2026-12-18
+    stav: ceka
+- id: zitko-2026-12-01-02
+  typ: tvrzeni
+  temata:
+  - konspirace
+  nadpis: Rodný list jako dluhový nástroj s číslem CUSIP; „záruka za dluh jste vy“ (Zítko, 1. 12. 2026)
+  text: |-
+    Přejímá slovenský text, podle něhož je rodný list obchodovatelný dluhopis a zotročuje člověka v korporátním
+    systému. Sám dodává, že rodné listy ze 70. let uváděly neexistující státní útvary, aby člověk „podle toho
+    dokladu ani nežil“. Úvěry se podle něj splácejí dvakrát, jednou už z kolaterálního účtu. Cena rodného listu
+    se má pohybovat v „desítkách i stovkách milionů dolarů“.
+  citace:
+  - text: Protože záruka za dluh jste vy.
+    cas: "07:38"
+  vazby:
+  - {na: zitko-2026-11-23-04, typ: posun}
+- id: zitko-2026-12-01-03
+  typ: tvrzeni
+  temata:
+  - konspirace-ceskoslovensko
+  nadpis: ČR a SR nejsou nástupnické státy, ale „veřejné korporace“; rozdělení prosadila City of London, poslanci
+    dostali miliony a vykradly se biliony (Zítko, 1. 12. 2026)
+  text: |-
+    Opakuje, že Česko a Slovensko nejsou nástupnické státy, ale „nově založené veřejné korporace“, a vlastizrada
+    z roku 1993 je nepromlčitelná. Zahraniční tlak na rozdělení podle něj vycházel hlavně z City of London. Klaus
+    a Mečiar ho provedli a poslanci za miliony dolarů umožnili „vykrást biliony“.
+  citace:
+  - text: Nejsou v žádném případě nástupnickými státy, ale pouze nově založenými veřejnými korporacemi.
+    cas: "42:31"
+  - text: Pokud rozdáte miliony dolarů jednotlivým poslancům, tak vykradete biliony korun.
+    cas: "50:01"
+  osoby:
+  - {osoba: vaclav-klaus, vztah: negativni, kontext: 'Spolu s Mečiarem rozdělil ČSR'}
+  - {osoba: vladimir-meciar, vztah: negativni, kontext: 'Spolu s Klausem rozdělil ČSR'}
+  - {osoba: vaclav-havel, vztah: negativni, kontext: 'Spojován s Lucernou a Barrandovem'}
+  vazby:
+  - {na: zitko-2026-11-29-16, typ: opakovani}
+  - {na: zitko-2026-11-25-14, typ: opakovani}
+- id: zitko-2026-12-01-04
+  typ: postoj
+  temata:
+  - konspirace-ceskoslovensko
+  - benesovy-dekrety
+  nadpis: Reparace 29 bilionů jsou „neoddiskutovatelné“, nárok má jen ČSR; Konečná „neumí počítat složený úrok“
+    (Zítko, 1. 12. 2026)
+  text: Válečné reparace z pařížské dohody z roku 1945 jsou podle něj stále platné a pohledávka „právního státu“
+    ČSR činí 29 bilionů Kč. Kateřinu Konečnou kritizuje za nižší částku 20 bilionů, protože „komunisti neuměli
+    počítat složený úrok“. Německo mělo podle něj zájem „prolamovat Benešovy dekrety“, aby se platbě vyhnulo.
+  citace:
+  - text: Tento dluh je neoddiskutovatelný, válečné reparace Československa jsou stále platné.
+    cas: "48:07"
+  osoby:
+  - {osoba: katerina-konecna, vztah: negativni, kontext: 'Uvádí jen 20 bilionů, „neumí počítat složený úrok“'}
+  vazby:
+  - {na: zitko-2026-11-22-45, typ: opakovani}
+- id: zitko-2026-12-01-05
+  typ: tvrzeni
+  temata:
+  - fara-neziskovky
+  - konspirace-deep-state-qanon
+  nadpis: USAID a Červený kříž kšeftovaly s krví i s lidmi; děti z konfliktů pro orgány a adrenochrom (Zítko, 1. 12. 2026)
+  text: K Muskovým výrokům o USAID opakuje, že tato agentura financovala terorismus i „bandu placených kreténů“
+    v diskusích. Děti z válečných konfliktů se podle něj stávaly zdrojem obchodu s orgány a výroby adrenochromu.
+    Nově obviňuje Červený kříž, že „kšeftoval s krví i s lidmi“.
+  citace:
+  - text: Ty děti … se právě stávaly zdrojem obchodování s lidmi, s lidskými orgány i staly se zdrojem výroby adrenochromu.
+    cas: "20:23"
+  vazby:
+  - {na: zitko-2026-11-27-10, typ: opakovani}
+  - {na: zitko-2026-11-27-08, typ: opakovani}
+- id: zitko-2026-12-01-06
+  typ: tvrzeni
+  temata:
+  - covid-vakciny
+  nadpis: Covid jako nemoc z ozáření z 5G; Bergamo 2019 po 300 tisících vakcín proti chřipce; zabíjel Remdesivir
+    (Zítko, 1. 12. 2026)
+  text: Opakuje, že covid měl „všechny znaky nemoci z ozáření“ z 5G a chemtrails. V Bergamu podle něj v roce 2019
+    předcházelo vlně 300 tisíc vakcín proti chřipce a lidé umírali na léčebný protokol (Remdesivir, midazolam,
+    ventilátory). Remdesivir propagoval Fauci.
+  citace:
+  - text: COVID-19 byly všechny znaky nemoci z ozáření.
+    cas: "31:52"
+  osoby:
+  - {osoba: anthony-fauci, vztah: negativni, kontext: 'Propagoval Remdesivir'}
+  vazby:
+  - {na: zitko-2026-11-29-18, typ: opakovani}
+  - {na: zitko-2026-11-27-17, typ: opakovani}
+- id: zitko-2026-12-01-07
+  typ: tvrzeni
+  temata:
+  - covid-vakciny
+  - konspirace-ceskoslovensko
+  nadpis: Německý rozsudek o odpovědnosti státu za očkování dokazuje, že „korporace Česko a Slovensko“ nesou odpovědnost
+    za zabíjení (Zítko, 1. 12. 2026)
+  text: Německé soudní rozhodnutí o odpovědnosti státu za škody po očkování vykládá jako judikaturu, podle níž
+    nese plnou odpovědnost i „korporace Česko a Slovensko“, a to za „zabití i mrzačení lidí biologickou zbraní
+    hromadného ničení“. Spolupachatelé mají stanout před vojenským tribunálem.
+  citace:
+  - text: Korporace Česko a Slovensko nesou plnou zodpovědnost za zabití i mrzačení lidí biologickou zbraní hromadného
+      ničení.
+    cas: "52:23"
+  vazby:
+  - {na: zitko-2026-11-27-21, typ: posun}
+- id: zitko-2026-12-01-08
+  typ: postoj
+  temata:
+  - media-propaganda
+  nadpis: ČT má vracet „podvodně vylákané“ poplatky, dostala 4,2 mil. USD od Bidenovy administrativy (Zítko, 1. 12. 2026)
+  text: Opakuje, že ČT od 12. 3. 2020 porušuje zákon, dostala 4,2 mil. dolarů za pozitivní informování o injekcích
+    a má lidem vracet poplatky.
+  citace:
+  - text: Měli by lidem vracet koncesionářské poplatky, takhle podvodně vylákaný.
+    cas: "27:00"
+  vazby:
+  - {na: zitko-2026-11-27-31, typ: opakovani}
+- id: zitko-2026-12-01-09
+  typ: tvrzeni
+  temata:
+  - konspirace-deep-state-qanon
+  nadpis: Trumpovy dekrety zrušily IRS a otevřely platební systém Fedu; od půlnoci má každý „kvantový záznam“ navázaný
+    na rodný list (Zítko, 1. 12. 2026)
+  text: |-
+    Za „nejdůležitější zprávu z dnešního rána“ označuje čtený text o dvou executive orders. IRS má být „navždy
+    zablokovaný“, platební systém Fedu otevřen a QFS má od 8. 5. běžet testovací pro 209 zemí. Od půlnoci má
+    každý občan dostávat kvantový záznam spojený s rodným listem a systém je „z 94 % připraven“. Banky, které
+    nesplní Tier 4B a ISO 20022, budou „padat jako hrušky“. Inflace je „inflační past“ (od roku 1953 8 720krát
+    víc korun) a každá platba úroků byla „kradení“.
+  citace:
+  - text: Tohleto je úder pěkně vedenej bez rukavic spodkovou přímo na držku.
+    cas: "01:04:45"
+  - text: Od půlnoci každému občanovi je přidělován kvantový záznam spojený s jeho rodným listem.
+    cas: "01:05:43"
+  osoby:
+  - {osoba: donald-trump, vztah: pozitivni, kontext: 'Dekrety údajně zrušil IRS'}
+  vazby:
+  - {na: zitko-2026-11-29-11, typ: posun}
+  - {na: zitko-2026-11-22-11, typ: posun}
+- id: zitko-2026-12-01-10
+  typ: predikce
+  temata:
+  - konspirace-deep-state-qanon
+  nadpis: Zítko — čeká se jen na signál EBS ke startu QFS; Trump živě otevře Fort Knox; „budete mít tři věci“, MedBeds
+    u nás příští rok (1. 12. 2026)
+  text: Ostrý start kvantového finančního systému podle něj čeká jen na „výstřel a signál“, kterým bude spuštění EBS.
+    Trump má v přímém přenosu otevřít Fort Knox a zlato za 43 bilionů dolarů „bude vráceno lidem“. Každý dostane
+    kvantový telefon, kvantový účet krytý zlatem a přístup do MedBed center, která armáda „příští rok“ zpřístupní
+    i u nás.
+  citace:
+  - text: Čeká se pouze na výstřel a na signál, ten signál je, že se spustí EBS, aby se mohl spustit ostrý start kvantového
+      finančního systému.
+    cas: "01:10:19"
+  - text: Budete mít tři věci, kvantový telefon, kvantový účet v kvantovým bankovnictví krytý zlatem a přístup do MedBeds
+      center.
+    cas: "01:09:05"
+  vazby:
+  - {na: zitko-2026-11-09-06, typ: posun}
+  - {na: zitko-2026-11-23-05, typ: opakovani}
+  predikce:
+    horizont: neurčeno (EBS a QFS); MedBeds u nás „příští rok“ (2027)
+    stav: ceka
+- id: zitko-2026-12-01-11
+  typ: tvrzeni
+  temata:
+  - konspirace-deep-state-qanon
+  nadpis: Vance „už dávno popraven“, Michelle Obama je muž; Paul Walker se na Vánoce „vrátí domů“ (Zítko, 1. 12. 2026)
+  text: |-
+    Opakuje, že J. D. Vance „byl dávno popraven“ stejně jako Obama a Clintonovi a hraje ho Paul Walker, který se
+    na Vánoce bude moct „vrátit domů“. Michelle Obama je podle něj „Mike Robinson“, homosexuální partner Baracka
+    Obamy.
+  citace:
+  - text: J. D. Vance už byl dávno, dávno popraven, stejně jako mnoho dalších, Obama, Clintonovi a další.
+    cas: "59:01"
+  osoby:
+  - {osoba: jd-vance, vztah: negativni, kontext: '„Namočil se do trestné činnosti“, popraven, hraje ho dvojník'}
+  - {osoba: barack-obama, vztah: negativni, kontext: 'Popraven; Michelle je prý muž'}
+  vazby:
+  - {na: zitko-2026-11-24-08, typ: opakovani}
+- id: zitko-2026-12-01-12
+  typ: tvrzeni
+  temata:
+  - kauzy
+  nadpis: Blažkův bitcoinový dar — ve skutečnosti „ukradli v bitcoinech přes 100 miliard“, ODS to zametla (Zítko, 1. 12. 2026)
+  text: Kauzu daru bitcoinů ministerstvu spravedlnosti vykládá tak, že „Don Pablo Blažek“ neuzavřel dar tří miliard,
+    ale že se z bitcoinů „Jiříkovského“ ukradlo přes 100 miliard korun a ODS (včetně Evy Decroix) to zametla.
+  citace:
+  - text: Ve skutečnosti ukradli v bitcoinech z Jiříkovskýho … víc jak 100 miliard korun, tohle je celá pravda.
+    cas: "56:03"
+  osoby:
+  - {osoba: pavel-blazek, vztah: negativni, kontext: '„Don Pablo Blažek“, bitcoinová kauza'}
+  - {osoba: eva-decroix, vztah: negativni, kontext: 'Zametání bitcoinové kauzy'}
+- id: zitko-2026-12-01-13
+  typ: tvrzeni
+  temata:
+  - konspirace-deep-state-qanon
+  nadpis: CIA řídí největší pedofilní síť světa (Caviezel); adrenochrom bude v „osmihodinových smyčkách“ EBS (Zítko, 1. 12. 2026)
+  text: Přejímá výroky Jima Caviezela, že CIA řídí největší pedofilní síť na světě a na herce byly pokusy o atentát.
+    Dodává, že o adrenochromu bude vysílání EBS ve třech osmihodinových smyčkách.
+  citace:
+  - text: Adrenochrom bude v těch smyčkách vojenského vysílání EBS, kdy budou tři osmihodinové smyčky.
+    cas: "54:38"
+  osoby:
+  - {osoba: jim-caviezel, vztah: pozitivni, kontext: 'Přejímá jeho tvrzení o pedofilní síti CIA'}
+  vazby:
+  - {na: zitko-2026-11-29-19, typ: posun}
+- id: zitko-2026-12-01-14
+  typ: tvrzeni
+  temata:
+  - konspirace-deep-state-qanon
+  - konspirace-ceskoslovensko
+  nadpis: Operace míří na Venezuelu, Kubu, Kolumbii a Írán, „nakonec Izrael“; o obnově ČSR rozhodnou vítězné mocnosti
+    ze Šen-čenu (Zítko, 1. 12. 2026)
+  text: Opakuje pořadí globální operace (Venezuela, Kuba, Kolumbie, která „ještě bude“, Írán a nakonec Izrael).
+    Bílá aliance USA, Ruska a Číny ze Šen-čenu jsou podle něj „vítězné mocnosti“, které rozhodnou o obnově ČSR.
+  citace:
+  - text: Toto jsou vítězné mocnosti, který budou rozhodovat o obnově právního státu Československá republika.
+    cas: "53:08"
+  vazby:
+  - {na: zitko-2026-11-26-11, typ: opakovani}
+  - {na: zitko-2026-11-30-02, typ: opakovani}
+- id: zitko-2026-12-01-15
+  typ: stoch-teror
+  temata:
+  - konspirace-deep-state-qanon
+  nadpis: Fauciho „čeká exekuce tento týden“, Vance, Obama a Clintonovi „popraveni“ (Zítko, 1. 12. 2026)
+  text: Souhlasně tvrdí, že Fauciho (už jeho dvojníka) „čeká exekuce tento týden“ a že Vance, Obama a Clintonovi už
+    byli popraveni. Schvalující tvrzení o popravách pojmenovaných osob bez přímé výzvy, proto hraniční.
+  citace:
+  - text: Fauci, kterýho čeká exekuce tento týden, už jeho dvojníka, protože všechno se děje v repríze.
+    cas: "28:20"
+  osoby:
+  - {osoba: anthony-fauci, vztah: negativni, kontext: '„Čeká ho exekuce“'}
+  - {osoba: hillary-clinton, vztah: negativni, kontext: '„Popravena“'}
+  teror:
+    terc: Anthony Fauci, J. D. Vance, Barack Obama, Clintonovi
+    hranicni: true
+  vazby:
+  - {na: zitko-2026-11-30-17, typ: opakovani}
+  - {na: zitko-2026-11-21-25, typ: opakovani}
