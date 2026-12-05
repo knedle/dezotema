@@ -1,0 +1,442 @@
+zdroj:
+  id: 2026-11-27_zitko_patecni-zpravy-27-11-2026-11-11
+  mluvci: zitko
+  kanal: Československo TV2 (jana peterkova official 3)
+  titul: Páteční zprávy 11:11 — Melania Trump a Lauren Daigle, konec 5G, tvar Země
+  datum: 2026-11-27
+  cas: "11:11"
+  url: https://m.facebook.com/watch/?v=1432231185566118&_rdr
+  prepis: prepisy/done/2026-11-27_Československo-TV2_25-reactions-4-comments-jana-peterkova-official-3-.txt
+  delka: "01:07:21"
+  rezim: standard
+  poznamka: Mluví jen Zítko; velkou část tvoří předčítané cizí posty (bankovní systém, tvar Země, vitráže
+    a frekvence, 5G/Q-phone, text Ricarda Bossiho) — zapsány jako Zítkem sdílené a komentované. Zpracováno
+    všech 23 témat; přepis rozebrán pomocným agentem, citace z přepisu. Bez nových datovaných predikcí
+    (odstávka 5G k 27. 11. jen z předčítaného postu, zapsána u tématu). Vyhodnoceny predikce JFK Jr.
+    (zitko-2026-11-16-05, zitko-2026-11-22-21). Tři hraniční stochastické terory (lidé placení USAID
+    jako „kokoti, hejtři, fízlové“; Kellner „se musel uklidit“; souhlasné líčení „čistky“ bankéřů).
+    Krátký slovenský úryvek „týto kokoti budou obetovaný jako první“ (29:45) je nejspíš cizí klip —
+    nezapsán. Reklama BEWIT a logistika vynechány.
+vyroky:
+- id: zitko-2026-11-27-01
+  typ: tvrzeni
+  temata:
+  - dsa-cenzura
+  nadpis: Facebook „seká“ vysílání po 40 vteřinách na pokyn Deep State (Zítko, 27. 11. 2026)
+  text: Tvrdí, že Meta mu schválně přerušuje živé vysílání („sekací šichta“) a že ji řídí „zoufalí idioti
+    sloužící Deep Stateu“.
+  citace:
+  - text: Kdy zoufalí idioti sloužící Deep Stateu v rámci firmy Meta, zmítající se v metastázích, to je Facebook.
+    cas: "01:05"
+  vazby:
+  - {na: zitko-2026-11-14-07, typ: opakovani}
+- id: zitko-2026-11-27-02
+  typ: tvrzeni
+  temata:
+  - konspirace-deep-state-qanon
+  nadpis: Zpěvačka Lauren Daigle je dcerou JFK Jr. — klip s Melanií Trumpovou jako „obrázek rodové linie“
+    (Zítko, 27. 11. 2026)
+  text: |-
+    Ke klipu Melanie Trumpové s písní „Rescue“ tvrdí, že zpěvačka Lauren Daigle je dcerou JFK Jr.
+    a Carolyn Bessettové (a „je z trojčat“). JFK Jr. podle něj 25. 11. oslavil „66. narozeniny“ — dříve
+    uváděl 65. — a je součástí vojenské operace: Deep State se snažil „odstranit startéra“, Trump je
+    „finisher“. Že se JFK Jr. osobně neobjevil, nekomentuje.
+  citace:
+  - text: John Fitzgerald Kennedy junior, tatínek, který 25. listopadu oslavil 66. narozeniny, a maminka Caroline
+      Bassett.
+    cas: "04:02"
+  - text: Tady byla snaha Deep Stateu odstranit startéra. A Donald Trump, to je finisher, to je ten dokončovatel
+      operace.
+    cas: "05:11"
+  osoby:
+  - {osoba: john-f-kennedy-jr, vztah: pozitivni, kontext: 'Podle Zítka žije, je součástí operace a otcem zpěvačky Lauren Daigle'}
+  - {osoba: melania-trumpova, vztah: pozitivni, kontext: 'Její klip vykládá jako signál „rodové linie“ JFK Jr.'}
+  - {osoba: donald-trump, vztah: pozitivni, kontext: '„Finisher“ operace'}
+  vazby:
+  - {na: zitko-2026-11-26-01, typ: posun}
+- id: zitko-2026-11-27-03
+  typ: tvrzeni
+  temata:
+  - konspirace-deep-state-qanon
+  nadpis: Operace v závěrečné fázi — „80 % skryto, 20 % uvidíte“; ISO 20022 připraven ke spuštění, válka
+    v podzemních tunelech 2020–21 (Zítko, 27. 11. 2026)
+  text: |-
+    Předčítá a schvaluje post „Tajné procesy vstoupily do závěrečné fáze“: verifikace bankovního systému
+    TIER 4B / ISO 20022 je dokončena a systém je „připraven ke spuštění“; „začalo odpočítávání“. Největší
+    vojenská operace v dějinách se podle textu odehrála v podzemních tunelech s maglevy, kde jednotky
+    z 22 zemí operovaly v letech 2020–2021 — proto byli lidé „zavřeni doma“. Ze skrytých 80 % operace
+    „určitě uvidíte“ zbylých 20 %.
+  citace:
+  - text: A to, že 80 % vojenské operace bylo skryto, tak těch 20 % určitě, určitě uvidíte.
+    cas: "06:06"
+  - text: Největší vojenská operace v historii lidstva se děla v podzemí.
+    cas: "08:26"
+  vazby:
+  - {na: zitko-2026-11-07-05, typ: opakovani}
+- id: zitko-2026-11-27-04
+  typ: tvrzeni
+  temata:
+  - konspirace-deep-state-qanon
+  nadpis: V kontejnerech Evergreen se pašovaly děti — „společnost Hillary Clintonové“ (Zítko, 27. 11. 2026)
+  text: Tvrdí, že firma Evergreen, kterou spojuje s Hillary Clintonovou, pašovala v kontejnerech děti a že
+    to byl jeden z důvodů vojenské operace.
+  citace:
+  - text: Společnost Evergreen, to je společnost nechvalně proslulé Hillary Clinton, kde se v kontejnerech
+      pašovaly děti.
+    cas: "09:55"
+  osoby:
+  - {osoba: hillary-clinton, vztah: negativni, kontext: 'Spojována s pašováním dětí v kontejnerech Evergreen'}
+- id: zitko-2026-11-27-05
+  typ: postoj
+  temata:
+  - konspirace
+  - media-propaganda
+  nadpis: „Prázdné pokoje se nestráží“ — výsměch „plochozemcům“ jako důkaz, že teorie je pro systém nebezpečná
+    (Zítko, 27. 11. 2026)
+  text: |-
+    Čte a schvaluje text „Nejhlasitější ticho — tvar Země“: systém směšné teorie ignoruje a nebezpečné
+    potlačuje, nálepka „plochozemec“ je předem připravený výsměch („nepotřebujete cenzuru, když máte
+    Pavlova“). Jako příklad uvádí diskusní výrok Martiny Charvátové, že tvar Země „přeci každý ví“.
+  citace:
+  - text: Prázdné pokoje se nestráží.
+    cas: "10:46"
+  - text: Nepotřebujete cenzuru, když máte Pavlova.
+    cas: "14:22"
+  vazby:
+  - {na: zitko-2026-11-26-24, typ: posun}
+- id: zitko-2026-11-27-06
+  typ: tvrzeni
+  temata:
+  - konspirace
+  nadpis: Von Braun má na hrobě Žalm o „pevné klenbě“, přistání Apolla natočil Kubrick v Area 51 (Zítko, 27. 11. 2026)
+  text: |-
+    Tvrdí, že Wernher von Braun si na náhrobek vybral Žalm 19:1 o „pevné klenbě“ (firmamentu) — „kdo ví,
+    ten ví“. Přistání Apolla 1969 podle něj natočil Stanley Kubrick v Nevadě v Area 51, inženýr NASA se
+    v roce 2014 „podřekl“ (Orion a Van Allenovy pásy) a Grok prý potvrdil, že si oficiální narativ
+    protiřečí.
+  citace:
+  - text: Odpověď je jednoduchá, natočil to Stanley Kubrick v Nevadě v Area 51.
+    cas: "18:04"
+  - text: Systém tedy rozporuje sám sebe a jeho vlastní analytický nástroj to potvrdil.
+    cas: "19:43"
+  vazby:
+  - {na: zitko-2026-11-27-05, typ: souhlas}
+- id: zitko-2026-11-27-07
+  typ: tvrzeni
+  temata:
+  - covid-vakciny
+  nadpis: Rothschildův patent z roku 2015 dokazuje plánovaný covid; vakcíny „změnily lidstvo“ (Zítko, 27. 11. 2026)
+  text: Opakuje, že Richard Rothschild si v roce 2015 patentoval testování COVID-19, takže „pandemie“ byla
+    plánovaná; vakcíny podle něj poškodily mozky — „miliony obětí s prázdným pohledem okolo nás“.
+  citace:
+  - text: Vakcíny změnily lidstvo, to zabodaný. Doslova, miliony obětí s prázdným pohledem okolo nás.
+    cas: "21:28"
+  osoby:
+  - {osoba: rothschildove, vztah: negativni, kontext: 'Patent na testování COVID-19 z roku 2015 jako důkaz plánu'}
+  vazby:
+  - {na: zitko-2026-11-18-01, typ: opakovani}
+- id: zitko-2026-11-27-08
+  typ: tvrzeni
+  temata:
+  - konspirace-deep-state-qanon
+  nadpis: Clinton, Bush a Obama mají na svědomí 11 milionů mrtvých, z dětí z válek adrenochrom (Zítko, 27. 11. 2026)
+  text: Ke „psaníčkům“ na pohřbu George Bushe st. (5. 12. 2018) opakuje, že Bill Clinton, George W. Bush
+    a Barack Obama mají na svědomí 11 milionů mrtvých a že se ve válečných zónách „sklízely“ děti na adrenochrom.
+  citace:
+  - text: Bill Clinton, George Bush mladší a Barack Obama měli na svědomí 11 milionů zabitých lidí ve světě.
+    cas: "22:45"
+  osoby:
+  - {osoba: george-w-bush, vztah: negativni, kontext: 'Spoluodpovědný za „11 milionů zabitých“'}
+  - {osoba: barack-obama, vztah: negativni, kontext: 'Spoluodpovědný za „11 milionů zabitých“'}
+  vazby:
+  - {na: zitko-2026-11-26-10, typ: opakovani}
+- id: zitko-2026-11-27-09
+  typ: postoj
+  temata:
+  - ceny-energie
+  - konspirace-deep-state-qanon
+  nadpis: Klimatická politika, povolenky a Green Deal slouží „jen k okradení obyvatelstva“ (Zítko, 27. 11. 2026)
+  text: Tvrdí, že podíl CO₂ v atmosféře je stejný jako před sto lety (0,04 %) a že klimatické změny, uhlíkové
+    povolenky a Green Deal jsou „vojebávky Deep State“, které slouží k okradení lidí — polovina ceny energie
+    jde na daních „korporátním vládcům“.
+  citace:
+  - text: Všechny tyhle klimatické změny, uhlíkové povolenky, Green Dealy a další vojebávky Deep State, všechno
+      slouží jenom k okradení obyvatelstva.
+    cas: "24:12"
+- id: zitko-2026-11-27-10
+  typ: tvrzeni
+  temata:
+  - covid-vakciny
+  - media-propaganda
+  nadpis: USAID platil cenzory a neziskovky, ČT dostala 4,2 mil. USD, aby vakcínu označovala za bezpečnou
+    (Zítko, 27. 11. 2026)
+  text: Opakuje, že USAID financoval „šorošovské“ neziskovky a lidi, kteří ho na sítích ruší, a že ČT dostala
+    na začátku covidu 4,2 mil. USD (88 mil. Kč), aby jednostranně tvrdila, že „biologická zbraň covid-19“ je
+    bezpečná. CDC prý nyní vyšetřuje mrtvice po vakcínách.
+  citace:
+  - text: Nenáhodou je, že České televizi přišly na začátku covidu 4,2 milionu dolarů, 88 milionů korun, aby
+      informovala dostatečně přesvědčivě a jednostranně v tom, že vakcína neboli biologická zbraň covid-19 je
+      bezpečná.
+    cas: "28:56"
+  osoby:
+  - {osoba: george-soros, vztah: negativni, kontext: '„Šorošovské“ neziskovky financované USAID'}
+  vazby:
+  - {na: zitko-2026-11-22-16, typ: opakovani}
+- id: zitko-2026-11-27-11
+  typ: tvrzeni
+  temata:
+  - konspirace-deep-state-qanon
+  - valka-nato-rusko
+  nadpis: Si Ťin-pching po Šen-čenu urychluje „čistku“ zaprodanců včetně centrálních bankéřů (Zítko, 27. 11. 2026)
+  text: Po schůzce lídrů Ruska, Číny a USA podle něj Si Ťin-pching urychluje „čistku“, při níž se „odstraňují“
+    zaprodanci včetně centrálních bankéřů a bankovních manažerů; proces běží od roku 2019.
+  citace:
+  - text: Čistka znamená, že srozumitelně se tam odstraňují ti zaprodanci včetně centrálních bankéřů a vedoucích
+      bankovních manažerů, a tento proces se už děje od roku 2019.
+    cas: "30:26"
+  osoby:
+  - {osoba: si-tin-pching, vztah: pozitivni, kontext: 'Urychluje „čistku“ zaprodanců'}
+  vazby:
+  - {na: zitko-2026-11-25-12, typ: posun}
+- id: zitko-2026-11-27-12
+  typ: postoj
+  temata:
+  - covid-vakciny
+  - politicky-system
+  nadpis: Z Rajchlova „desatera“ a vystoupení z WHO se nic nestalo — je vládní poslanec Babišovy vlády (Zítko, 27. 11. 2026)
+  text: |-
+    Ptá se, co Rajchl udělal s „desaterem“ z akce 26. ledna ve Sněmovně, jehož desátý bod (vystoupení z WHO)
+    sklidil potlesk vestoje: po deseti měsících se podle něj „nestalo vůbec nic“, přestože je Rajchl vládním
+    poslancem Babišovy vlády v uskupení Okamurovy SPD. Rýpne si i do Schillerové („faldy“).
+  citace:
+  - text: Ptejte se Jindřicha, proč se nestalo z toho desatera vůbec, ale vůbec nic.
+    cas: "33:07"
+  osoby:
+  - {osoba: rajchl, vztah: negativni, kontext: 'Z jeho „desatera“ a vystoupení z WHO se prý nic nestalo'}
+  - {osoba: andrej-babis, vztah: negativni, kontext: 'Rajchl je vládním poslancem jeho vlády — WHO zůstává'}
+  - {osoba: alena-schillerova, vztah: negativni, kontext: 'Zesměšněna („faldy“)'}
+  vazby:
+  - {na: zitko-2026-11-21-16, typ: posun}
+- id: zitko-2026-11-27-13
+  typ: tvrzeni
+  temata:
+  - fara-neziskovky
+  nadpis: Neziskovky praly peníze kartelů a financovaly teror a obchod s dětmi; platily „exoty“ v diskusích
+    (Zítko, 27. 11. 2026)
+  text: Tvrdí, že „pod rouškou“ neziskových organizací probíhalo praní špinavých peněz kartelů, organizování
+    pučů, financování teroru a „hlavně obchod s dětmi“; z těchto peněz byli placeni „exoti“, kteří v diskusích
+    zpochybňují, co se „skutečně děje“.
+  citace:
+  - text: Praní špinavých peněz řízených kartely, organizování pučů, financování teroristů, obchod, hlavně obchod
+      s dětmi — tohleto se dělo všechno pod rouškou těchto neziskových organizací.
+    cas: "33:20"
+  vazby:
+  - {na: zitko-2026-11-25-16, typ: souhlas}
+- id: zitko-2026-11-27-14
+  typ: tvrzeni
+  temata:
+  - konspirace-deep-state-qanon
+  nadpis: Propuštění „údajného Tomáše Čermáka“ sehrané; jeho samotného prý lákali na schůzku v lese (Zítko, 27. 11. 2026)
+  text: Ironicky se ptá, kde je „smršť živých vysílání“ údajně propuštěného Čermáka, když už neplatí výmluva
+    o 60 dnech; dodává, že jemu samému byla nabídnuta „zavánějící“ schůzka o samotě v lese.
+  osoby:
+  - {osoba: tomas-cermak, vztah: rozporuplny, kontext: 'Propuštění „údajného“ Čermáka zpochybňuje'}
+  vazby:
+  - {na: zitko-2026-11-13-02, typ: opakovani}
+- id: zitko-2026-11-27-15
+  typ: tvrzeni
+  temata:
+  - konspirace-deep-state-qanon
+  nadpis: Výpadky proudu, letecké dopravy a Amtraku v USA jako znamení, že „se něco děje“ (Zítko, 27. 11. 2026)
+  text: Výpadky elektřiny v USA (668–750 tisíc odběratelů), kolaps letecké dopravy a odstávky na železnici
+    Amtrak podle něj dokládají, že probíhá operace, i když lidé tvrdí, že se nic neděje.
+  citace:
+  - text: Po tom kolapsu letecké dopravy, po odstávkách na americké železnici Amtrak, tak to určitě nesvědčí
+      tomu, že se neděje vůbec nic.
+    cas: "35:49"
+- id: zitko-2026-11-27-16
+  typ: tvrzeni
+  temata:
+  - konspirace
+  - covid-vakciny
+  nadpis: Léčba frekvencemi, zvony a vitrážemi zničena; „Rockefellerovská mafie“ chce lidi „trvale léčené
+    až do smrti“ (Zítko, 27. 11. 2026)
+  text: |-
+    Předčítá a komentuje text o léčení zvukem, vitrážemi a geometrií: voda je „vědomá“ a reaguje na vibrace,
+    proto prý byly v minulosti zničeny zvony; přeladění z 432 na 440 Hz je „další zlá věc“. Farmaceutickou
+    strategii „rockefellerovské mafie“ ovládající produkty z ropy popisuje jako záměr udržet lidi trvale nemocné.
+  citace:
+  - text: Tady někdo evidentně nechtěl, abyste byli zdraví, tady někdo chtěl, abyste byli trvale nemocní, abyste
+      byli trvale léčení až do smrti.
+    cas: "39:31"
+  osoby:
+  - {osoba: david-rockefeller, vztah: negativni, kontext: '„Rockefellerovská mafie“ za strategií trvalé nemoci'}
+  vazby:
+  - {na: zitko-2026-06-12-04, typ: souhlas}
+- id: zitko-2026-11-27-17
+  typ: tvrzeni
+  temata:
+  - digitalni-kontrola
+  - konspirace-deep-state-qanon
+  nadpis: Trump 27. 11. zahajuje vypínání 3,4 mil. věží 5G („digitální koncentrák“); Kellner se kvůli 5G
+    „musel uklidit“ (Zítko, 27. 11. 2026)
+  text: |-
+    Předčítá post, podle něhož Trump 27. 11. 2026 zahájí odstávku 3,4 milionu věží 5G, které měly sloužit
+    k „digitálnímu koncentráku Deep State“, 15minutovým městům a Agendě 2030, a pokračuje se až do úplného
+    vyřazení; 5G souvisí s grafenem ve vakcínách. Místo toho přijde Q-phone s 8G „naladěný na osobní
+    frekvenci“ s přístupem ke zlatem krytému QFS a MedBeds. Sám dodává, že v ČR 5G stavěl Petr Kellner přes
+    Cetin a „kvůli tomu se musel uklidit“ při havárii vrtulníku na Aljašce.
+  citace:
+  - text: 27. listopadu 2026 prezident Donald Trump zahájí odstávku 3 miliony 400 těch věží 5G.
+    cas: "42:48"
+  - text: Peťa Kellner to tady dělal prostřednictvím společnosti Cetin … kvůli tomu se musel uklidit na Aljašce
+      při té nehodě toho vrtulníku.
+    cas: "44:01"
+  osoby:
+  - {osoba: petr-kellner, vztah: negativni, kontext: 'Stavěl 5G přes Cetin, proto se prý „musel uklidit“'}
+  - {osoba: donald-trump, vztah: pozitivni, kontext: 'Má vypínat sítě 5G'}
+  vazby:
+  - {na: zitko-2026-11-11-02, typ: posun}
+  - {na: zitko-2026-11-13-06, typ: opakovani}
+- id: zitko-2026-11-27-18
+  typ: tvrzeni
+  temata:
+  - konspirace-deep-state-qanon
+  nadpis: Vojenské soudy nejsou vidět, protože by lidé „nezvládli“ pravdu o satanistickém zneužívání (předčítaný
+    text, Zítko, 27. 11. 2026)
+  text: Předčítá překlad videa Ricarda Bossiho jako „vysvětlení pro ty, kdo se ptají, proč se dosud neobjevily
+    vojenské soudy“ — proces je utajen, aby nevznikly nepokoje, protože lidé by nezvládli informace o rituálním
+    zneužívání, pedofilii a adrenochromu.
+  citace:
+  - text: Pro ty, kdo se ptají, proč se dosud neobjevily vojenské soudy, to je vysvětlení.
+    cas: "44:56"
+  vazby:
+  - {na: zitko-2026-11-24-07, typ: souhlas}
+- id: zitko-2026-11-27-19
+  typ: tvrzeni
+  temata:
+  - covid-vakciny
+  nadpis: Roušky jako „největší podvod v historii lidstva“, virus nikdy neizolován (Zítko, 27. 11. 2026)
+  text: Opakuje, že nasazení roušek byl „největší podvod v historii lidstva“ a SARS-CoV-2 nebyl izolován — šlo
+    o „hru na covid-19“.
+  citace:
+  - text: Největší podvod v historii lidstva, roušky nasadit, honem, honem.
+    cas: "48:51"
+  vazby:
+  - {na: zitko-2026-11-23-07, typ: opakovani}
+- id: zitko-2026-11-27-20
+  typ: tvrzeni
+  temata:
+  - konspirace-ceskoslovensko
+  nadpis: Zákony po 29. 3. 1990 neplatné, Havel „křivě přísahal“, zákon 542/1992 nulitní — jediným právním
+    státem je ČSR (Zítko, 27. 11. 2026)
+  text: |-
+    Rozvádí, že všechny zákony po prvním přejmenování ČSSR (29. 3. 1990) jsou neplatné, Havel jmenoval vládu
+    „cizího subjektu“ a mandát mu vypršel 4. 7. 1992, takže zákon 542/1992 o zániku federace je „od začátku
+    neplatný“. ČR a SR jsou jen veřejné korporace, jediným právním státem je Československá republika.
+  citace:
+  - text: Všechny zákony vydané po prvním přejmenování republiky ČSSR po datu 29. 3. 1990 jsou neplatné.
+    cas: "50:33"
+  - text: Žádná ČR a SR jako právní stát neexistují, protože jsou to veřejné korporace; jediným právním státem
+      je Československá republika.
+    cas: "58:36"
+  osoby:
+  - {osoba: vaclav-havel, vztah: negativni, kontext: '„Křivopřísežník“, protiústavně jmenoval vládu ČSFR'}
+  vazby:
+  - {na: zitko-2026-11-26-22, typ: posun}
+- id: zitko-2026-11-27-21
+  typ: tvrzeni
+  temata:
+  - covid-vakciny
+  - media-propaganda
+  nadpis: Korporace Česko a Slovensko prováděly genocidu a sterilizaci národa, ČT za ni nese „nepopiratelnou
+    odpovědnost“ (Zítko, 27. 11. 2026)
+  text: Opakuje, že „korporátníci“ Česko a Slovensko prováděli „masové vraždy, genocidu a sterilizaci národa“
+    a že ČT za ně nese odpovědnost, protože od 12. 3. 2020 vysílala nevyváženě v rozporu se zákonem.
+  citace:
+  - text: Odpovědnost České televize je nepopiratelná za tuto genocidu a sterilizaci.
+    cas: "57:47"
+  vazby:
+  - {na: zitko-2026-11-23-07, typ: opakovani}
+- id: zitko-2026-11-27-22
+  typ: tvrzeni
+  temata:
+  - konspirace-deep-state-qanon
+  - konspirace-ceskoslovensko
+  nadpis: „Lídři nahoře, klauni dole“ — o obnově ČSR rozhodnou Trump, Putin a Si; viděl 20 dvojníků Trumpa
+    i Putina (Zítko, 27. 11. 2026)
+  text: |-
+    S odkazem na film Monopol (BlackRock, Vanguard) tvrdí, že „světoví lídři“ (Trump, Putin, Si) jsou nahoře
+    a budou rozdávat karty o obnově Československa, zatímco „světoví klauni“ dole jsou „předurčeni k zániku“
+    a nahrazováni dvojníky; sám viděl „minimálně 20 dvojníků“ Trumpa i Putina, Biden je „ještě horší dvojník“.
+  citace:
+  - text: Světoví lídři jsou nahoře a světoví klauni jsou dole a karty o obnově Československa bude rozdávat ta
+      horní skupina, nikoliv ta dolní, která je předurčena k zániku.
+    cas: "53:37"
+  - text: Viděl jsem minimálně 20 dvojníků Donalda Trumpa i 20 dvojníků Vladimíra Putina.
+    cas: "55:19"
+  osoby:
+  - {osoba: joe-biden, vztah: negativni, kontext: '„Sleepy Joe“ jako „ještě horší dvojník“'}
+  vazby:
+  - {na: zitko-2026-11-26-03, typ: opakovani}
+  - {na: zitko-2026-11-24-08, typ: souhlas}
+- id: zitko-2026-11-27-23
+  typ: tvrzeni
+  temata:
+  - konspirace-deep-state-qanon
+  - covid-vakciny
+  nadpis: V USA probíhá masové zatýkání soudců i Roberta Malonea; vláda shazovala radioaktivní klíšťata (Zítko, 27. 11. 2026)
+  text: Tvrdí, že v USA probíhá masové zatýkání soudců přímo v soudních síních a za velezradu jsou zatýkáni
+    i lidé jako Robert Malone, „vynálezce mRNA vakcín“; vláda USA prý v rámci depopulace shazovala na lidi
+    infikovaná radioaktivní klíšťata.
+  citace:
+  - text: V Americe probíhá masové zatýkání soudců přímo v soudních místnostech.
+    cas: "55:55"
+  - text: Vláda USA shazovala na Američany infikovaná radioaktivní klíšťata jako biologické zbraně v rámci depopulace.
+    cas: "57:27"
+  osoby:
+  - {osoba: robert-malone, vztah: negativni, kontext: 'Prý zatčen jako „vynálezce mRNA vakcín“'}
+  vazby:
+  - {na: zitko-2026-11-26-11, typ: posun}
+- id: zitko-2026-11-27-24
+  typ: stoch-teror
+  temata:
+  - dsa-cenzura
+  nadpis: Lidé placení USAID a „šorošovskými“ neziskovkami jako „kokoti, hejtři, fízlové“ (Zítko, 27. 11. 2026)
+  text: Kritiky a moderátory, kteří ho podle něj ruší na sítích, souhrnně označuje za placené „kokoty, hejtry,
+    fízly, agenty, přerušovače, sekače“. Dehumanizující označení vymezené skupiny bez výzvy k násilí — hraniční.
+  citace:
+  - text: To jsou ti, který financujou všechny ty neziskovky šorošovský, všechny, kdo platí ty kokoty, hejtry,
+      fízly, agenty, přerušovače, sekače.
+    cas: "27:59"
+  teror:
+    terc: kritici a „sekači“ financovaní USAID a neziskovkami
+    hranicni: true
+  vazby:
+  - {na: zitko-2026-11-25-16, typ: opakovani}
+- id: zitko-2026-11-27-25
+  typ: stoch-teror
+  temata:
+  - digitalni-kontrola
+  nadpis: Petr Kellner se kvůli 5G „musel uklidit“ (Zítko, 27. 11. 2026)
+  text: Smrt Petra Kellnera při havárii vrtulníku líčí jako zasloužené „uklizení“ za budování 5G sítí. Naznačení
+    oprávněné likvidace pojmenované (zemřelé) osoby — hraniční.
+  citace:
+  - text: Kvůli tomu se musel uklidit na Aljašce při té nehodě toho vrtulníku.
+    cas: "44:19"
+  teror:
+    terc: Petr Kellner
+    hranicni: true
+- id: zitko-2026-11-27-26
+  typ: stoch-teror
+  temata:
+  - konspirace-deep-state-qanon
+  nadpis: Souhlasné líčení „čistky“, při níž se „odstraňují“ centrální bankéři (Zítko, 27. 11. 2026)
+  text: S uspokojením referuje o „čistce“ po Šen-čenu, při níž se „odstraňují zaprodanci včetně centrálních
+    bankéřů a vedoucích bankovních manažerů“. Implicitní schválení odstraňování vymezené skupiny — hraniční.
+  citace:
+  - text: Čistka znamená, že srozumitelně se tam odstraňují ti zaprodanci včetně centrálních bankéřů.
+    cas: "30:26"
+  teror:
+    terc: centrální bankéři a bankovní manažeři
+    hranicni: true

@@ -113,7 +113,14 @@ vyroky:
       si myslím, že to bude vhodná příležitost na to, aby někde vykouknul.
   predikce:
     horizont: 25. 11. 2026 (JFK Jr.); 27. 11. 2026 (konec „přechodného období“)
-    stav: ceka
+    horizont_do: 2026-11-27
+    stav: vyvraceno
+    vyhodnoceni:
+    - datum: 2026-11-27
+      text: 'JFK Jr. se kolem 25. 11. neobjevil (Zítko jen tvrdí, že „oslavil 66. narozeniny“, a za signál
+        vydává klip se zpěvačkou Lauren Daigle). K 27. 11. žádný viditelný konec „přechodného období“; Zítko k tomu
+        pouze předčítá post, že Trump ten den zahájí vypínání sítí 5G — [Páteční zprávy 27. 11.](/zdroje/2026-11.md#2026-11-27_zitko_patecni-zpravy-27-11-2026-11-11).'
+      stav: vyvraceno
 - id: zitko-2026-11-16-06
   typ: stoch-teror
   temata:

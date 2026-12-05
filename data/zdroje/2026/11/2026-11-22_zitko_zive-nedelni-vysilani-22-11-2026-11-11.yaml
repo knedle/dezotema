@@ -277,7 +277,12 @@ vyroky:
   predikce:
     horizont: kolem 25. 11. 2026 (65. narozeniny)
     horizont_do: 2026-11-25
-    stav: ceka
+    stav: vyvraceno
+    vyhodnoceni:
+    - datum: 2026-11-27
+      text: 'JFK Jr. se k narozeninám veřejně neobjevil; Zítko 27. 11. jen tvrdí, že „oslavil 66. narozeniny“,
+        a jako náhradní „signál“ uvádí klip Melanie Trumpové se zpěvačkou Lauren Daigle, kterou označuje za jeho dceru — [Páteční zprávy 27. 11.](/zdroje/2026-11.md#2026-11-27_zitko_patecni-zpravy-27-11-2026-11-11).'
+      stav: vyvraceno
 - id: zitko-2026-11-22-22
   typ: predikce
   temata: [konspirace-ceskoslovensko]
