@@ -1,0 +1,112 @@
+zdroj:
+  id: 2026-11-27_zitko_pjakin-o-ceskoslovensku-dar-fica-27-11-2026-20-20
+  mluvci: zitko
+  kanal: Československo TV2 (jana peterkova official 3)
+  titul: V. V. Pjakin o Československu — vysvětlení daru od Fica (speciál 20:20)
+  datum: 2026-11-27
+  cas: "20:20"
+  url: https://m.facebook.com/watch/?v=1876694886658913&_rdr
+  prepis: prepisy/done/2026-11-28_Československo-TV2_15K-views-33-reactions-jana-peterkova-official-3-v.txt
+  delka: "01:08:11"
+  rezim: standard
+  poznamka: Druhé vysílání 27. 11. (soubor datován 28. 11. = datum stažení). Zhruba polovinu tvoří pouštěný
+    rozhovor s V. V. Pjakinem — jeho obsah (malé státy jako „projekční“, Slovensko jako „pokusný stát“, atentát
+    na Fica, Fiala a § 406) se nezapisuje. Zpracováno všech 6 Zítkových témat, převážně opakování. Bez predikcí
+    (Pjakinových „99,9 %“ jen cituje) a bez stochastického teroru („zralý před vojenský tribunál“ bez pojmenovaného
+    terče). Hranice mluvčích v přepisu odhadnuty z obsahu (pomocný agent). Reklama BEWIT vynechána.
+vyroky:
+- id: zitko-2026-11-27-27
+  typ: tvrzeni
+  temata:
+  - konspirace-ceskoslovensko
+  nadpis: Socha od Fica — čtyři „natažené ruce“ Slovenska jako signál k obnově ČSR (Zítko, 27. 11. 2026)
+  text: |-
+    Plastiku, kterou Robert Fico přivezl do Prahy v předvečer 17. listopadu („výročí převratu operace tajných
+    služeb StB a KGB“), vykládá jako vzkaz: čtyři natažené ruce ze Slovenska podle něj znamenají ochranu před
+    maďarizací, vymanění z EU, válečné reparace a nárok na majetek ČSR. Tvrzení, že Slováci by Československo
+    zpět nechtěli, ironizuje („oni už tam mají ráj na zemi“).
+  citace:
+  - text: Takovouhle plastiku přivezl Robert Fico v předvečer na výročí převratu operace tajných služeb StB, KGB
+      do Prahy.
+    cas: "06:04"
+  - text: No a teď si můžete představit, co ta každá jednotlivá ruka může znamenat.
+    cas: "07:13"
+  osoby:
+  - {osoba: robert-fico, vztah: pozitivni, kontext: 'Jeho dar vykládá jako „podanou ruku“ k obnově ČSR'}
+  - {osoba: valerij-pjakin, vztah: pozitivni, kontext: 'Pouští jeho rozhovor o daru a obnově ČSR (podle Pjakina „99,9 %“)'}
+  vazby:
+  - {na: zitko-2026-11-22-57, typ: posun}
+- id: zitko-2026-11-27-28
+  typ: tvrzeni
+  temata:
+  - konspirace-ceskoslovensko
+  nadpis: Z reparací 29 bilionů připadá Slovensku „téměř 10 bilionů“ (Zítko, 27. 11. 2026)
+  text: Opakuje nárok na válečné reparace 29 bilionů Kč a „triliony“ vytunelovaného majetku ČSR; při dělení
+    dvě třetiny / třetina by Slovensku připadlo „téměř 10 bilionů“.
+  citace:
+  - text: 29 bilionů na válečných reparacích, triliony ukradeného a rozprodaného vytunelovaného majetku Československa.
+    cas: "33:01"
+  vazby:
+  - {na: zitko-2026-11-22-45, typ: opakovani}
+- id: zitko-2026-11-27-29
+  typ: tvrzeni
+  temata:
+  - konspirace-ceskoslovensko
+  nadpis: Rozdělení ČSFR je nepromlčitelný trestný čin „zralý před vojenský tribunál“; obnovené ČSR mimo EU a NATO
+    (Zítko, 27. 11. 2026)
+  text: Rozdělení federace označuje za „nepromlčitelný trestný čin“ operace tajných služeb; zpětvzetím obnovené
+    Československo bude podle něj mimo EU i NATO, protože tam vstoupily jen „protiprávně založené korporace“
+    Česko a Slovensko.
+  citace:
+  - text: To je nepromlčitelný trestný čin, zralý před vojenský tribunál.
+    cas: "32:08"
+  - text: Rázem obnovené a zpět vzaté Československo je mimo struktury Evropské unie a mimo NATO, protože tam vstoupily
+      pouze protiprávně založené korporace Česko a Slovensko.
+    cas: "41:45"
+  vazby:
+  - {na: zitko-2026-11-22-22, typ: opakovani}
+- id: zitko-2026-11-27-30
+  typ: tvrzeni
+  temata:
+  - konspirace-ceskoslovensko
+  nadpis: Havel „třikrát křivě přísahal“; z ČR ročně odchází 1 bilion korun (Zítko, 27. 11. 2026)
+  text: Opakuje, že Havel „třikrát křivě přísahal“ a protiústavně jmenoval vládu ČSFR, a s odkazem na Rajchla,
+    že z české části Československa se ročně vyvádí 1 bilion korun.
+  citace:
+  - text: Každý rok je vyváděn jenom z české strany Československa 1 bilion korun. Aspoň tohle je informace, kterou
+      veřejně sděluje Rajchl.
+    cas: "51:26"
+  osoby:
+  - {osoba: vaclav-havel, vztah: negativni, kontext: '„Třikrát křivě přísahal“'}
+  - {osoba: rajchl, vztah: neutralni, kontext: 'Citován jako zdroj údaje o 1 bilionu ročně'}
+  vazby:
+  - {na: zitko-2026-11-27-20, typ: opakovani}
+  - {na: zitko-2026-06-07-02, typ: opakovani}
+- id: zitko-2026-11-27-31
+  typ: postoj
+  temata:
+  - media-propaganda
+  - covid-vakciny
+  nadpis: ČT nemá nárok na poplatky, „vsadila na kartu covid mafie“ — má je za šest let vracet (Zítko, 27. 11. 2026)
+  text: K demonstraci za zachování poplatků opakuje, že ČT od 12. 3. 2020 denně porušuje zákon nevyváženým
+    zpravodajstvím, prý byla placena lobbisty Bidenovy administrativy, aby „tlačila covid“, a proto nemá nárok
+    na poplatky — naopak je má lidem za šest let vracet.
+  citace:
+  - text: Vsadili na kartu covid mafie a teď by měli naopak vracet za šest let ty koncesionářský poplatky lidem.
+    cas: "58:56"
+  vazby:
+  - {na: zitko-2026-11-25-06, typ: opakovani}
+- id: zitko-2026-11-27-32
+  typ: postoj
+  temata:
+  - konspirace-ceskoslovensko
+  nadpis: Suchomel v rozporu s Pjakinem — proč je pro něj obnova ČSR „neuvěřitelná“? (Zítko, 27. 11. 2026)
+  text: Výroky Petra Suchomela z nedělní debaty, že obnova ČSR je nereálná a Slováci ji nechtějí, staví do
+    „příkrého rozporu“ s Pjakinem a ironicky se ptá, proč je pro něj zpětvzetí ČSR tak neuvěřitelné.
+  citace:
+  - text: Že by Suchomel? Tak proč je pro něj tak neuvěřitelný zpětvzetí a obnova Československé republiky?
+    cas: "48:16"
+  osoby:
+  - {osoba: suchomel, vztah: negativni, kontext: 'Jeho skepse k obnově ČSR je podle Zítka v rozporu s Pjakinem'}
+  vazby:
+  - {na: zitko-2026-11-21-13, typ: opakovani}
