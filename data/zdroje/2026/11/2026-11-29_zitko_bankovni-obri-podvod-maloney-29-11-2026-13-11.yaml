@@ -1,0 +1,232 @@
+zdroj:
+  id: 2026-11-29_zitko_bankovni-obri-podvod-maloney-29-11-2026-13-11
+  mluvci: zitko
+  kanal: Československo TV2 (jana peterkova official 3)
+  titul: Bankovní obří podvod — rozbor videa Mike Maloneyho „Skryté tajemství peněz 4“
+  datum: 2026-11-29
+  cas: "13:11"
+  url: https://m.facebook.com/watch/?v=3080887472262728&_rdr
+  prepis: prepisy/done/2026-11-29_Československo-TV2_29-reactions-4-comments-jana-peterkova-official-3-.txt
+  delka: "01:44:35"
+  rezim: standard
+  poznamka: Polední vysílání 29. 11. (čas 13:11 podle Zítkova večerního vysílání téhož dne). Asi čtvrtinu tvoří
+    pouštěné video Mike Maloneyho (obsah nezapisován), dalších ~15 % předčítané texty (článek „Sofie Esmeralda“,
+    zpráva o 1. 12.). Zpracováno podle vlastního uvážení 15 témat, převážně opakování; nové jsou falešný státní
+    znak, Tošovský/IPB a „bitcoinová“ kauza ODS. Predikce přechodu na QFS k 1. 12. (převzatá a potvrzená).
+    Výzva „všichni pachatelé musí stát před vojenským tribunálem“ (01:42:06) bez pojmenovaného terče — nezapsána
+    jako stoch. teror. Reklama BEWIT vynechána. Rozbor pomocným agentem.
+vyroky:
+- id: zitko-2026-11-29-01
+  typ: tvrzeni
+  temata:
+  - konspirace-deep-state-qanon
+  nadpis: Peníze z ničeho jako „dluhové otroctví“ — Fed je soukromý, krize 30. let záměrná, peníze v bance patří
+    bance (Zítko, 29. 11. 2026)
+  text: |-
+    K Maloneyho videu rozvíjí, že banky tvoří peníze z ničeho jako dluh, který nikdo nemůže splatit — „zrůdné
+    nastavení dluhového otroctví“. Fed je soukromá firma Rothschildů od roku 1913, krize 30. let byla vyvolána
+    záměrně, peníze na účtu jsou majetkem banky, ne klienta, a místo „bail-out“ nyní platí „bail-in“. Proto je
+    „přede dveřmi“ reforma tohoto „zrůdného systému Deep State“.
+  citace:
+  - text: Rozumíte to, že ty dluhy nikdo nikdy nemůže splatit? Že proto je tady přede dveřmi reforma tohodle
+      toho zrůdného systému Deep State.
+    cas: "51:23"
+  - text: Pokud máte peníze v bance … jsou majetkem banky … nikoliv vaším.
+    cas: "37:49"
+  osoby:
+  - {osoba: rothschildove, vztah: negativni, kontext: 'Za soukromým Fedem od roku 1913'}
+  vazby:
+  - {na: zitko-2026-11-21-08, typ: opakovani}
+- id: zitko-2026-11-29-02
+  typ: tvrzeni
+  temata:
+  - konspirace-deep-state-qanon
+  nadpis: Titanic byl Olympic, odpůrci Fedu zahynuli, JP Morgan stornoval lístek (Zítko, 29. 11. 2026)
+  text: Opakuje, že potopená loď byla ve skutečnosti Olympic, při nehodě zahynuli odpůrci Fedu a J. P. Morgan
+    „náhodou“ stornoval lístek.
+  vazby:
+  - {na: zitko-2026-11-25-14, typ: opakovani}
+- id: zitko-2026-11-29-03
+  typ: tvrzeni
+  temata:
+  - konspirace-deep-state-qanon
+  nadpis: 11. září „vyřešilo“ dluh Pentagonu, armáda chystala odvetu (Zítko, 29. 11. 2026)
+  text: Opakuje, že do Pentagonu nenarazilo letadlo, útok měl zakrýt chybějící biliony dolarů a „rozčílil
+    spoustu lidí v armádě“, kteří se proto připravovali na odvetu.
+  citace:
+  - text: Tímto Deep State měl tento dluh 11. září 2001 vyřešen.
+    cas: "05:40"
+  vazby:
+  - {na: zitko-2026-11-28-18, typ: opakovani}
+- id: zitko-2026-11-29-04
+  typ: tvrzeni
+  temata:
+  - konspirace
+  nadpis: Přistání na Měsíci režírováno v Area 51 (Zítko, 29. 11. 2026)
+  text: Opakuje, že přistání na Měsíci se režírovalo v Area 51 a Nixon „měl telefon na Kubricka“.
+  vazby:
+  - {na: zitko-2026-11-27-06, typ: opakovani}
+- id: zitko-2026-11-29-05
+  typ: tvrzeni
+  temata:
+  - konspirace-deep-state-qanon
+  nadpis: Peněz je 8 720× víc než v roce 1953 — inflace je okrádání, oficiální 2,4 % lež (Zítko, 29. 11. 2026)
+  text: Ze srovnání 1 mld. Kčs po měnové reformě 1953 s dnešními 8 bilionů na účtech a 720 mld. v hotovosti
+    vyvozuje 8 720násobné znehodnocení; inflace je „způsob okrádání lidí“, oficiální čísla lžou — „kdyby se to
+    lidi dozvěděli, vzali by klacky a vyhnali by je“.
+  citace:
+  - text: Inflace, to je způsob okrádání lidí … lžou vám, že je 2,4 %.
+    cas: "58:59"
+  vazby:
+  - {na: zitko-2026-06-03-05, typ: posun}
+- id: zitko-2026-11-29-06
+  typ: tvrzeni
+  temata:
+  - konspirace-ceskoslovensko
+  nadpis: Zákon 542/1992 prezident nepodepsal, tudíž neplatí; reparace 29 bilionů = 2 miliony na hlavu (Zítko, 29. 11. 2026)
+  text: Opakuje, že rozdělení „ušili“ v Londýně Klaus s Mečiarem, Havel byl křivopřísežník a zákon 542/1992 je
+    neplatný, protože ho prezident nepodepsal; reparace 29 bilionů Kč znamenají asi 2 miliony korun na osobu.
+  citace:
+  - text: Ten podvodný vlastizrádný zákon … 542 z roku 1992 nepodepsal prezident republiky, tudíž není platný.
+    cas: "52:32"
+  vazby:
+  - {na: zitko-2026-11-27-20, typ: opakovani}
+- id: zitko-2026-11-29-07
+  typ: tvrzeni
+  temata:
+  - konspirace-ceskoslovensko
+  nadpis: Státní znak na mincích a bankovkách je podle jeho autora falešný — „platíte falešnými penězi v korporaci“
+    (Zítko, 29. 11. 2026)
+  text: S odkazem na autora státního znaku Jiřího Loudu tvrdí, že znak na mincích a bankovkách je falešný, takže
+    lidé „platí falešnými penězi v korporaci“; korporátní soudy jsou rovněž falešné (číslo DUNS).
+  citace:
+  - text: Pan autor státního znaku z Olomouce, pan Louda … řekl, že státní znak na mincích i bankovkách je falešný,
+      takže platíte falešnými penězi v korporaci.
+    cas: "08:31"
+  vazby:
+  - {na: zitko-2026-11-26-12, typ: souhlas}
+- id: zitko-2026-11-29-08
+  typ: tvrzeni
+  temata:
+  - covid-vakciny
+  nadpis: Covid jako „vakcinační holokaust“ s cílem vymazat paměť Čechoslováků; Čaputová „věděla“ (Zítko, 29. 11. 2026)
+  text: Opakuje, že některé šarže injekcí byly biologickou zbraní, šlo o masové vraždy, genocidu a sterilizaci
+    „původních rodů“ Československa s cílem redukovat obyvatelstvo a vymazat paměť; Zuzana Čaputová podle něj
+    věděla, „co se bude robiť s ľuďmi“.
+  citace:
+  - text: Byl tady vakcinační holokaust, organizovaně se tady prováděly masové vraždy s cílem vymazat paměť Čechoslováků.
+    cas: "01:03:09"
+  vazby:
+  - {na: zitko-2026-11-28-10, typ: opakovani}
+- id: zitko-2026-11-29-09
+  typ: postoj
+  temata:
+  - media-propaganda
+  nadpis: ČT má vrátit „podvodně zkasírované“ poplatky a platit odškodnění (Zítko, 29. 11. 2026)
+  text: Opakuje, že ČT si za 4,2 mil. USD „vybrala jednu stranu“, a má proto vrátit poplatky a platit odškodnění.
+  vazby:
+  - {na: zitko-2026-11-28-13, typ: opakovani}
+- id: zitko-2026-11-29-10
+  typ: tvrzeni
+  temata:
+  - kauzy
+  - politicky-system
+  nadpis: Tošovský rozprodal zlatý poklad, 95 % bank v cizích rukou; ODS „s Brňáky“ ukradla přes 100 miliard v bitcoinech
+    (Zítko, 29. 11. 2026)
+  text: |-
+    Tvrdí, že v 90. letech byly banky vykradeny (IPB, konsolidační agentura), Josef Tošovský „za pakatel“ rozprodal
+    zlatý poklad a dnes je přes 95 % bankovnictví v zahraničních rukou, takže peníze jsou vyváděny. ODS „spolu
+    s Brňáky“ (Blažek) podle něj ukradla v bitcoinech z prodeje drog přes 100 miliard korun a „nikdo nesedí“.
+  citace:
+  - text: Víc jak 95 % bankovnictví je v zahraničních rukách a peníze naše jsou vyváděny.
+    cas: "34:49"
+  osoby:
+  - {osoba: josef-tosovsky, vztah: negativni, kontext: 'Prý rozprodal zlatý poklad „za pakatel“'}
+  vazby:
+  - {na: zitko-2026-09-14-02, typ: souhlas}
+- id: zitko-2026-11-29-11
+  typ: tvrzeni
+  temata:
+  - konspirace-deep-state-qanon
+  nadpis: QFS vrátí lidem peníze ukradené přes kolaterální účty, z Vatikánu odvezeno 650 letadel zlata (Zítko, 29. 11. 2026)
+  text: Starý systém má podle něj podle pravidel TIER 4B / ISO 20022 nahradit kvantový finanční systém, který
+    lidem vrátí peníze ukradené přes kolaterální účty a „neživou právní fikci“, krytý zlatem a stříbrem — z Vatikánu
+    prý bylo odvezeno 650 letadel ukradeného zlata.
+  citace:
+  - text: Budou vráceny už s tím krytím zlatem a stříbrem, kdy z Vatikánu bylo odvezeno 650 narvaných letadel ukradeným
+      zlatem.
+    cas: "58:08"
+  vazby:
+  - {na: zitko-2026-11-23-05, typ: opakovani}
+- id: zitko-2026-11-29-12
+  typ: predikce
+  temata:
+  - konspirace-deep-state-qanon
+  nadpis: Zítko — 1. 12. začne přechod na QFS, Fed, MMF a SWIFT zmrazí operace, starý systém se „už nevrátí“ (29. 11. 2026)
+  text: Předčítá a potvrzuje zprávu, že 1. prosince přejde kvantový finanční systém do ostrého provozu, bankovní sítě
+    začnou „tiché vypínání“, Fed, MMF a SWIFT zmrazí přeshraniční operace, první vlnou budou USA, Nizozemsko, Indie,
+    Brazílie a Japonsko a EBS oznámí převod hodnot; po 1. 12. se starý systém „už nevrátí“.
+  citace:
+  - text: Po prvním prosinci se starý finanční systém, který jsem vám tady popsal … už nevrátí, protože ta změna
+      bude nevratná a nezvratná.
+    cas: "01:41:10"
+  vazby:
+  - {na: zitko-2026-11-13-06, typ: posun}
+  predikce:
+    horizont: 1. 12. 2026
+    horizont_do: 2026-12-01
+    stav: ceka
+- id: zitko-2026-11-29-13
+  typ: tvrzeni
+  temata:
+  - konspirace-deep-state-qanon
+  nadpis: Volby skončí s Q-phonem a hlasováním na blockchainu; do 18. 12. podvod prokazatelný, „20 % uvidíte“
+    (Zítko, 29. 11. 2026)
+  text: Opakuje, že falšování voleb (Dominion, Smartmatic) skončí, až bude distribuován Q-phone s hlasováním na
+    blockchainu, a že podvod s americkými volbami je do 18. 12. (45 dní) prokazatelný — do Vánoc „20 % určitě
+    uvidíte a konec filmu se vám bude líbit“.
+  citace:
+  - text: Tohle končí v okamžiku, kdy bude distribuován Q-phone, kvantový telefon, prostřednictvím kterého budete
+      na blockchainu hlasovat.
+    cas: "47:01"
+  vazby:
+  - {na: zitko-2026-11-28-08, typ: opakovani}
+  - {na: zitko-2026-11-22-53, typ: opakovani}
+- id: zitko-2026-11-29-14
+  typ: postoj
+  temata:
+  - konspirace-ceskoslovensko
+  - valka-ukrajina-prubeh
+  nadpis: Obnova ČSR jako cesta z „oprátky EU a NATO“ — podpora Ruska i Trumpa (jeho děti jsou „poloviční Čechoslováci“);
+    Harabinův soud „Rusko není agresor“ (Zítko, 29. 11. 2026)
+  text: |-
+    Obnova „nikdy nezrušeného“ Československa je podle něj nejjednodušší cestou z „oprátky Evropské unie a členství
+    v NATO“; podporu lze čekat od Ruska i od Trumpa, jehož tři děti s Ivanou Zelníčkovou jsou „poloviční
+    Čechoslováci“. Odkazuje na rozhodnutí slovenského soudu v kauze Štefana Harabina (13. 1. 2026), podle něhož
+    Rusko „není agresor“ a bojuje proti fašismu podle článků 106 a 107 Charty OSN.
+  citace:
+  - text: Nejjednodušším způsobem, jak se dostat z oprátky Evropské unie a členství v NATO, je obnova stále existujícího,
+      nikdy nezrušeného, fungujícího právního státu Československá republika.
+    cas: "01:07:34"
+  osoby:
+  - {osoba: donald-trump, vztah: pozitivni, kontext: 'Očekávaná podpora obnovy ČSR („poloviční Čechoslováci“)'}
+  - {osoba: stefan-harabin, vztah: pozitivni, kontext: 'Soud v jeho kauze prý konstatoval, že Rusko není agresor'}
+  vazby:
+  - {na: zitko-2026-11-27-29, typ: posun}
+- id: zitko-2026-11-29-15
+  typ: tvrzeni
+  temata:
+  - ceny-energie
+  nadpis: Plyn a elektřina zlodějsky předražovány přes lipskou burzu, energetické štítky = konfiskace domů; „Alenka
+    von Bankrock“ (Zítko, 29. 11. 2026)
+  text: Tvrdí, že ruský plyn i domácí elektřina jsou přes lipskou burzu „zlodějsky předražovány“ a energetické
+    štítky povedou ke konfiskaci domů (s odkazem na Babišových „700 tisíc domů“); ministryni financí Schillerovou
+    kvůli zadlužování nazývá „Alenkou von Bankrock“. Rothschildům podle předčítaného textu vládnou „satanští černí
+    mágové z reptiliánů“.
+  citace:
+  - text: Ruský plyn a naše vyráběná elektřina jsou přes Lipskou burzu zlodějsky předražována a prodávána lidem.
+    cas: "01:06:15"
+  osoby:
+  - {osoba: alena-schillerova, vztah: negativni, kontext: '„Alenka von Bankrock“ — zadlužování'}
+  vazby:
+  - {na: zitko-2026-11-28-24, typ: opakovani}
