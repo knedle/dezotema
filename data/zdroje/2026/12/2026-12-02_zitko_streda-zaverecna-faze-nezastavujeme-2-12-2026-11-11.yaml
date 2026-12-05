@@ -1,0 +1,327 @@
+zdroj:
+  id: 2026-12-02_zitko_streda-zaverecna-faze-nezastavujeme-2-12-2026-11-11
+  mluvci: zitko
+  kanal: Československo TV2 (jana peterkova official 3)
+  titul: Středa — Závěrečná fáze, nezastavujeme! Rodný list, QFS, Bílá aliance, Central Casting, „vysazené dveře“
+  datum: 2026-12-02
+  cas: "11:11"
+  url: https://m.facebook.com/watch/?v=1034187112458610&_rdr
+  prepis: prepisy/done/2026-12-05_Československo-TV2_16-reactions-3-comments-jana-peterkova-official-3-.txt
+  delka: "01:36:21"
+  rezim: standard
+  poznamka: Vysílání 2. 12. v 11:11 (soubor 5. 12. = datum stažení). Přepis je po 9. minutě rozsekaný a místy zkomolený.
+    Čtené příspěvky (Assange, Stassen, O'Neill, McCullough, „Hana Hana“ o QFS) zapsány jen tam, kde je Zítko
+    přejímá. Kissingerův citát čte kriticky. Zhruba půlhodinu běží záznam jeho soudu z 19. 2. 2025 (kauza
+    „vysazené dveře“), zapsán jen jeho komentář. Vynechány hudební klipy, reklama BEWIT a výzva k registraci.
+    Zapsán stoch. teror vůči kritikovi z Trenčína („dostanou je všechny“). Hraničně zapsány souhlas s popravou
+    Fauciho dvojníka a radost z úmrtí Buffetta („židozednář“, „padají jako mouchy“). Urážky soudkyně Rajfové
+    („uječená bába“) a transfobní poznámky o M. Obamové a B. Macronové nezapsány jako teror. Rozbor pomocným
+    agentem.
+vyroky:
+- id: zitko-2026-12-02-01
+  typ: tvrzeni
+  temata:
+  - konspirace-deep-state-qanon
+  nadpis: Úmrtí Buffetta a Michaela Caina jako „oznamování konců“ elit; herci v rolích budou na Vánoce doma
+    (Zítko, 2. 12. 2026)
+  text: |-
+    Zprávy o úmrtí Warrena Buffetta a herce Michaela Caina vykládá jako postupné „oznamování konců“ elit. Pro herce,
+    kteří v rámci Central Casting hrají popravené (Paul Walker za J. D. Vance), je to podle něj signál, že budou
+    na Vánoce doma. K rolím byli prý donuceni při vyjednávání o výši trestu. Na prosinec radí připravit popcorn,
+    vodu a trochu jídla.
+  citace:
+  - text: Mnozí byli donuceni k tomu, aby tyto role hráli v rámci třeba vyjednávání o výši trestu.
+    cas: "01:44"
+  - text: Je potřeba mít na prosinec nachystáno dost popcornu a samozřejmě i nějakou zásobu vody.
+    cas: "13:16"
+  osoby:
+  - {osoba: warren-buffett, vztah: negativni, kontext: '„Elitní představitel židozednářů“, přítel Gatese'}
+  - {osoba: jd-vance, vztah: negativni, kontext: '„Zrádce“, „namočený v adrenochromu“, hraje ho Paul Walker'}
+  vazby:
+  - {na: zitko-2026-12-01-11, typ: opakovani}
+- id: zitko-2026-12-02-02
+  typ: tvrzeni
+  temata:
+  - covid-vakciny
+  nadpis: Remdesivir a ventilátory jako „novodobé plynové komory“; „zločin číslo jedna“ je adrenochrom (Zítko, 2. 12. 2026)
+  text: Neizolovaný virus podle něj zabíjet nemohl, lidé umírali kvůli Remdesiviru a ventilátorům, které nazývá
+    „novodobými plynovými komorami“. Média byla najata ke strašení. Na první místo zločinů staví adrenochrom
+    a týrání dětí, teprve za nimi „vakcinační holokaust“. Policii a armádu vyzývá, aby se „postavily na správnou
+    stranu“.
+  citace:
+  - text: Takže to byly novodobé plynové komory, potom byly se strašením najaty média.
+    cas: "03:21"
+  - text: My, dezinformátoři a konspirátoři, kteří jsme měli od začátku pravdu.
+    cas: "04:02"
+  vazby:
+  - {na: zitko-2026-11-29-18, typ: posun}
+  - {na: zitko-2026-11-29-19, typ: opakovani}
+- id: zitko-2026-12-02-03
+  typ: predikce
+  temata:
+  - konspirace-deep-state-qanon
+  nadpis: Zítko — v první dekádě prosince „světla hasnou, zazní sirény“, globální stanné právo a čistka; možná
+    i JFK Jr. (2. 12. 2026)
+  text: |-
+    Čistka má být viditelná „už teď v první dekádě prosince“, i v Litoměřicích. Zhasnou světla, zazní sirény,
+    armády zaujmou pozice a bude aktivováno globální stanné právo. Nezačne válka, ale „globální čistka“ až
+    k poslednímu hejtrovi na Facebooku. V první dekádě prosince „možná“ uvidíme JFK Jr. Časové okno operace
+    končí 18. 12.
+  citace:
+  - text: Takže světla hasnou, doufejme, že to nebude nadlouho, zazní sirény, vojenské síly zaujmou své pozice, bude
+      aktivováno globální vojenské právo, martial law, a začne nikoli válka, kterou vás straší, ale globální čistka.
+    cas: "05:02"
+  - text: Možná už v první dekádě prosince uvidíme Johna Johna juniora.
+    cas: "11:32"
+  vazby:
+  - {na: zitko-2026-11-22-55, typ: posun}
+  - {na: zitko-2026-11-29-22, typ: posun}
+  - {na: zitko-2026-12-01-01, typ: opakovani}
+  predikce:
+    horizont: první dekáda prosince 2026 (do 10. 12.); okno do 18. 12.
+    horizont_do: 2026-12-10
+    stav: ceka
+- id: zitko-2026-12-02-04
+  typ: tvrzeni
+  temata:
+  - konspirace-deep-state-qanon
+  nadpis: Central Casting — 200 000 dvojníků a 900 hollywoodských herců; Biden je Jim Carrey, Netanjahu De Niro,
+    Trump Kevin Costner (Zítko, 2. 12. 2026)
+  text: |-
+    Ke klipu o dvojnících a k Trumpovu výroku, že „všichni byli popraveni vojenským tribunálem“ a veřejnost sledovala
+    herce, opakuje, že operace nasadila 200 000 dvojníků a 900 hollywoodských herců. Jako příklady jmenuje Jima
+    Carreyho za Bidena, Roberta De Nira za Netanjahua a Kevina Costnera za Trumpa. Dvojníky mají podle něj
+    i Pelosiová, Zelenskyj a Karel III. a Putin je „nová verze od roku 2010“. O Michelle Obamové a Brigitte
+    Macronové tvrdí, že jsou muži.
+  citace:
+  - text: 200 tisíc lidí, který se do toho zapojili, a 900 hollywoodských herců, asi v rámci vyjednávání nižších trestů
+      pro tyto herce.
+    cas: "57:20"
+  - text: Byli perfektně popraveni, to jsou slova Donalda Trumpa před dvěma hodinama.
+    cas: "01:00:55"
+  osoby:
+  - {osoba: donald-trump, vztah: pozitivni, kontext: 'Jeho slova o popravách bere jako potvrzení'}
+  - {osoba: joe-biden, vztah: negativni, kontext: 'Hraje ho Jim Carrey'}
+  - {osoba: barack-a-michelle-obamovi, vztah: negativni, kontext: 'Michelle je prý muž'}
+  vazby:
+  - {na: zitko-2026-11-30-05, typ: opakovani}
+  - {na: zitko-2026-11-24-08, typ: opakovani}
+- id: zitko-2026-12-02-05
+  typ: tvrzeni
+  temata:
+  - konspirace
+  nadpis: Rodný list jako „nákladový list otroka“ podle námořního práva; kdo se do sedmi let nepřihlásí, je
+    „ztracen na moři“ (Zítko, 2. 12. 2026)
+  text: |-
+    Opakuje, že rodný list je „certifikát o zboží“ podle námořního římského práva a že z člověka dělá „mrtvou
+    právní fikci“ psanou velkými písmeny. Prostředky se mají hromadit na kolaterálním účtu. Nově tvrdí, že kdo se
+    do sedmi let nepřihlásí jako živá bytost, je prohlášen za „ztraceného na moři“. Z člověka podle něj udělali
+    „neživé dvojče, placentu s pupeční šňůrou“.
+  citace:
+  - text: Rodný list je jako certifikát o zboží, jako nákladový list otroka v rámci námořního římského práva.
+    cas: "35:21"
+  vazby:
+  - {na: zitko-2026-12-01-02, typ: posun}
+- id: zitko-2026-12-02-06
+  typ: tvrzeni
+  temata:
+  - konspirace-deep-state-qanon
+  nadpis: QFS přešel 1. 12. do ostrého provozu v 209 státech, US Incorporation z roku 1871 zaniká, Fed, IRS a SWIFT
+    končí (Zítko, 2. 12. 2026)
+  text: Podle převzatého textu přešel QFS 1. 12. z testovací fáze do „ostrého globálního provozu“ v 209 státech.
+    Podle Zítka to znamená definitivní konec Fedu, MMF a SWIFT a zánik US Incorporation z roku 1871 i nekrytých
+    peněz. Q-phone je podle něj „distribuován už v prvních částech světa“ a každé dítě bude mít investiční účet.
+  citace:
+  - text: Čeká nás kvantový telefon, Q-Fone, který bude a je distribuován už v prvních částech světa.
+    cas: "07:44"
+  vazby:
+  - {na: zitko-2026-12-01-09, typ: posun}
+- id: zitko-2026-12-02-07
+  typ: postoj
+  temata:
+  - konspirace-ceskoslovensko
+  nadpis: Důkazů o ČSR je dost — teď je třeba jednat o mírové smlouvě s vítěznými mocnostmi; kdo má zastupovat
+    Čechoslováky? (Zítko, 2. 12. 2026)
+  text: |-
+    Zákon o zániku federace je podle něj neplatný, protože zanikla jen ČSFR, nikoli Československá republika,
+    a vlastizrada je „neoddiskutovatelná“. Už není třeba „shromažďovat 59. důkaz“. Řešit se má, jak vstoupit
+    do jednání o mírové smlouvě s vítěznými mocnostmi Ruskem, USA a Čínou, které ji po Šen-čenu chystají.
+    Posluchačů se ptá, kdo má Čechoslováky zastupovat. Obnovené ČSR bude mimo EU a NATO „v souladu s politikou
+    Ruska“.
+  citace:
+  - text: Je potřeba řešit už level, jakým způsobem vstoupit do jednání v rámci uzavření mírové smlouvy s vítěznými
+      mocnostmi.
+    cas: "41:00"
+  - text: Vyhlášením a zpětvzetím Československa se rázem ocitáme mimo Evropskou unii a mimo NATO, což je v naprostém
+      souladu s politikou Ruska.
+    cas: "44:40"
+  osoby:
+  - {osoba: vaclav-havel, vztah: negativni, kontext: 'Jako prezident ČSSR jmenoval vládu „jiného subjektu“'}
+  - {osoba: petr-pavel, vztah: negativni, kontext: 'Nepřijal výzvu k debatě, „dvojník“'}
+  vazby:
+  - {na: zitko-2026-12-01-14, typ: posun}
+  - {na: zitko-2026-11-27-29, typ: opakovani}
+- id: zitko-2026-12-02-08
+  typ: tvrzeni
+  temata:
+  - konspirace-ceskoslovensko
+  - suverenita-eu
+  nadpis: Reparace „dva miliony na hlavu“, 1 bilion ročně do zahraničí; bez odlivu by byl rozpočet přebytkový
+    (Zítko, 2. 12. 2026)
+  text: Opakuje, že z reparací by připadly „dva miliony na hlavu“ a že s odkazem na Rajchla z ČR ročně odtéká
+    1 bilion korun, jinak by byl rozpočet přebytkový. Kritizuje „zhovadilosti“ EU (energetické štítky, Green Deal,
+    drahá energie přes lipskou burzu).
+  citace:
+  - text: Kdyby ty peníze tady zůstaly, tak máme rozpočet přebytkový.
+    cas: "01:07:30"
+  osoby:
+  - {osoba: rajchl, vztah: pozitivni, kontext: 'Cituje jeho údaj o 1 bilionu ročně'}
+  vazby:
+  - {na: zitko-2026-11-27-30, typ: opakovani}
+- id: zitko-2026-12-02-09
+  typ: tvrzeni
+  temata:
+  - valka-ukrajina-prubeh
+  - konspirace-deep-state-qanon
+  nadpis: Ukrajina jako pračka peněz, biolaby a adrenochrom (Assange); McDonald's s lidskou DNA expandoval na Ukrajinu
+    (Zítko, 2. 12. 2026)
+  text: Souhlasně čte příspěvek připisovaný Julianu Assangeovi, podle něhož je válka na Ukrajině operace praní peněz.
+    Dodává, že obchod s drogami, lidmi, orgány a adrenochromem končí, „jak to nazval Putin, končí ples upírů
+    a satanistů“. McDonald's, v jehož mase prý byla nalezena lidská DNA, podle něj po odchodu z Ruska „zakotvil
+    na Ukrajině“.
+  citace:
+  - text: Obchodování s drogami, s lidmi, s orgány a zejména s adrenochromem, tyhle ty zvěrstva prostě končí.
+    cas: "15:50"
+  osoby:
+  - {osoba: julian-assange, vztah: pozitivni, kontext: 'Souhlasně čte jeho příspěvek'}
+  - {osoba: vladimir-putin, vztah: pozitivni, kontext: '„Končí ples upírů a satanistů“'}
+  vazby:
+  - {na: zitko-2026-11-26-08, typ: opakovani}
+- id: zitko-2026-12-02-10
+  typ: tvrzeni
+  temata:
+  - covid-vakciny
+  nadpis: Covid nebyl nemoc, ale plán (Stassen), nemoc z ozáření z 5G; Epsteinovy spisy zničí britskou monarchii
+    (Zítko, 2. 12. 2026)
+  text: K příspěvku právníka Petera Stassena (žaloba na Gatese, Rutteho a Bourlu) opakuje, že covid byl „plán“
+    a nemoc z ozáření z 5G, v Bergamu předcházelo 300 tisíc vakcín proti chřipce. Zveřejnění Epsteinových spisů
+    podle něj „zničí celou britskou monarchii“. Kanada má být 51. státem USA.
+  citace:
+  - text: Úplné zveřejnění Epsteinových spisů zničí celou britskou monarchii.
+    cas: "19:34"
+  osoby:
+  - {osoba: peter-stassen, vztah: pozitivni, kontext: 'Žaloba na Gatese, Rutteho a Bourlu'}
+  - {osoba: bill-gates, vztah: negativni, kontext: 'Žalován Stassenem'}
+  - {osoba: albert-bourla, vztah: negativni, kontext: 'Žalován Stassenem'}
+  - {osoba: mark-rutte, vztah: negativni, kontext: 'Žalován Stassenem'}
+  vazby:
+  - {na: zitko-2026-12-01-06, typ: opakovani}
+- id: zitko-2026-12-02-11
+  typ: postoj
+  temata:
+  - valka-nato-rusko
+  nadpis: Země vylučující Rusko z hokeje jsou „zbabělci“, Bush, Clinton a Obama zabili 11 milionů lidí (Zítko, 2. 12. 2026)
+  text: Státy včetně „korporátní ČR“, které nechtějí hrát hokej s Ruskem, označuje za „zbabělce“. Nikdo podle něj
+    neprotestoval, když za Bushe, Clintona a Obamy bylo zabito 11 milionů lidí.
+  citace:
+  - text: Tady je seznam zbabělců, bohužel je tam i naše korporátní Česká republika, který se bojej hrát hokej s Ruskem.
+    cas: "21:28"
+  vazby:
+  - {na: zitko-2026-11-27-08, typ: opakovani}
+- id: zitko-2026-12-02-12
+  typ: tvrzeni
+  temata:
+  - covid-vakciny
+  nadpis: Cholesterol 350 je v pořádku, vakcíny kvůli SV40 způsobují rakovinu, hexavakcíny „sračky“; CERN „stroj
+    satanistů na skoky v čase“ (Zítko, 2. 12. 2026)
+  text: |-
+    Souhlasně čte Barbaru O'Neill (cholesterol 350 je „naprosto v pořádku“) a Petera McCullougha. Vakcíny podle něj
+    kvůli SV40 způsobují rakovinu a hexavakcíny jsou „sračky“, které se stále píchají dětem. Farmaceutické firmy
+    vydělaly 60 miliard na vakcínách, léčba vedlejších účinků stála 500 miliard. Doporučuje ivermektin. CERN byl
+    podle něj „stroj satanistů na skoky v čase“.
+  citace:
+  - text: Otázka, jak dlouho lidstvo dopustí, aby ty sračky stále píchaly do dětí, obzvlášť škodlivé jsou ty hexavakcíny.
+    cas: "29:52"
+  - text: CERN byl stroj satanistů na skoky v čase.
+    cas: "32:26"
+  osoby:
+  - {osoba: barbara-o-neill, vztah: pozitivni, kontext: 'Souhlasně čte o cholesterolu'}
+  - {osoba: peter-mccullough, vztah: pozitivni, kontext: 'Souhlasně čte o vakcínách'}
+  vazby:
+  - {na: zitko-2026-11-26-25, typ: opakovani}
+- id: zitko-2026-12-02-13
+  typ: tvrzeni
+  temata:
+  - politicky-system
+  nadpis: Kauza „vysazené dveře“ — nejvyšší trest ze sedmi, soud je firma s IČO, „ČR jako korporace není právním
+    státem“ (Zítko, 2. 12. 2026)
+  text: |-
+    K záznamu svého soudu z 19. 2. 2025 tvrdí, že dostal nejvyšší trest ze sedmi obviněných (12 měsíců podmíněně
+    a dva roky zákazu pobytu v Praze). Soud je podle něj firma s IČO a podle čl. 37–42 Listiny je ČR jen veřejná
+    korporace, nikoli právní stát. Právo u nás má „ten, kdo ovládá ty, kteří mají zbraň“. Věří, že vývoj bude tak
+    dynamický, že i jeho tresty budou zrušeny.
+  citace:
+  - text: Česká republika jako veřejná korporace není právním státem.
+    cas: "01:24:18"
+  - text: U nás to právo probíhá tak, že pravdu má ten, kdo ovládá ty, který mají zbraň.
+    cas: "01:29:36"
+  osoby:
+  - {osoba: daniela-rajfova, vztah: negativni, kontext: '„Uječená bába soudkyně“'}
+  vazby:
+  - {na: zitko-2026-11-01-01, typ: posun}
+- id: zitko-2026-12-02-14
+  typ: stoch-teror
+  temata:
+  - konspirace-deep-state-qanon
+  nadpis: Čistka „až po posledního dementa“ na Facebooku — „ten Trenčín… dostanou je všechny“ (Zítko, 2. 12. 2026)
+  text: Globální čistka má podle něj zasáhnout „až po posledního dementa“, který hejtí v komentářích. Kritika
+    z Trenčína nazývá „totálním idiotem“ a „nejblbějším idiotem“ placeným systémem a s odkazem na Lavrova
+    vzkazuje, že „nikdo se neschová, dostanou je všechny“. Dehumanizace a výhrůžka trestem kritikům, jmenovaný
+    je jen přezdívkou, proto hraniční jako u dřívějšího výroku.
+  citace:
+  - text: Tak stále někteří totální idioti, včetně toho Trenčína, si myslí, že jeho páníčci ho ochrání. Ne, ne, ne,
+      nikdo se neschová, tak, jak říkal Sergej Lavrov, dostanou je všechny.
+    cas: "06:41"
+  osoby:
+  - {osoba: sas-z-trencina, vztah: negativni, kontext: '„Totální idiot“, „dostanou je všechny“'}
+  teror:
+    terc: kritik z Trenčína a „hejteři“ na Facebooku
+    hranicni: true
+  vazby:
+  - {na: zitko-2026-11-24-04, typ: opakovani}
+- id: zitko-2026-12-02-15
+  typ: stoch-teror
+  temata:
+  - covid-vakciny
+  nadpis: Fauciho dvojník „bude tento týden popraven“ (Zítko, 2. 12. 2026)
+  text: Lidé podle něj uvěřili „gaunerům typu Fauci“, jehož dvojník bude „tento týden“ popraven na základě rozsudku
+    admirála Crandalla. Za HIV/AIDS i prasečí chřipkou podle něj také stál Fauci.
+  citace:
+  - text: Uvěřili gaunerům typu Fauci, kdy i dvojník bude tento týden na základě rozsudku z minulého týdna admirála
+      Crandalla popraven.
+    cas: "47:57"
+  osoby:
+  - {osoba: anthony-fauci, vztah: negativni, kontext: '„Gauner“, jeho dvojník má být popraven'}
+  teror:
+    terc: Anthony Fauci
+    hranicni: true
+  vazby:
+  - {na: zitko-2026-12-01-15, typ: opakovani}
+- id: zitko-2026-12-02-16
+  typ: stoch-teror
+  temata:
+  - konspirace-deep-state-qanon
+  nadpis: Buffett „židozednář“, elity „padají jako mouchy“ — „dobrá zpráva“ (Zítko, 2. 12. 2026)
+  text: Úmrtí Warrena Buffetta komentuje označením „elitní představitel židozednářů a iluminátských elit“ a radostí,
+    že elity „padají jako mouchy“ a je to „dobrá zpráva“. Antisemitská nálepka a schvalování smrti bez výzvy
+    k násilí, proto hraniční.
+  citace:
+  - text: Samozřejmě elitní představitel židozednářů a těchto ilumináckých elit, přítel Billa Gatese.
+    cas: "00:40"
+  - text: Padaj jako mouchy, postupně jsou oznamovány konce a je to dobrá zpráva.
+    cas: "00:51"
+  osoby:
+  - {osoba: warren-buffett, vztah: negativni, kontext: '„Židozednář“, jeho smrt je „dobrá zpráva“'}
+  teror:
+    terc: Warren Buffett a „židozednářské elity“
+    hranicni: true

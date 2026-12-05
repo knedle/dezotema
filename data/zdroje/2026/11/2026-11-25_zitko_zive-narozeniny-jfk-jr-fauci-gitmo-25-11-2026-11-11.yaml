@@ -94,6 +94,7 @@ vyroky:
     vyhodnoceni:
     - {datum: 2026-11-30, text: '30. 11. Zítko ohlašuje Fauciho rozsudek smrti „v repríze“ znovu na „tento týden“ a zároveň tvrdí, že odplata „už byla vyřešena“ (festival dvojníků) — viz [pondělní zpravodajství](/zdroje/2026-11.md#2026-11-30_zitko_pondelni-zpravodajstvi-30-11-2026-11-11).', stav: ceka}
     - {datum: 2026-12-01, text: '1. 12. znovu: Fauciho (už dvojníka) „čeká exekuce tento týden“ — viz [úterní vysílání](/zdroje/2026-12.md#2026-12-01_zitko_uterni-vakcina-informaci-1-12-2026-19-52).', stav: ceka}
+    - {datum: 2026-12-02, text: '2. 12.: Fauciho dvojník „bude tento týden popraven“ — k 2. 12. tedy neproběhlo, termín posunut — viz [středeční vysílání](/zdroje/2026-12.md#2026-12-02_zitko_streda-zaverecna-faze-nezastavujeme-2-12-2026-11-11).', stav: ceka}
 - id: zitko-2026-11-25-05
   typ: stoch-teror
   temata:
