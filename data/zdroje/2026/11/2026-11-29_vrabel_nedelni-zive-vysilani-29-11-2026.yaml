@@ -1,0 +1,506 @@
+zdroj:
+  id: 2026-11-29_vrabel_nedelni-zive-vysilani-29-11-2026
+  mluvci: vrabel
+  kanal: Ladislav Vrabel
+  titul: Pravidelné nedělní živé vysílání 29. 11. 2026
+  datum: 2026-11-29
+  cas: "21:00"
+  url: https://www.facebook.com/100087923704145/videos/1458741062542158
+  prepis: prepisy/done/2026-11-29_Ladislav-Vrabel_Pravidelné-nedělní-živé-vysílání-ve-21h.txt
+  delka: "01:59:48"
+  rezim: vrabel
+  poznamka: "Pravidelné nedělní vysílání (první adventní neděle, téměř 2 h), Vrabel mluví sám, Zuzka v režii jen sbírá dotazy a opravuje ho. Úvod (do cca 19. min) je duchovně-osobní (dětství, drogy, buddhismus, Ježíš), poté komentář k ČR (Pavel vs. Zůna, záložáci), válce a eskalaci, chat control, nové lékové reformě EU, zadlužování a hotovosti, kauza manželky Bojany (sbírka na odkup pohledávky) a odpovědi na dotazy (drogy, Sládek a prezidentská volba, prodej metra, změna systému, Ukrajina). 32 témat v denním přehledu, 26 výroků (z toho 7 predikcí a 2 hraniční stochastický teror). Stochastický teror: oba případy hraniční. (1) soudkyně, která odsoudila Tomáše Hrdličku, „by měla mít i do vězení“ (výzva k trestu, jméno neuvedeno); (2) lidé, kteří Vrabela likvidovali (insolvenční správce Koubek a další) — Vrabel přiznává chuť „zakroutit krkem“, ale výslovně vyzývá, aby nikdo nikoho neubližoval (dehumanizace ani výzva k násilí nezazněly). Čistě osobní pasáže (rodina, dětství, vzpomínky) a poděkování/výzvy ke sdílení jsou vynechány nebo jen v přehledu. Zpracováno vlastním čtením celého přepisu, citace ověřeny v přepisu."
+  prehled:
+  - tema: Adventní úvod — dětství, drogy, vesmír bez hranic, Ježíš jako „obyčejný člověk“
+    text: popisuje, jak ho formovalo čtení, drogy a meditace, tvrdí, že svět je jen proces bez pevných hranic, a Ježíše i Budhu pokládá za „obyčejné“ lidi, kteří se zastavili a uslyšeli pravdu.
+  - tema: Pavel kritizuje Zůnu a „rozděl a panuj“
+    text: Pavlova kritika Zůny je podle něj uměle vytvořený spor, který má rozdělit společnost na prováleční a protiváleční tábor, zatímco skutečná opozice proti válce je likvidována.
+    vyrok: vrabel-2026-11-29-01
+  - tema: Záložáci a britští veteráni
+    text: nový zákon o povolávání záložáků už v míru i dopis britských velitelů 100 tisícům veteránů ukazují podle něj přípravu na válku.
+    vyrok: vrabel-2026-11-29-02
+  - tema: Normalizace války v médiích
+    text: média oslavují české zbraně, muniční iniciativu i unijní peníze na zbrojení, jako by válka byla něco skvělého.
+    vyrok: vrabel-2026-11-29-02
+  - tema: Zacharová a zbrojní firmy jako legitimní cíl
+    text: pouští video Zacharové a vykládá, že civilní zaměstnanci zbrojních firem jsou pro Rusko legitimní vojenský cíl, a vyzývá je, aby se zachovali s ohledem na svůj život.
+    vyrok: vrabel-2026-11-29-03
+  - tema: Rusko nelze porazit, eskalace na hranicích
+    text: Evropa ani samotné NATO Rusko podle něj nepřemůžou, a při střetu sil se dojde k jaderným zbraním; popisuje zostřování (Polsko, Finsko, Estonsko, Sarmat, „muslimské NATO“).
+    vyrok: vrabel-2026-11-29-04
+  - tema: Odmítání vojny a lov lidí na Ukrajině
+    text: varuje, že i u nás se brannost změnila a že v případě války nikdo nebude moci odmítnout, jak ukazuje násilná mobilizace na Ukrajině.
+    vyrok: vrabel-2026-11-29-05
+  - tema: Video z parlamentu o Ukrajincích v ČR
+    text: pouští projev poslance o 52 % Čechů proti dalším Ukrajincům a o 47 tisících Ukrajinců v Plzni, a dodává, že ČR má nejvíc Ukrajinců na hlavu a ti mohou jít i do policie.
+    vyrok: vrabel-2026-11-29-05
+  - tema: Dotaz na drogy na stres
+    text: odpovídá, že od roku 1997 prakticky žádné drogy neužívá, na stres používá meditaci a občas kouří.
+  - tema: Cíle nejmocnějších, chat control a identifikace na sítích
+    text: tvrdí, že chat control 1 už platí, chat control 2 ho udělá povinným a EU brzy bude vyžadovat identifikaci při přístupu na sociální sítě; umělá inteligence prý zahltí policii.
+    vyrok: vrabel-2026-11-29-06
+  - tema: EU přebírá pravomoci a daně; Pavel vs. SPD jako divadlo
+    text: emisní povolenky, daň z elektroniky i rozpočet EU jsou podle něj cesty, jak EU přebírá výběr daní, a spoření Evropanů se má přesměrovat do zbrojení; spor Pavla a SPD jen odvádí pozornost.
+    vyrok: vrabel-2026-11-29-08
+  - tema: Migrace, Milán a grooming
+    text: Evropa podle něj „padá“, migranti kradou a znásilňují (Milán, Oslo, grooming) a migrační pakt má národy rozpustit.
+    vyrok: vrabel-2026-11-29-09
+  - tema: Zadlužení Západu a Evropské unie
+    text: státy dluží kolem 100 % HDP, Německo a Francie nemohou tisknout peníze a EU se rozpadne do území plného násilí, zákazů a policie.
+    vyrok: vrabel-2026-11-29-09
+  - tema: Nová léková reforma EU
+    text: čte tři články reformy a tvrdí, že Komise bude moci udělit nouzovou registraci léku bez parlamentu a před úplnými klinickými údaji, což je „legalizace“ postupu z covidu.
+    vyrok: vrabel-2026-11-29-10
+  - tema: Odsouzení Tomáše Hrdličky
+    text: rozsudek je podle něj protiprávní, soudkyně zneužila moc k trestání názoru a měla by sama jít do vězení.
+    vyrok: vrabel-2026-11-29-11
+  - tema: Russell Brand ve vězení
+    text: Brandův trest 10,5 roku označuje za vymyšlený a nesmyslný, jen dodává, že Brand udělal chybu, když věřil v britský soudní systém (opakuje).
+    vyrok: vrabel-2026-11-22-11
+  - tema: Rozprodej stanic metra v Praze
+    text: nová rada schválila prodej Kačerova a další stanice se prodávají za hubičku, žádná světová metropole není tak hloupá; rozprodali celou republiku a peníze jsou rozkradené.
+    vyrok: vrabel-2026-11-29-13
+  - tema: Půjčka Ukrajině jako dluh, který se platí před rozpočtem
+    text: dluh pro Ukrajinu je podle něj „past“, protože se splácí přednostně a nikdo ho už v rozpočtu nemůže kritizovat; formulka „neručíme“ je jen obálka.
+    vyrok: vrabel-2026-11-29-14
+  - tema: Zákaz hotovosti, registr zlata a finanční postih
+    text: EU připravuje centrální registr zlata, stříbra a elektroniky a zákaz hotovosti, takže půjde za názor udělit finanční trest, například výběr jen 200 Kč na den.
+    vyrok: vrabel-2026-11-29-15
+  - tema: Odložený soud s Vrabelem
+    text: předevčírem byl odložen další jeho soud, který už dvakrát vyhrál, protože se podle něj nedá prokázat to, co na něj vymýšlejí.
+  - tema: Demonstrace 2022 a kauza manželky Bojany
+    text: podle usnesení hospodářské kriminálky peníze od lidí nebyly jeho odměnou; insolvenční správce je zahrnul do podstaty a soud bez dokazování uložil Bojaně platit, což označuje za organizovaný zločin.
+    vyrok: vrabel-2026-11-29-17
+  - tema: Sbírka na odkup pohledávky Bojany
+    text: spolek Rodina Česká republika na prvním místě sbírá do 23. 12. na odkup pohledávky, aby ji nekoupili vymahači; je dojatý, kolik lidí přispělo.
+  - tema: Trestní oznámení na slovenskou poslankyni kvůli hře GTA
+    text: stíhání za střelbu na duhovou vlajku ve hře pokládá za šílenost a spíš za diagnózu než trestný čin.
+  - tema: Prezidentská volba a Sládek
+    text: kandidatura bude „panoptikum“ a vyhraje kandidát doporučený globalistickými médii; sám je na prezidenta ještě mladý a bude podporovat Sládka, pravděpodobně i volit.
+    vyrok: vrabel-2026-11-29-18
+  - tema: Nízká sledovanost jako výhoda
+    text: skutečná sledovanost je nižší než uváděná, ale je to dobře, protože při větší by ho někdo zabil, zastřelil nebo zavřel, a mezitím se buduje silné jádro bez struktury moci.
+  - tema: Jak jsme to mohli dopustit
+    text: rozkrádání majetku se dělo celou dobu a dnes je dobré, že máme sociální sítě jako poslední šanci probudit lidi, než AI přepíše veřejné mínění.
+  - tema: Buddhistická proroctví a Kali Juga
+    text: podle Kali Jugy se lidé budou dožívat jen 25 let a nebude už ani Budha; doporučuje vedle politiky pracovat na vnitřním rozvoji.
+    vyrok: vrabel-2026-11-29-20
+  - tema: Dluh jako past — Heineken a covidové dotace
+    text: dluhy se podle něj vytvářejí uměle (Heineken, dotační podvod), jemu se stát za covid „vymyslel“ vinu, a nejhorší, co mohou udělat, je obvinění ze sexuálního trestného činu.
+    vyrok: vrabel-2026-11-22-12
+  - tema: Změna systému místo změny lidí
+    text: celý systém je „totalitně skorumpovaný“, nezmění ho ani Vrabel s 15 % ve volbách, a je nutná změna systému a nenásilná revoluce.
+    vyrok: vrabel-2026-11-29-21
+  - tema: Odposlech telefonů, schůzky bez mobilů a 6G
+    text: telefony i televize poslouchají, lidé se budou muset scházet bez mobilů a 6G síť bude jako organismus, který všechny sleduje (opakuje).
+    vyrok: vrabel-2026-05-02-02
+  - tema: Insolvenční správce a odmítnutí násilí
+    text: olomoucký insolvenční správce je podle něj podvodník, přesto vyzývá, aby se nikdo nepokoušel lidem, kteří ho zničili, ublížit, ač sám měl chuť „zakroutit krkem“.
+    vyrok: vrabel-2026-11-29-22
+  - tema: Ukrajina, mír a „půjdeme na řadu my“
+    text: Rusko Ukrajinu dobude tak jako tak, nejlepší pro ni je vyjednat mír, a pokud válka pokračuje, po Ukrajincích půjdou Češi, Poláci a další; posluchače vyzývá, aby se připravili.
+    vyrok: vrabel-2026-11-29-23
+vyroky:
+- id: vrabel-2026-11-29-01
+  typ: postoj
+  temata:
+  - politicky-system
+  - nato-zbrojeni-militarizace
+  nadpis: Pavlova kritika Zůny je uměle vytvořený spor „rozděl a panuj“ — Zůna nic nebrzdí, válku připravují všichni (Vrabel, 29. 11. 2026)
+  text: 'Vrabel tvrdí, že prezident Pavel kritizuje ministra obrany Zůnu (za bránění generálovi Hlaváčovi v cestě na Ukrajinu, omezování výdajů a „2 % stačí“) jen proto, aby vznikl konflikt: odpůrci války se pak automaticky přikloní k SPD, zatímco skutečná opozice proti válce je zatýkána a finančně likvidována. Podle něj Zůna žádnou brzdu nepředstavuje, s NATO a USA spolupracuje, rozpočet musí utratit a generální štáb pod ním přitom prosazuje zákon o povolávání záložáků. Přirovnává to k předchozím sporům před cestou Pavla do Ankary.'
+  citace:
+  - text: Jde o to, když se jde do války, tak je potřeba potlačit opozici proti válce.
+    cas: "20:32"
+  - text: To, co říká Petr Pavel, to není pravda. To je uměle vytvořený fake, uměle vytvořená chiméra, že by Zůna tady dělal něco jako nějaký mír.
+    cas: "25:03"
+  - text: Rozděl a panuj. To znamená rozdělit na dvě částky a vládnout.
+    cas: "21:57"
+  osoby:
+  - {osoba: petr-pavel, vztah: negativni, kontext: 'Podle Vrabela kritikou Zůny uměle rozděluje společnost a přitom sám připravuje válku'}
+  - {osoba: jaromir-zuna, vztah: negativni, kontext: 'Podle Vrabela jezdí na akce NATO a válku nebrzdí, spor s ním je jen divadlo'}
+  - {osoba: spd, vztah: negativni, kontext: 'Označena za „falešnou koalici“, která se jako protiválečná jen prezentuje'}
+  vazby:
+  - {na: vrabel-2026-11-26-10, typ: posun}
+  podtema: Rozdělování společnosti
+- id: vrabel-2026-11-29-02
+  typ: tvrzeni
+  temata:
+  - nato-zbrojeni-militarizace
+  - media-propaganda
+  nadpis: Zákon o povolávání záložáků v míru, britští veteráni a „normalizace války“ v médiích (Vrabel, 29. 11. 2026)
+  text: 'Vrabel upozorňuje, že generální štáb a ministerstvo obrany chtějí zákon, který by dovolil povolat zálohy už v době míru (dnes jen při stavu ohrožení nebo válce), a že britští velitelé napsali 100 tisícům veteránů s výzvou, aby se připravili na válku. Tvrdí, že se válka v médiích normalizovala: každý ukrajinský úspěch se oslavuje díky „českým zbraním“ a muniční iniciativě a články o zbrojení se píší jako o něčem skvělém. Dodává, že vyhlídka lepší budoucnosti je podle něj možná až po válce.'
+  citace:
+  - text: Chtějí udělat nový zákon, aby mohli povolat záložáky už dneska v době míru do armády.
+    cas: "26:19"
+  - text: Ta válka se tak normalizovala, že v každém článku, v každé reportáži, když Ukrajinci něco zničí, když zabijou nějaký lidi, tak je to oslava.
+    cas: "29:03"
+  vazby:
+  - {na: vrabel-2026-11-21-10, typ: posun}
+  podtema: Příprava na válku
+- id: vrabel-2026-11-29-03
+  typ: tvrzeni
+  temata:
+  - valka-nato-rusko
+  nadpis: Zacharová — civilní zaměstnanci zbrojovek jsou pro Rusko „legitimní vojenský cíl“, Vrabel varuje pracovníky (Vrabel, 29. 11. 2026)
+  text: 'Vrabel pouští video ruské mluvčí Zacharové, podle níž jsou civilní zaměstnanci zahraničních firem zapojených do obrany a útoku na Rusko legitimním vojenským cílem a nemohou se odvolávat na občanství neutrálních států. Vrabel to vykládá tak, že lidé vyrábějící drony například v Písku jsou pro Rusko legitimní cíl, a na konci vysílání je osobně vyzývá, aby si vážili života a rodin, protože „žádný peníze vám za to nestojí“.'
+  citace:
+  - text: Ti lidé, který v Písku vyrábí drony, ty drony se potom použijí na Ukrajině, tak pro Ruskou federaci jsou považovaný za legitimní vojenský cíl.
+    cas: "32:25"
+  - text: Mějte rádi svůj život, mějte rádi svoje rodiny. Žádný peníze vám za to nestojí.
+    cas: "1:55:45"
+  osoby:
+  - {osoba: marie-zacharova, vztah: neutralni, kontext: 'Referuje o jejím prohlášení, že zbrojní firmy v EU jsou legitimní cíl'}
+  vazby:
+  - {na: vrabel-2026-11-23-15, typ: posun}
+  podtema: Eskalace
+- id: vrabel-2026-11-29-04
+  typ: tvrzeni
+  temata:
+  - valka-nato-rusko
+  - jaderne-zbrane
+  nadpis: Rusko nelze porazit — Evropa na to nemá a při střetu NATO s Ruskem dojde na jaderné zbraně; eskalace na hranicích (Vrabel, 29. 11. 2026)
+  text: 'Vrabel opakuje, že Evropa nemá sílu Rusko porazit a že ani celé NATO jistě nevyhraje, protože Rusko má v řadě oblastí lepší technologie; při poměřování sil by se prý došlo k jaderným zbraním, v nichž jsou podle něj Rusové lepší. Jako doklad zostřování uvádí kumulaci vojsk v Polsku a Finsku, uzavření hranic Estonska, poplachy v Kaliningradu, nasazení Sarmatu a ratifikaci dohody Turecka, Saúdské Arábie a Pákistánu („muslimské jaderné NATO“) i Trumpovo ponechání amerických vojáků v Evropě. Nevylučuje, že nejdřív bude válka a pak „po válce“ lépe.'
+  citace:
+  - text: My je nemůžeme porazit. Prostě nemáme jak je porazit.
+    cas: "33:10"
+  - text: Když se budou poměřovat síly, tak dojde na jaderné zbraně.
+    cas: "33:44"
+  - text: Prostě přeostřuje se každý den.
+    cas: "34:04"
+  osoby:
+  - {osoba: donald-trump, vztah: neutralni, kontext: 'Podle Vrabela chce nechat americké vojáky v Evropě kvůli ruské agresi'}
+  vazby:
+  - {na: vrabel-2026-11-15-04, typ: posun}
+  podtema: Eskalace
+- id: vrabel-2026-11-29-05
+  typ: tvrzeni
+  temata:
+  - valka-ukrajina-prubeh
+  - migrace
+  nadpis: Násilná mobilizace na Ukrajině jako vzor — „proč by to nemohli udělat nám“; Ukrajinci v policii a v ČR (Vrabel, 29. 11. 2026)
+  text: 'Vrabel varuje lidi, kteří říkají, že nepůjdou válčit, že se změnily zákony o odvodech (i na ženy) a že na Ukrajině se původně dobrovolníci změnili v lidi chytané na ulicích za použití zbraní, takže pokud bude režim chtít, bude „brát lidi z ulic“. Pouští projev poslance o 52 % lidí proti dalším Ukrajincům a o 47 tisících Ukrajinců v Plzni a tvrdí, že ČR má na hlavu nejvíc Ukrajinců, kteří mohou jít do policie a při případném lovu lidí by mohli být využiti. Neřadí se mezi strašitele, ale není si jistý, že válka ČR mine.'
+  citace:
+  - text: Nemyslete si, že pokud dojde na to, že půjdeme do války s Ruskem, že se tomu někdo vyhne.
+    cas: "37:18"
+  - text: Prostě nebyl bych až zas tak jistý, že válka v Českou republiku mine.
+    cas: "41:35"
+  vazby:
+  - {na: vrabel-2026-11-25-19, typ: posun}
+  podtema: Branná povinnost
+- id: vrabel-2026-11-29-06
+  typ: tvrzeni
+  temata:
+  - digitalni-kontrola
+  - dsa-cenzura
+  nadpis: Chat control 1 už platí, chat control 2 ho udělá povinným — umělá inteligence bude číst zprávy a hlásit policii (Vrabel, 29. 11. 2026)
+  text: 'Vrabel tvrdí, že za cílem nejmocnějších skupin je vládnout navždy a mít všechny pod kontrolou. Chat control 1 už v EU platí a umožňuje poskytovatelům číst všechny zprávy včetně příloh; chat control 2 (6. kolo jednání bez dohody, další 8. 12.) ho má udělat povinným, takže platformy budou obsah stahovat a kontrolovat umělou inteligencí v reálném čase. Podle Vrabela to zahltí policii falešnými hlášeními a poslouží k zatýkání za soukromé zprávy (např. „podporu Rusku“ nebo tričko s písmenem Z); důvod ochrany dětí označuje za zástupný, protože rodiče mají nástroje v telefonech.'
+  citace:
+  - text: Všechny zprávy mají právo na těch svojich serverech přečíst a zkontrolovat, včetně příloh.
+    cas: "48:52"
+  - text: Tohle je věc totalitarismem totálním.
+    cas: "53:37"
+  vazby:
+  - {na: vrabel-2026-07-09-01, typ: posun}
+  podtema: Chat control
+- id: vrabel-2026-11-29-07
+  typ: predikce
+  temata:
+  - digitalni-kontrola
+  nadpis: Vrabel — EU velmi brzy bude po každém vyžadovat identifikaci při přístupu na sociální sítě (29. 11. 2026)
+  text: Vrabel předpovídá, že EU „velmi brzo“ bude po všech uživatelích požadovat prokázání totožnosti při přihlášení na sociální sítě, formálně kvůli ověření, že nejde o dítě, takže zmizí anonymní profily.
+  citace:
+  - text: Evropská unie bude velmi brzy vyžadovat po každém člověku, aby se prokázal svojí identifikací, když bude přistupovat na sociální sítě.
+    cas: "49:19"
+  predikce:
+    horizont: velmi brzy (neurčeno)
+    stav: ceka
+- id: vrabel-2026-11-29-08
+  typ: tvrzeni
+  temata:
+  - suverenita-eu
+  - nato-zbrojeni-militarizace
+  nadpis: EU přebírá pravomoci a výběr daní (ETS, daň z elektroniky), spoření Evropanů se přesměrují do zbrojení — „Česká republika končí“ (Vrabel, 29. 11. 2026)
+  text: 'Vrabel tvrdí, že EU se pomalu mění na totální řídící centrum: emisní povolenky a daň z elektroniky považuje za způsob, jak EU získá vlastní zdroje, rozhodování o rozpočtu (včetně zemědělců) se přesouvá do Bruselu a program „Savings and Investments“ má převést úspory Evropanů do zbrojení, k čemuž je nutné kontrolovat příběh o Ukrajině. Podle něj všichni čeští politici posledních 30 let pracují na růstu pravomocí EU a spory typu Pavel–SPD jsou divadlo, které společnost dělí; skutečně se prý děje to, že „Česká republika končí“.'
+  citace:
+  - text: Co myslíte, že jsou ETS-ky? Ty emisní povolenky. To je jenom způsob, jak Evropská unie může vybírat daně.
+    cas: "55:00"
+  - text: Všichni pracujou na tom, aby Evropská unie měla víc a víc pravomocí.
+    cas: "56:20"
+  - text: Ale to, co se ve skutečnosti děje, tak Česká republika končí.
+    cas: "57:05"
+  osoby:
+  - {osoba: ursula-von-der-leyen, vztah: negativni, kontext: 'Podle Vrabela usiluje o převod úspor Evropanů do zbrojení'}
+  - {osoba: petr-pavel, vztah: negativni, kontext: 'Jeho spor se Zůnou je podle Vrabela divadlo pro rozdělení společnosti'}
+  vazby:
+  - {na: vrabel-2026-11-11-04, typ: posun}
+  podtema: Přesun pravomocí do EU
+- id: vrabel-2026-11-29-09
+  typ: tvrzeni
+  temata:
+  - migrace
+  - suverenita-eu
+  nadpis: Migrace, Milán a grooming; zadlužený Západ a EU jako území „plné lidí z Afriky a násilí“ (Vrabel, 29. 11. 2026)
+  text: 'Vrabel říká, že Evropa „padá“: migranti podle něj v Miláně házejí kameny a zapalují budovy, grooming a hromadná znásilnění jsou roky běžné (uvádí Kolín, Hamburk, Oslo), ale už se prý nezveřejňují. Migrační pakt má podle něj rozpustit národy a udělat z celé EU „Západ“, který funguje na vykořisťování chudých a na zadlužení (státy kolem 100 % HDP, Německo a Francie nemohou tisknout peníze, ČR bude stažena s nimi). Předpovídá, že EU bude územím plným lidí z Afriky a Blízkého východu, násilí, nefunkční ekonomiky, zákazů a policie, a že to bude horší, než dnes.'
+  citace:
+  - text: Migranti prostě kradou, znásilňou, přepadávají i za bílýho dne, i za tmy.
+    cas: "58:26"
+  - text: Ten migrační pakt má sloužit k tomu, aby se celá Evropská unie vyvíjela stejně.
+    cas: "59:20"
+  - text: Evropská unie, jak to tak vypadá, bude z ní území, který bude plný lidí z Afriky, z Blízkého východu, plný násilí, plný nefunkční ekonomiky.
+    cas: "1:00:49"
+  osoby:
+  - {osoba: petr-fiala, vztah: negativni, kontext: 'Jeho „patříme na Západ“ Vrabel uvádí jako postoj těch, kdo tento úpadek přehlížejí'}
+  vazby:
+  - {na: vrabel-2026-11-22-10, typ: posun}
+  podtema: Úpadek Západu
+- id: vrabel-2026-11-29-10
+  typ: tvrzeni
+  temata:
+  - covid-vakciny
+  - suverenita-eu
+  nadpis: Nová léková reforma EU — Komise bez parlamentu může udělit nouzovou registraci léku ještě před předložením údajů (Vrabel, 29. 11. 2026)
+  text: 'Vrabel čte tři články nové lékové reformy EU (největší od roku 2004) a vykládá je tak, že Komise bude moci za stavu ohrožení veřejného zdraví udělit dočasnou registraci přípravku ještě před úplnými klinickými údaji a bez hlasování Evropského parlamentu. Tvrdí, že to, co von der Leyenová dělala za covidu, bude nově legální, a povinné očkování by pak podle něj formálně schválila česká vláda na základě doporučení EU.'
+  citace:
+  - text: Takže to, co udělala Určula von der Leyen v covidu, tak teď bude dělat legálně.
+    cas: "1:03:05"
+  - text: Pfizer dostane registraci ještě před tím, než budou vůbec nějaké klinické studie, než se to aplikuje na lidi.
+    cas: "1:03:24"
+  osoby:
+  - {osoba: ursula-von-der-leyen, vztah: negativni, kontext: 'Podle Vrabela jí reforma legalizuje covidový postup nouzových registrací'}
+  - {osoba: andrej-babis, vztah: negativni, kontext: 'Podle Vrabela by povinné očkování schválil na doporučení EU'}
+  podtema: Léková reforma
+- id: vrabel-2026-11-29-11
+  typ: postoj
+  temata:
+  - dsa-cenzura
+  - politicky-system
+  nadpis: Rozsudek nad Hrdličkou je protiprávní — soudkyně zneužila moc k trestání názoru (Vrabel, 29. 11. 2026)
+  text: 'Vrabel opakuje, že odsouzení Tomáše Hrdličky za nošení písmene Z je nesmysl: Hrdlička má právo na politický projev, soudkyně neprokázala úmysl schvalovat válečné zločiny a vnutila vlastní politický výklad. Považuje to za vážné poškození společnosti, protože soudce zneužívá moc k trestání lidí za to, co si myslí; sám je však proti trestu odnětí svobody obecně.'
+  citace:
+  - text: To je absolutně protiprávní to, co udělala ta soudkyně.
+    cas: "1:05:12"
+  - text: Když soudce zneužije svojí moc, aby trestal lidi za něco, co on si myslí.
+    cas: "1:05:23"
+  osoby:
+  - {osoba: tomas-hrdlicka, vztah: pozitivni, kontext: 'Odsouzen za symbol Z, podle Vrabela neprávem'}
+  vazby:
+  - {na: vrabel-2026-11-23-01, typ: opakovani}
+  podtema: Svoboda slova
+- id: vrabel-2026-11-29-12
+  typ: stoch-teror
+  temata:
+  - dsa-cenzura
+  nadpis: Soudkyně, která odsoudila Hrdličku, „by měla mít i do vězení“ (hraniční)
+  text: (hraniční — výzva k trestu odnětí svobody pro nejmenovanou soudkyni, kterou Vrabel obviňuje ze zneužití moci; zároveň dodává, že je obecně proti vězení, a dehumanizace nezazněla; jméno soudkyně neuvedeno)
+  citace:
+  - text: To by měla i do vězení za tohleto. A víte, že jsem proti vězení, ale tohleto jsou strašně silný zásahy do společnosti.
+    cas: "1:05:15"
+  teror:
+    terc: soudkyně, která odsoudila Tomáše Hrdličku (jméno neuvedeno)
+    hranicni: true
+- id: vrabel-2026-11-29-13
+  typ: tvrzeni
+  temata:
+  - kauzy
+  - politicky-system
+  nadpis: Rozprodej stanic metra v Praze za hubičku — „celou republiku rozprodali“ (Vrabel, 29. 11. 2026)
+  text: 'Vrabel upozorňuje na pokračující prodej stanic pražského metra (Českomoravská, Nové Lešovice, schválený Kačerov) a tvrdí, že žádná světová metropole není tak hloupá, aby prodávala developerům nejcennější nemovitosti v dopravních uzlech. Na dotaz posluchačky dodává, že se stanice prodávají jako nemovitosti, nejspíš bez soutěží, a že všechny peníze z rozprodané republiky jsou rozkradené, přestože země je zadlužená.'
+  citace:
+  - text: Já myslím, že světové metropole žádná není tak hloupá, že prodává developům za hubičku nejcennější nemovitosti.
+    cas: "1:06:21"
+  - text: To je prostě lumpárna, celou republiku rozprodali.
+    cas: "1:39:47"
+  podtema: Rozprodej majetku
+- id: vrabel-2026-11-29-14
+  typ: tvrzeni
+  temata:
+  - valka-ukrajina-prubeh
+  - suverenita-eu
+  nadpis: Půjčka Ukrajině formou dluhu je „past“ — dluh se platí před ostatním rozpočtem, takže ho nikdo nemůže kritizovat (Vrabel, 29. 11. 2026)
+  text: 'Vrabel tvrdí, že EU a vlády zvolily pomoc Ukrajině formou dluhu proto, aby ji nešlo v rozpočtu kritizovat: dluhy se musí splácet přednostně a teprve ze zbytku se „porcuje medvěd“, takže peníze pro Ukrajinu nikdo už nepřehodnocuje. Formulku „neručíme“ označuje za obálku, protože splácet bude každý členský stát z rozpočtu EU, stejně jako 90 miliard, které už EU odsouhlasila, a dluhy státu nakonec přejdou na občany (příklad Řecka a omezení výběrů).'
+  citace:
+  - text: Takovouhle lumpárnu vymysleli, že zadlužujou ty státy, aby to museli plakit tý Ukrajině.
+    cas: "1:10:17"
+  - text: Tohle to je ta past. A samozřejmě ty dluhy jsou dluhy nás.
+    cas: "1:10:29"
+  osoby:
+  - {osoba: andrej-babis, vztah: negativni, kontext: 'Podle Vrabela tvrdí, že ČR neručí, což označuje za nepravdu'}
+  vazby:
+  - {na: vrabel-2026-11-25-10, typ: posun}
+  podtema: Půjčka Ukrajině
+- id: vrabel-2026-11-29-15
+  typ: tvrzeni
+  temata:
+  - digitalni-kontrola
+  nadpis: Zákaz hotovosti, centrální registr zlata a elektroniky, digitální měna — finanční postih za názor (Vrabel, 29. 11. 2026)
+  text: 'Vrabel tvrdí, že EU chystá centrální registr zlata, stříbra a elektroniky a zákaz hotovosti (zákon proti praní peněz má podle něj hotovost postupně zdiskreditovat), takže se všechno přesune do programovatelné centrální digitální měny. Pak bude podle něj možné udělit finanční trest za názor, například omezit výběry na 200 Kč denně, tak jako dnes přicházejí bany na sociálních sítích. Spojuje to s chat controlem a s odsouzením Hrdličky.'
+  citace:
+  - text: A centrální digitální měna je stoprocentně kontrolovaná. Kontrolovatelná, kontrolovaná a programovatelná.
+    cas: "1:12:14"
+  - text: Tak mu dáme prostě finanční postih, aby si mohl vybírat z účtu maximálně 200 korun na den.
+    cas: "1:13:51"
+  osoby:
+  - {osoba: tomas-hrdlicka, vztah: pozitivni, kontext: 'Uváděn jako příklad, komu by mohl být udělen finanční postih za názor'}
+  vazby:
+  - {na: vrabel-2026-10-23-01, typ: posun}
+  podtema: Hotovost a digitální měna
+- id: vrabel-2026-11-29-16
+  typ: predikce
+  temata:
+  - digitalni-kontrola
+  nadpis: Vrabel — EU zakáže hotovost a vše přejde do digitální měny „velmi brzo“ (29. 11. 2026)
+  text: Vrabel předpovídá, že hotovost bude zakázána a obchodovat půjde jen elektronickou měnou, což označuje za vrchol systému absolutní kontroly, a to „velmi brzo“.
+  citace:
+  - text: Takže všechno přejde do digitální měny a to bude velmi brzo.
+    cas: "1:12:01"
+  predikce:
+    horizont: velmi brzy (neurčeno)
+    stav: ceka
+  vazby:
+  - {na: vrabel-2026-11-06-08, typ: opakovani}
+- id: vrabel-2026-11-29-17
+  typ: tvrzeni
+  temata:
+  - kauzy
+  nadpis: Kauza manželky Bojany — usnesení policie jako důkaz, že peníze nebyly jeho odměnou; „organizovaný podvod“ správce, soudů a policie (Vrabel, 29. 11. 2026)
+  text: 'Vrabel znovu popisuje kauzu manželky Bojany, tentokrát podle usnesení hospodářské kriminálky: peníze od lidí na demonstrace 2022 nebyly jeho odměnou, správce si započítal i 450 tisíc dvakrát a polovina sepsané částky prý neexistovala, přesto soud bez dokazování uložil Bojaně platit (dnes přes 2,5 milionu). Označuje to za organizovaný podvod olomouckého insolvenčního správce, soudce i policisty Petra Michala a tvrdí, že mu poslanec Libor Vondráček přestal brát telefon. Insolvenční soud umožnil správci pohledávku prodat, a proto rodina Česká republika na prvním místě sbírá do 23. 12. na její odkup.'
+  citace:
+  - text: Prostě dcerý je to jeden velkej podvod, který sloužil k tomu, aby se zabránilo uskytečňování další demonstrace.
+    cas: "1:25:28"
+  - text: Proto mluvím o tom, že to je organizovaný podvod.
+    cas: "1:22:10"
+  osoby:
+  - {osoba: bojana-vrabelova, vztah: pozitivni, kontext: 'Manželka, podle Vrabela neprávem zažalovaná správcem; dluh asi 2,5 milionu'}
+  - {osoba: petr-michal, vztah: negativni, kontext: 'Policista hospodářské kriminality v Č. Budějovicích, který podle Vrabela správce kryje'}
+  - {osoba: libor-vondracek, vztah: negativni, kontext: 'Poslanec, který podle Vrabela přestal brát telefon a nepomohl'}
+  - {osoba: vit-rakusan, vztah: negativni, kontext: 'Označil Bojanu za bezpečnostní ohrožení státu'}
+  vazby:
+  - {na: vrabel-2026-11-22-05, typ: opakovani}
+  podtema: Kauza Bojana Vrabelová
+- id: vrabel-2026-11-29-18
+  typ: postoj
+  temata:
+  - politicky-system
+  nadpis: Podpora Sládka v prezidentské volbě — Vrabel sám kandidovat nebude, „teď není správný čas“ (Vrabel, 29. 11. 2026)
+  text: 'Na dotaz posluchače Vrabel říká, že prezidentská kampaň bude „panoptikum“ a že sám je na prezidenta ještě mladý a v této době plné nenávisti k němu není správný čas na kandidaturu. Bude podporovat Miroslava Sládka (včetně sběru podpisů) a pravděpodobně ho i volit, protože ho považuje za chytrého, pracovitého a tvrdého člověka. Nízkou skutečnou sledovanost vykládá jako výhodu, protože při větším dosahu by ho „někdo zabil, zastřelil, zavřel“, a chce mezitím budovat jádro lidí bez struktury moci.'
+  citace:
+  - text: Zapojil se tam už doktor Sládek, takže budu podporovat doktora Sládka.
+    cas: "1:33:35"
+  - text: Teďka není dobrá doba pro mě na kandidaturu na prezidenta.
+    cas: "1:35:13"
+  osoby:
+  - {osoba: miroslav-sladek, vztah: pozitivni, kontext: 'Prezidentský kandidát, kterého bude Vrabel podporovat a pravděpodobně volit'}
+  vazby:
+  - {na: vrabel-2026-11-25-01, typ: posun}
+- id: vrabel-2026-11-29-19
+  typ: predikce
+  temata:
+  - politicky-system
+  nadpis: Vrabel — prezidentskou volbu vyhraje kandidát doporučený „globalistickými médii“ (29. 11. 2026)
+  text: Vrabel předpovídá, že příští prezidentskou volbu nakonec vyhraje ten, koho doporučí globalistická média, která řeknou, kdo má šanci.
+  citace:
+  - text: Nakonec to samozřejmě vyhraje někdo, koho doporučí globalistický média, řeknou, kdo má šanci vyhrát a ten vyhraje.
+    cas: "1:33:27"
+  predikce:
+    horizont: příští prezidentská volba (neurčeno)
+    stav: ceka
+- id: vrabel-2026-11-29-20
+  typ: predikce
+  temata:
+  - konspirace
+  nadpis: Vrabel podle buddhistických proroctví — v „Kali Juze“ se lidé budou dožívat 25 let a nebude ani Buddha (29. 11. 2026)
+  text: Vrabel s odkazem na buddhistická proroctví o věku Kali Juga říká, že se lidstvo propadá do úpadku, ve kterém se lidé budou zase dožívat průměrně jen 25 let a nebude už ani učitel typu Buddhy, protože bude příliš nenávisti na pochopení učení. Doporučuje proto vedle politiky pracovat na vnitřním rozvoji.
+  citace:
+  - text: Podle Kali Yugi, do který padáme, tak lidi se budou dožívat 25 let zase.
+    cas: "1:38:40"
+  predikce:
+    horizont: neurčeno
+    stav: ceka
+- id: vrabel-2026-11-29-21
+  typ: tvrzeni
+  temata:
+  - politicky-system
+  nadpis: Systém je totalitně zkorumpovaný — nezmění ho jiní lidé, ani Vrabel s 15 %; nutná změna systému a nenásilná revoluce (Vrabel, 29. 11. 2026)
+  text: 'Vrabel tvrdí, že celý systém je „totální, totalitní a totalitně skorumpovaný“: ve vedení států a měst jsou zločinci, které drží média i policie, a dluh je „past na majetek lidí“ (příklady Heineken a covidové dotace). Řešením podle něj není výměna lidí, ani kdyby Vrabel dostal 15 % ve volbách, ale systémová změna, na které se musí shodnout většina, a teprve pak nastane „nenásilná revoluce“.'
+  citace:
+  - text: Prostě celý ten systém je totální, totalitní a totalitně skorumpovaný.
+    cas: "1:44:35"
+  - text: To nezmění tak, že tam přijde vrábel. Nezmění, protože i kdyby vrábel dostal 15 % ve volbách, tak to nezměníme.
+    cas: "1:44:46"
+  - text: A teprve, až se tohle stane, tak se stane nenásilná revoluce.
+    cas: "1:45:10"
+  vazby:
+  - {na: vrabel-2026-11-08-04, typ: posun}
+  podtema: Změna systému
+- id: vrabel-2026-11-29-22
+  typ: stoch-teror
+  temata:
+  - kauzy
+  nadpis: Lidé, kteří Vrabela likvidovali — „měl jsem chuť jim zakroutit krkem“, ale násilí odmítá (hraniční)
+  text: (hraniční — na dotaz o insolvenčním správci Martinu Koubkovi Vrabel říká, že měl někdy chuť lidem, kteří ho likvidovali, zakroutit krkem, ale zároveň výslovně vyzývá, aby nikdo nikomu neubližoval ani nikoho „nekrocnul“; dehumanizace nezazněla, terč není jednoznačně vymezen)
+  citace:
+  - text: Někdy jsem měl opravdu s tou chutí prostě těm lidem zakroutit krkem, to je jasné. Ale prostě není to možný.
+    cas: "1:47:07"
+  - text: To neznamená, abyste ho někdo někde krocnul.
+    cas: "1:47:31"
+  teror:
+    terc: lidé, kteří Vrabela likvidovali (olomoucký insolvenční správce a další)
+    hranicni: true
+- id: vrabel-2026-11-29-23
+  typ: postoj
+  temata:
+  - valka-ukrajina-prubeh
+  - valka-nato-rusko
+  nadpis: Ukrajině pomůže jen mír — Rusko ji dobude tak jako tak, další peníze jen ničí Evropu (Vrabel, 29. 11. 2026)
+  text: 'Vrabel odpovídá na dotaz, že pokud by Ukrajina přestala být podporována, padla by okamžitě, ale i s podporou ji Rusko podle něj „dobude tak jako tak“, protože je silnější a už má třetinu území. Zachránit ji by šlo jen přímou válkou NATO včetně USA, která by vedla k jaderné válce. Pro Ukrajinu je proto nejlepší vyjednat podmínky (malá armáda, žádné jaderné zbraně, mimo NATO, v EU), protože každý měsíc ji devastuje a další miliardy nic nezmění.'
+  citace:
+  - text: Rusko ji dobude tak jako tak. To je jasný.
+    cas: "1:48:40"
+  - text: To, co je nejlepší pro Ukrajinu, je vyjednat podmínky s Ruskem tak, aby to bylo co nejlepší pro Ukrajinu, aby skončil ten konflikt.
+    cas: "1:51:20"
+  vazby:
+  - {na: vrabel-2026-06-21-07, typ: posun}
+  podtema: Mír a vyjednávání
+- id: vrabel-2026-11-29-24
+  typ: predikce
+  temata:
+  - valka-ukrajina-prubeh
+  nadpis: Vrabel — Rusko Ukrajinu dříve či později dobude (29. 11. 2026)
+  text: Vrabel předpovídá, že Rusko Ukrajinu dobude, pokud si ji bude chtít vzít, je to jen otázka času a podpora Ukrajiny to nezmění.
+  citace:
+  - text: Rusko pakliže na to nepůjde přímo do války s Ruskem, tak Rusko Ukrajinu, když si ji bude chtít vzít, tak si ji vezme. Dřív nebo později.
+    cas: "1:48:53"
+  predikce:
+    horizont: neurčeno
+    stav: ceka
+  vazby:
+  - {na: vrabel-2026-08-08-10, typ: opakovani}
+- id: vrabel-2026-11-29-25
+  typ: predikce
+  temata:
+  - jaderne-zbrane
+  - valka-ukrajina-prubeh
+  nadpis: Vrabel — jaderná bomba bude pravděpodobně použita na Ukrajině, nikoliv proti Rusku (29. 11. 2026)
+  text: Vrabel považuje za jeden z pravděpodobnějších scénářů, že někdo použije jadernou bombu na Ukrajině (ne proti Rusku), a říká, že válka Evropy bez USA by jadernou válkou neskončila, kdežto zapojení USA ano.
+  citace:
+  - text: Že prostě někdo použije jadernou bombu na Ukrajinu, protože to je takový otloukánek.
+    cas: "1:50:55"
+  predikce:
+    horizont: neurčeno
+    stav: ceka
+- id: vrabel-2026-11-29-26
+  typ: predikce
+  temata:
+  - valka-nato-rusko
+  nadpis: Vrabel — pokud konflikt pokračuje, dojdou Ukrajinci a půjdou do války Češi a ostatní státy východního křídla; Evropa půjde do války (29. 11. 2026)
+  text: Vrabel předpovídá, že pokud se konflikt nezastaví, po Ukrajincích půjdou do války Češi, Poláci, Pobalťané a další, první státy východního křídla NATO (Bukurešťská devítka), konflikt bude eskalovat a Rusové budou jednoho dne muset válčit s Evropou. Vyzývá posluchače, aby se na to připravili („zachraň se, kdo můžeš“), i když to nepokládá za stoprocentní.
+  citace:
+  - text: A jakmile dojdou Ukrajinci, tak půjdou Češi, Poláci, Litevčani, Estonci.
+    cas: "1:54:17"
+  - text: Neříkám, že to je stoprocentní, ale připravte se na to, že se to pravděpodobně stane.
+    cas: "1:56:33"
+  predikce:
+    horizont: neurčeno
+    stav: ceka
+  vazby:
+  - {na: vrabel-2026-11-22-03, typ: opakovani}
