@@ -2928,3 +2928,26 @@ osoby:
   popis: Velitel ukrajinských bezpilotních systémů (přezdívka Maďar)
   sledovany: false
   vlastni_stranka: false
+- slug: daniel-davis
+  jmeno: Daniel Davis
+  popis: Bývalý podplukovník americké armády, vojenský analytik
+  sledovany: false
+  vlastni_stranka: false
+- slug: nicolas-sarkozy
+  jmeno: Nicolas Sarkozy
+  popis: Bývalý francouzský prezident
+  sledovany: false
+  vlastni_stranka: false
+- slug: muammar-kaddafi
+  jmeno: Muammar Kaddáfí
+  aliasy:
+  - Kadáfí
+  - Kaddafi
+  popis: Bývalý libyjský vůdce
+  sledovany: false
+  vlastni_stranka: false
+- slug: alberto-nunez-feijoo
+  jmeno: Alberto Núñez Feijóo
+  popis: Předseda španělské Lidové strany (PP)
+  sledovany: false
+  vlastni_stranka: false
