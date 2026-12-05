@@ -2961,3 +2961,15 @@ osoby:
   popis: Mluvčí Kremlu
   sledovany: false
   vlastni_stranka: false
+- slug: emmanuel-moulin
+  jmeno: Emmanuel Moulin
+  popis: Guvernér francouzské centrální banky a člen Rady guvernérů ECB
+  sledovany: false
+  vlastni_stranka: false
+- slug: sergej-sojgu
+  jmeno: Sergej Šojgu
+  aliasy:
+  - Šojgu
+  popis: Tajemník Rady bezpečnosti Ruska, bývalý ministr obrany
+  sledovany: false
+  vlastni_stranka: false
