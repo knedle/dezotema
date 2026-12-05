@@ -406,7 +406,7 @@ vyroky:
   osoby:
   - {osoba: marian-jurecka, vztah: negativni, kontext: 'Mezi „šmejdy toho nejhoršího kalibru“'}
   - {osoba: martin-kupka, vztah: negativni, kontext: 'Mezi „šmejdy toho nejhoršího kalibru“'}
-  - {osoba: matej-ondrej-havel, vztah: negativni, kontext: 'Mezi „šmejdy toho nejhoršího kalibru“ (jen příjmení „Havlové“)'}
+  - {osoba: dagmar-havlova, vztah: negativni, kontext: 'Mezi „šmejdy toho nejhoršího kalibru“ („Havlové“)'}
   teror:
     terc: Marian Jurečka, Martin Kupka, Matěj Ondřej Havel
     hranicni: true
