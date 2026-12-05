@@ -78,6 +78,7 @@ vyroky:
     stav: ceka
     vyhodnoceni:
     - {datum: 2026-11-24, text: 'Propuštění 25. 11. se nenaplnilo — podle Zítka večer téhož dne (zdroj [24. 11., 19:07](/zdroje/2026-11.md#2026-11-24_zitko_vecerni-vysilani-odvolani-prokuratora-fuellmich-24-11-2026-19-07)) podal prokurátor odvolání a rozhodne vyšší soud; nyní slibuje propuštění do Vánoc. Lhůta 1–2 týdnů dosud běží.', stav: ceka}
+    - {datum: 2026-11-28, text: 'Ani propuštění na Díkůvzdání se nenaplnilo — Zítko 28. 11. říká, že naděje „zhasla“ (odvolání prokurátora), a nově slibuje propuštění „v horizontu týdne“ ([Sobotní ozvěny 28. 11.](/zdroje/2026-11.md#2026-11-28_zitko_sobotni-ozveny-28-11-2026-20-21)). Lhůta do cca 8. 12. běží.', stav: ceka}
 - id: zitko-2026-11-24-04
   typ: stoch-teror
   temata:

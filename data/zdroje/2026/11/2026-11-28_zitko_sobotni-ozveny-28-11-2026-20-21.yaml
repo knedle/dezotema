@@ -1,0 +1,399 @@
+zdroj:
+  id: 2026-11-28_zitko_sobotni-ozveny-28-11-2026-20-21
+  mluvci: zitko
+  kanal: Československo TV2 (jana peterkova official 3)
+  titul: Sobotní ozvěny 20:21 — Fauci chystal pandemii, biolaboratoře, 45denní okno, podaná ruka Slovenska
+  datum: 2026-11-28
+  cas: "20:21"
+  url: https://m.facebook.com/watch/?v=1188971273648506&_rdr
+  prepis: prepisy/done/2026-11-29_Československo-TV2_1K-views-43-reactions-jana-peterkova-official-3-vy.txt
+  delka: "01:27:41"
+  rezim: standard
+  poznamka: Vysílání v sobotu 28. 11. (soubor datován 29. 11. = datum stažení); v přepisu chybí úsek 30:36–37:13
+    (výpadek). Mluví Zítko, komentuje předčítané posty a krátká cizí videa (J. Peterková k zákonu 11/1918,
+    hymna, ukázka ze slovenské Národní rady). Zpracováno podle vlastního uvážení (pokyn uživatele) 25 témat;
+    vynechána čistě reklamní tvrzení spojená s nabídkou BEWIT (rafinovaná sůl, dámské vložky). Predikce
+    „do 18. 12. velké věci“ a Fuellmich „v horizontu týdne“; doplněno vyhodnocení zitko-2026-11-24-03.
+    Hraniční stoch. teror — demokraté „one-way ticket na Guantánamo“. Rozbor přepisu pomocným agentem.
+vyroky:
+- id: zitko-2026-11-28-01
+  typ: tvrzeni
+  temata:
+  - konspirace-ceskoslovensko
+  nadpis: Slovensko podává ruku k obnově ČSR — čtyři ruce na Ficově soše „čekají na reakci z Česka“ (Zítko, 28. 11. 2026)
+  text: |-
+    Navazuje na Pjakinův rozhovor („na 99,9 se Československá republika znovu spojí“) a Ficův dar: Pjakin podle
+    něj „hodil podanou ruku ze strany Slovenska směrem k Česku, Moravě a Slezsku“ a čtyři natažené ruce
+    sochy „čekají na reakci ze strany Česka“ — „podaná ruka se neodmítá“. Spekuluje i o významu černé mašle
+    na Ficově sněhulákovi.
+  citace:
+  - text: Československo je zpět ve hře, ať se to některým líbí nebo ne, a skulptura s nataženýma čtyřma rukama
+      ze slovenské strany, protože podaná ruka se neodmítá.
+    cas: "29:23"
+  osoby:
+  - {osoba: robert-fico, vztah: pozitivni, kontext: 'Jeho dar jako podaná ruka k obnově ČSR'}
+  - {osoba: valerij-pjakin, vztah: pozitivni, kontext: 'Citován: obnova ČSR „na 99,9 %“'}
+  vazby:
+  - {na: zitko-2026-11-27-27, typ: posun}
+- id: zitko-2026-11-28-02
+  typ: tvrzeni
+  temata:
+  - konspirace-ceskoslovensko
+  nadpis: Zákon 11/1918 nikdy nezanikl — „lhali vám i v tomhle“ (Zítko, 28. 11. 2026)
+  text: Pouští video Jany Peterkové o zákonu č. 11/1918 a souhlasí, že nikdy nezanikl, takže „jsme stále
+    Československo“ i 37 let po „sametovém podvodu“.
+  citace:
+  - text: Takže vám lhali i v tomhletom.
+    cas: "58:28"
+  osoby:
+  - {osoba: jana-peterkova, vztah: pozitivni, kontext: 'Pouští její video o zákonu 11/1918'}
+  vazby:
+  - {na: zitko-2026-11-23-06, typ: opakovani}
+- id: zitko-2026-11-28-03
+  typ: tvrzeni
+  temata:
+  - konspirace-ceskoslovensko
+  nadpis: Reparace — „skoro 10 bilionů pro slovenskou část a 20 pro českou“, žádat může jen ČSR (Zítko, 28. 11. 2026)
+  text: Rozpočítává reparace na „skoro 10 bilionů korun pro slovenskou část a 20 bilionů pro českou“; požádat
+    o ně podle něj může jen Československá republika, ne „korporace“.
+  citace:
+  - text: Skoro 10 bilionů korun pro slovenskou část a 20 bilionů pro českou.
+    cas: "01:02:23"
+  vazby:
+  - {na: zitko-2026-11-27-28, typ: opakovani}
+- id: zitko-2026-11-28-04
+  typ: tvrzeni
+  temata:
+  - konspirace-ceskoslovensko
+  nadpis: Záměna hymny jako „fintička“; v roce 1992 se lidí nikdo neptal (Zítko, 28. 11. 2026)
+  text: K videu o hymně mluví o „fintičkách, které se tady s námi dělaly“; rozdělení v roce 1992 byl podvod
+    a zrada, protože se lidí nikdo neptal, a nevěří, že by se Slováci většinově nechtěli vrátit.
+  citace:
+  - text: K rozdělení Československa se měli vyjádřit lidi v roce 1992 a to, že to byl podvod a vlastně zrada
+      a nikdo se jich neptal.
+    cas: "01:20:59"
+  vazby:
+  - {na: zitko-2026-11-26-22, typ: opakovani}
+- id: zitko-2026-11-28-05
+  typ: postoj
+  temata:
+  - konspirace-ceskoslovensko
+  - benesovy-dekrety
+  nadpis: Zakarpatsko se může připojit, otázkou je jen formát první republiky, nebo poválečný (Zítko, 28. 11. 2026)
+  text: Pokud by se obyvatelé Zakarpatské Ukrajiny vyslovili pro připojení k Československu, „neměli bychom
+    s tím žádný problém“; formát ČSR je podle něj dán Benešovými dekrety a dohodami vítězných mocností,
+    otevřená je jen volba mezi hranicemi první republiky a poválečnými.
+  citace:
+  - text: Teď jenom otázka, jestli budeme ve formátu první republika a nebo v tom poválečném.
+    cas: "01:20:50"
+  vazby:
+  - {na: zitko-2026-11-22-22, typ: posun}
+- id: zitko-2026-11-28-06
+  typ: tvrzeni
+  temata:
+  - kauzy
+  - politicky-system
+  nadpis: Slovenská „mafie“ Matovičovy vlády se „motala kolem vraždy generála Lučanského“; Lipšic „agent CIA“
+    (Zítko, 28. 11. 2026)
+  text: |-
+    Tvrdí, že na Slovensku byla „nasazená mafie v podobě Matovičovy vlády“ (Heger, Kolíková, Mikulec, Naď),
+    Lipšic je „agent CIA“ a tato „partička“ se „motala kolem vraždy generála Lučanského“. K ukázce hádek
+    v Národní radě: platit takové poslance z daní jsou „vyhozené prachy“.
+  citace:
+  - text: Ta mafie tam byla nasazená v podobě Matovičovy vlády, Heger, Kolíková … Lipšic, agent CIA, tahleta
+      partička se zasadila a motala se kolem vraždy generála Lučanského.
+    cas: "01:06:30"
+  osoby:
+  - {osoba: igor-matovic, vztah: negativni, kontext: 'Jeho vláda jako „mafie“ spojená se smrtí gen. Lučanského'}
+  - {osoba: robert-fico, vztah: pozitivni, kontext: 'Oběť útoků „proti Ficovcům“'}
+- id: zitko-2026-11-28-07
+  typ: tvrzeni
+  temata:
+  - konspirace-deep-state-qanon
+  nadpis: 45denní okno do 18. 12. — „modří“ dostanou one-way ticket na Guantánamo (Zítko, 28. 11. 2026)
+  text: Opakuje, že Stephen Miller má do 18. prosince (45denní lhůta, Executive Order 13848) napadnout
+    regulérnost voleb, kde bylo „odevzdáno víc hlasů, než bylo obyvatel“; „zbývá asi 20 dní“ a trápit se
+    budou demokraté s „one-way ticketem“ na Guantánamo či Diego Garcia.
+  citace:
+  - text: Ten časový rámec je daný do 18. prosince, protože je tam 45denní okno.
+    cas: "25:56"
+  osoby:
+  - {osoba: stephen-miller, vztah: pozitivni, kontext: 'Má do 18. 12. napadnout regulérnost voleb'}
+  vazby:
+  - {na: zitko-2026-11-24-07, typ: opakovani}
+- id: zitko-2026-11-28-08
+  typ: predikce
+  temata:
+  - konspirace-deep-state-qanon
+  nadpis: Zítko — do 18. 12. „určitě uvidíte velké věci“, do Vánoc „začne velká diskotéka“ (28. 11. 2026)
+  text: Kvůli 45dennímu oknu tvrdí, že do 18. prosince „určitě“ budou vidět velké věci proti demokratům
+    a do Vánoc „začne velká diskotéka“ — zlo a bezpráví „stoprocentně nevyhrává“.
+  citace:
+  - text: Do 18. prosince určitě uvidíte velký věci a proto jsem si dovolil v neděli vlastně v té debatě říkat,
+      že určitě do Vánoc uvidíte, že to zlo a bezpráví stoprocentně nevyhrává.
+    cas: "51:55"
+  vazby:
+  - {na: zitko-2026-11-22-20, typ: opakovani}
+  predikce:
+    horizont: do 18. 12. 2026 (45denní okno); do Vánoc 2026
+    horizont_do: 2026-12-18
+    stav: ceka
+- id: zitko-2026-11-28-09
+  typ: tvrzeni
+  temata:
+  - covid-vakciny
+  - valka-ukrajina-prubeh
+  nadpis: Covid vyroben v biolaboratořích na Ukrajině; Nulandová „skončila na Guantánamu“ (Zítko, 28. 11. 2026)
+  text: |-
+    Souhlasně čte post, že 26 laboratoří na biologické zbraně na Ukrajině kontrolovaly USA a covid-19 byl
+    vyroben na Ukrajině, převezen do Wuhanu a záměrně vypuštěn. Odpovědnost připisuje Victorii Nulandové,
+    která podle něj „svou pouť skončila na Guantánamu“ — kdo ji uvidí, vidí dvojnici. Zapleteni jsou i Biden,
+    Fauci, Gates, Schwab a „všichni budou obžalováni“.
+  citace:
+  - text: Covid-19 byl vyroben na Ukrajině, převezen do Wuhanu a záměrně vypuštěn mezi světovou populaci.
+    cas: "24:44"
+  - text: Tady to měla na triku Victoria Nuland … ta svoji pouť skončila taky už na Guantánamu, takže pokud ji
+      uvidíte někde, tak to je její dvojnice.
+    cas: "25:19"
+  osoby:
+  - {osoba: victoria-nulandova, vztah: negativni, kontext: 'Odpovědná za biolaboratoře, prý „skončila na Guantánamu“'}
+  - {osoba: anthony-fauci, vztah: negativni, kontext: 'Mezi „zapletenými“, kteří budou obžalováni'}
+- id: zitko-2026-11-28-10
+  typ: tvrzeni
+  temata:
+  - covid-vakciny
+  nadpis: „Vakcinační holokaust — místo plynových komor injekce“; Pfizer v testech „pozabíjel 1223 lidí“ (Zítko, 28. 11. 2026)
+  text: Opakuje, že očkování bylo „depopulací, genocidou a sterilizací“ — „místo plynových komor tady byly
+    injekce“. Pfizer podle něj chtěl 75 let tajit, že v testovacím vzorku „pozabíjel 1223 lidí“ (42 tisíc
+    nežádoucích účinků), rakovina vzrostla o 300 %; Babiš byl první očkovaný 27. 12. 2020.
+  citace:
+  - text: V rámci vakcinačního holokaustu, místo plynových komor, tady byly injekce, to fungovalo naprosto báječně.
+    cas: "53:26"
+  osoby:
+  - {osoba: andrej-babis, vztah: negativni, kontext: 'První očkovaný 27. 12. 2020'}
+  vazby:
+  - {na: zitko-2026-11-22-47, typ: opakovani}
+- id: zitko-2026-11-28-11
+  typ: tvrzeni
+  temata:
+  - covid-vakciny
+  nadpis: Fauci „chystal pandemii“ už 2014 — „věděli to dopředu“; Lukašenko měl desetkrát méně obětí (Zítko, 28. 11. 2026)
+  text: |-
+    Sdílí post R. F. Kennedyho Jr., že v roce 2014 varovalo 300 vědců, že Fauci zahájí globální pandemii;
+    „oni to věděli všechno dopředu“, poslední, kdo nevěděl, byl „ten debil netopír ve Wuhanu“. Řídí to
+    Vanguard a BlackRock. Chválí Lukašenka (Bělorusko „desetkrát méně obětí“) a připomíná čtyři africké
+    prezidenty, kteří „nějak náhle tragicky zahynuli“.
+  citace:
+  - text: Oni to věděli všechno dopředu, jenom poslední, kdo to nevěděl, byl ten debil netopír ve Wuhanu.
+    cas: "08:15"
+  osoby:
+  - {osoba: anthony-fauci, vztah: negativni, kontext: 'Prý chystal pandemii od roku 2014'}
+  - {osoba: alexandr-lukasenko, vztah: pozitivni, kontext: 'Bělorusko prý mělo desetkrát méně obětí'}
+  vazby:
+  - {na: zitko-2026-11-27-07, typ: souhlas}
+- id: zitko-2026-11-28-12
+  typ: tvrzeni
+  temata:
+  - covid-vakciny
+  nadpis: Montagnier byl „zavražděn“, vynálezce PCR Mullis „zemřel úplnou náhodou“ (Zítko, 28. 11. 2026)
+  text: Souhlasně sdílí post, že Luc Montagnier byl „nalezen mrtev a zavražděn“ a vynálezce PCR testů Kary
+    Mullis „zemřel úplnou náhodou“ — naznačuje, že kritici covidové politiky byli odstraňováni.
+  citace:
+  - text: Nalezen mrtev a zavražděn.
+    cas: "16:26"
+  osoby:
+  - {osoba: luc-montagnier, vztah: pozitivni, kontext: 'Prý zavražděn jako kritik'}
+- id: zitko-2026-11-28-13
+  typ: postoj
+  temata:
+  - media-propaganda
+  - covid-vakciny
+  nadpis: ČT nemá nárok na poplatky od 12. 3. 2020 a má odškodnit pozůstalé po „injekcích“ (Zítko, 28. 11. 2026)
+  text: Opakuje, že ČT od 12. 3. 2020 lhala, manipulovala a porušovala zákon, takže nemůže chtít poplatky
+    a měla by platit odškodnění pozůstalým po očkování.
+  citace:
+  - text: A měli by platit lidem pozůstalým odškodnění po těch injekcích.
+    cas: "11:05"
+  vazby:
+  - {na: zitko-2026-11-27-31, typ: opakovani}
+- id: zitko-2026-11-28-14
+  typ: tvrzeni
+  temata:
+  - konspirace-deep-state-qanon
+  nadpis: Central Casting — 200 tisíc dvojníků, Biden „byl popraven“, Paul Walker hraje Vance; „figurant z Plzně“
+    (Zítko, 28. 11. 2026)
+  text: |-
+    Opakuje, že v operaci Central Casting je nasazeno 200 tisíc dvojníků, z toho 900 hollywoodských herců,
+    kteří hrají postavy výměnou za nižší trest (Paul Walker hraje J. D. Vance); McCartney byl nahrazen,
+    Fauci na Gitmu je dvojník a „Joe Biden byl popraven“ — na inauguraci figuroval dvojník. Za „figuranta
+    z Plzně“ označuje i propuštěného Čermáka (rozdíly v uších, nose, jizvě).
+  citace:
+  - text: Joe Biden byl popraven a celou dobu tam figuroval i na té fake inauguraci evidentní dvojník.
+    cas: "45:57"
+  osoby:
+  - {osoba: joe-biden, vztah: negativni, kontext: 'Prý „popraven“, nahrazen dvojníkem'}
+  - {osoba: tomas-cermak, vztah: negativni, kontext: '„Figurant z Plzně“ místo skutečného Čermáka'}
+  vazby:
+  - {na: zitko-2026-11-25-07, typ: opakovani}
+- id: zitko-2026-11-28-15
+  typ: tvrzeni
+  temata:
+  - covid-vakciny
+  podtema: Reiner Fuellmich
+  nadpis: Naděje na Fuellmichovo propuštění na Díkůvzdání „zhasla“, prokurátor se odvolal (Zítko, 28. 11. 2026)
+  text: Uvádí, že soud v úterý souhlasil s propuštěním, ale prokurátor se týž den odvolal a rozhodne nadřízený
+    soud; Fuellmich je „více jak tři roky protiprávně vězněný“ jako „číslo jedna proti korona mafii“, za
+    nímž stojí „partička zločinců“ kolem Viviane Fischerové.
+  citace:
+  - text: Naděje, že Rainer Fuellmich by byl propuštěn na Díkůvzdání, že už by mohl být v Mexiku, tak zhasla.
+    cas: "20:05"
+  osoby:
+  - {osoba: reiner-fuellmich, vztah: pozitivni, kontext: '„Protiprávně vězněný“ bojovník proti „korona mafii“'}
+  - {osoba: vivian-fischer, vztah: negativni, kontext: 'Součást „partičky zločinců“'}
+  vazby:
+  - {na: zitko-2026-11-26-13, typ: opakovani}
+- id: zitko-2026-11-28-16
+  typ: predikce
+  temata:
+  - covid-vakciny
+  podtema: Reiner Fuellmich
+  nadpis: Zítko — Fuellmich bude propuštěn „v horizontu týdne“ (28. 11. 2026)
+  text: Věří, že Fuellmicha budou „protiprávně zadržovat jenom v horizontu týdne“ a pak odjede za manželkou
+    do Mexika.
+  citace:
+  - text: Věříme, že už ho tam budou protiprávně zadržovat jenom v horizontu týdne.
+    cas: "20:20"
+  vazby:
+  - {na: zitko-2026-11-24-03, typ: posun}
+  predikce:
+    horizont: v horizontu týdne (cca do 5. 12. 2026)
+    horizont_do: 2026-12-05
+    stav: ceka
+- id: zitko-2026-11-28-17
+  typ: tvrzeni
+  temata:
+  - fara-neziskovky
+  - konspirace-deep-state-qanon
+  nadpis: Podesta poslal 375 miliard na charity mimo IRS — z nich placeni fact-checkeři a „idioti“; Harrisová
+    dala 7 miliard (Zítko, 28. 11. 2026)
+  text: Tvrdí, že John Podesta jako poradce „dvojníka Bidena“ pro čistou energii nasměroval 375 mld. USD
+    charitám mimo databáze IRS, které pak financovaly fact-checkery, „mediální experty, Máci, Sempry a další
+    idioty“; Kamala Harrisová podle něj dala téměř 7 mld. skupině založené před několika měsíci.
+  citace:
+  - text: Tyhle ty charity potom financovaly ty faktčekry, mediální experty, máci, sempry a další idioty.
+    cas: "23:03"
+  vazby:
+  - {na: zitko-2026-11-27-13, typ: souhlas}
+- id: zitko-2026-11-28-18
+  typ: tvrzeni
+  temata:
+  - konspirace-deep-state-qanon
+  nadpis: Do Pentagonu 11. 9. nenarazilo letadlo, ale raketa — zmizely 2–4 biliony dolarů (Zítko, 28. 11. 2026)
+  text: Tvrdí, že do Pentagonu 11. září nenarazilo letadlo, ale raketa (Patriot nebo Tomahawk), pět minut poté,
+    co místnost opustil Donald Rumsfeld, a že šlo o zakrytí zmizelých 2–4 bilionů dolarů.
+  citace:
+  - text: 11. září v Pentagonu nevlítlo letadlo, ale raketa.
+    cas: "27:00"
+  osoby:
+  - {osoba: donald-rumsfeld, vztah: negativni, kontext: 'Místnost prý opustil pět minut před zásahem'}
+- id: zitko-2026-11-28-19
+  typ: tvrzeni
+  temata:
+  - konspirace
+  nadpis: Zvony rozbili, protože jejich frekvence léčila (Zítko, 28. 11. 2026)
+  text: Opakuje, že zvony zvonily léčivou frekvencí, a proto je rozbili — „jiným entitám nedělala příliš dobře“.
+  vazby:
+  - {na: zitko-2026-11-27-16, typ: opakovani}
+- id: zitko-2026-11-28-20
+  typ: tvrzeni
+  temata:
+  - covid-vakciny
+  nadpis: Krev a sperma neočkovaných mají cenu „stovky eur za litr“ (Zítko, 28. 11. 2026)
+  text: Tvrdí, že zahraniční nemocnice jsou ochotny platit „stovky eur za litr“ neočkované krve a že velmi
+    ceněno bude i sperma neočkovaných mužů.
+  citace:
+  - text: Nemocnice v zahraničí jsou ochotný zaplatit stovky eur za litr naší neočkované krve.
+    cas: "30:00"
+- id: zitko-2026-11-28-21
+  typ: tvrzeni
+  temata:
+  - covid-vakciny
+  nadpis: Rothschildové zničili přírodní léčbu — covid byl byznys za 60 miliard za vakcíny a 500 za následnou
+    léčbu (Zítko, 28. 11. 2026)
+  text: Opakuje, že Rothschildové zlikvidovali funkční přírodní léčbu (měď apod.), protože farmaceutický průmysl
+    potřebuje lidi „trvale nemocné“; covid v USA byl podle něj byznysplán — 60 mld. za vakcíny, 500 mld.
+    za následnou léčbu.
+  citace:
+  - text: 60 miliard byl byznys těch vakcín, ale 500 miliard stály ty následný léčebný náklady.
+    cas: "43:15"
+  osoby:
+  - {osoba: rothschildove, vztah: negativni, kontext: 'Zlikvidovali přírodní léčbu kvůli zisku farmacie'}
+  vazby:
+  - {na: zitko-2026-11-27-16, typ: opakovani}
+- id: zitko-2026-11-28-22
+  typ: tvrzeni
+  temata:
+  - covid-vakciny
+  - rodina-deti
+  nadpis: Vakcína Gardasil má „asi 64 tisíc obětí“ (Zítko, 28. 11. 2026)
+  text: Tvrdí, že vakcína proti HPV Gardasil měla „asi 64 tisíc obětí“; očkování chlapců své dceři zakázal.
+  citace:
+  - text: Vakcína Gardasil měla asi 64 tisíc obětí.
+    cas: "49:21"
+- id: zitko-2026-11-28-23
+  typ: tvrzeni
+  temata:
+  - covid-vakciny
+  nadpis: Ivermektin místo chemoterapie — „97 % umírá na chemoterapii, ne na rakovinu“ (Zítko, 28. 11. 2026)
+  text: Opakuje, že chemoterapie za 100 tisíc dolarů je alternativou levného ivermektinu a 97 % lidí podle něj
+    umírá v důsledku chemoterapie; útoky na ivermektin, fenbendazol a hydroxychlorochin měly umožnit schválení
+    vakcín.
+  vazby:
+  - {na: zitko-2026-11-26-25, typ: opakovani}
+- id: zitko-2026-11-28-24
+  typ: postoj
+  temata:
+  - ceny-energie
+  - konspirace-ceskoslovensko
+  nadpis: Lipská burza je „loupež za bílého dne“ — v obnoveném ČSR elektřina „za méně než korunu“ (Zítko, 28. 11. 2026)
+  text: |-
+    K článku o Danu Benešovi (ČEZ) označuje nákup elektřiny přes lipskou burzu za „loupež za bílého dne“
+    a „lichvu“ ničící konkurenceschopnost průmyslu, když Tykač prý vyrábí za 15 haléřů za kWh. V obnoveném
+    Československu by tento problém „zcela odpadl“ a elektřina by stála méně než korunu za kWh.
+  citace:
+  - text: Tento problém ovšem zcela odpadá u obnoveného Československa. Bavilo by vás platit za elektřinu méně
+      než jednu korunu za kWh v Československu?
+    cas: "01:15:51"
+  osoby:
+  - {osoba: daniel-benes, vztah: negativni, kontext: 'ČEZ prodává přes lipskou burzu — „zlodějna a lichva“'}
+  - {osoba: karel-tykac, vztah: neutralni, kontext: 'Uveden jako výrobce za 15 haléřů za kWh'}
+- id: zitko-2026-11-28-25
+  typ: tvrzeni
+  temata:
+  - konspirace-deep-state-qanon
+  nadpis: Po Šen-čenu „game over pro Deep State“; QFS a čištění bažiny globálně (Zítko, 28. 11. 2026)
+  text: Po setkání v Šen-čenu je podle něj „konec Deep State stále neodvratnější“; předčítá údajné Trumpovo
+    oznámení o nové měně/QFS a „vyčištění bažiny“, na prvním místě kvůli dětem. Patenty na MK Ultra podle něj
+    „fungují na Fox News“.
+  citace:
+  - text: Po setkání v Šen-čenu je už viditelný, že game over pro Deep State je stále konec neodvratnější.
+    cas: "25:43"
+  vazby:
+  - {na: zitko-2026-11-27-03, typ: opakovani}
+- id: zitko-2026-11-28-26
+  typ: stoch-teror
+  temata:
+  - konspirace-deep-state-qanon
+  nadpis: Demokraté („modří“) dostanou „one-way ticket na Guantánamo nebo Diego Garcia“ — „vendeta“ (Zítko, 28. 11. 2026)
+  text: Souhlasně líčí, že „z lovců se stávají lovení“, je „možno očekávat vendetu“ a demokraté budou mít
+    „one-way ticket“ na Guantánamo či Diego Garcia. Pojmenovaná politická skupina a schvalované věznění
+    (v jeho rámci vojenské tribunály) — hraniční.
+  citace:
+  - text: Rozhodně to nebudou ty červení, ale budou to ty modří, který budou mít ten one-way ticket na Guantánamo
+      nebo na Diego Garcia základnu.
+    cas: "01:12:42"
+  teror:
+    terc: američtí demokraté
+    hranicni: true
+  vazby:
+  - {na: zitko-2026-11-24-07, typ: souhlas}
