@@ -1,0 +1,88 @@
+zdroj:
+  id: 2026-12-03_rajchl_debata-rozpocet-plyn-gazprom-zlate-bidety-3-12-2026
+  mluvci: rajchl
+  kanal: Jindřich Rajchl
+  titul: Rozhodl jsem se, že už se s tou prolhanou opozicí nebudu ani trochu párat (výstřih z TV debaty)
+  datum: 2026-12-03
+  url: https://www.facebook.com/100063460865205/videos/28869585462714870
+  prepis: prepisy/done/2026-12-03_Jindřich-Rajchl_140K-views-13K-reactions-Rozhodl-jsem-se-že-už-se-s-t.txt
+  delka: "00:03:03"
+  rezim: standard
+  poznamka: Výstřih z televizní debaty o rozpočtu a energetické krizi. Zpracována všechna 3 témata, energetická
+    krize i jako predikce (horizont „příští rok“, předpověď převzatá od Havlíčka/Beneše z otázky moderátorky,
+    Rajchl ji potvrzuje). Stochastický teror nezazněl.
+vyroky:
+- id: rajchl-2026-12-03-01
+  typ: postoj
+  temata:
+  - valka-ukrajina-prubeh
+  - nato-zbrojeni-militarizace
+  podtema: NATO, zbrojení a militarizace ČR/Evropy
+  nadpis: Opozice by rozpočet zhoršila o 90 mld. — 2,3 % na obranu a záruka Ukrajině = „zlaté bidety v Kyjevě“
+    a zálohy na F-35 (Rajchl, 3. 12. 2026)
+  text: |-
+    Ke schodku 386 mld. Kč uvádí, že opozice by rozpočet ještě zhoršila: výdaje 2,3 % HDP na obranu by
+    znamenaly o 30 mld. víc a záruka za evropskou půjčku Ukrajině dalších asi 60 mld. — dohromady o 90 mld.
+    víc, za které bychom měli „jedině zlaté bidety v Kyjevě“ a další zaplacenou zálohovou fakturu na
+    F-35 do Lockheed Martinu.
+  citace:
+  - text: Měli bychom za to jedině zlaté bidety v Kyjevě a další zaplacenou zálohovou fakturu na F-35 do
+      Lockheed Martinu.
+    cas: "00:44"
+  vazby:
+  - {na: rajchl-2026-11-29-06, typ: souhlas}
+  - {na: rajchl-2026-11-22-14, typ: souhlas}
+- id: rajchl-2026-12-03-02
+  typ: postoj
+  temata:
+  - ceny-energie
+  - valka-nato-rusko
+  nadpis: Dlouhodobý kontrakt s Gazpromem jako řešení krize; Křetínský potvrdil ztrátu 150–200 mld. eur;
+    koalice „nemá odvahu“ (Rajchl, 3. 12. 2026)
+  text: |-
+    Připomíná, že už od jara navrhuje dohodnout dlouhodobé dodávky plynu z Gazpromu, protože ruský plyn je
+    nejlevnější a stabilní; čekat na plyn z Německa by bylo „tragické“. Jako potvrzení cituje rozhovor
+    Daniela Křetínského pro Seznam Zprávy, podle něhož odstřižením od ruského plynu Ukrajina přišla
+    o tranzitní poplatky a Evropa o 150–200 mld. eur — přitom jeho samotného označovali za „proruského
+    trolla“. V koalici na tom shoda není, mnozí kolegové prý „nemají odvahu říct naplno, že se bez ruského
+    plynu neobejdeme“. „Ideologicky očištěný“ plyn podle něj stejně pochází z Ruska, např. přes Turecko,
+    které má od Gazpromu dlouhodobou slevu 10,5 %.
+  citace:
+  - text: Řada kolegů nemá ještě tu odvahu to říct naplno, že se bez toho ruského plynu neobejdeme.
+    cas: "02:16"
+  osoby:
+  - {osoba: daniel-kretinsky, vztah: pozitivni, kontext: 'Jeho výrok o ztrátě 150–200 mld. eur použit jako potvrzení Rajchlova postoje'}
+  vazby:
+  - {na: rajchl-2026-03-28-02, typ: posun}
+- id: rajchl-2026-12-03-03
+  typ: predikce
+  temata:
+  - ceny-energie
+  nadpis: Rajchl — energetická krize v příštím roce „za rohem“ (3. 12. 2026)
+  text: Souhlasí s předpovědí (Havlíček, Daniel Beneš z ČEZ), že v roce 2027 přijde energetická krize — „máme
+    ji za rohem“; bez ruského plynu bude situace „velmi tragická“.
+  citace:
+  - text: Ta energetická krize samozřejmě, máme ji za rohem.
+    cas: "01:01"
+  osoby:
+  - {osoba: karel-havlicek, vztah: neutralni, kontext: 'Uváděn (moderátorkou) jako autor předpovědi energetické krize'}
+  - {osoba: daniel-benes, vztah: neutralni, kontext: 'Uváděn (moderátorkou) jako autor předpovědi energetické krize'}
+  predikce:
+    horizont: příští rok (2027)
+    horizont_do: 2027-12-31
+    stav: ceka
+- id: rajchl-2026-12-03-04
+  typ: postoj
+  temata:
+  - ceny-energie
+  - suverenita-eu
+  nadpis: Odejít z lipské burzy a odmítnout ETS1 — „pokud neukončíme Green Deal, Green Deal ukončí nás“
+    (Rajchl, 3. 12. 2026)
+  text: |-
+    U elektřiny dlouhodobě prosazuje odchod z lipské burzy a odmítnutí emisních povolenek ETS1; současná
+    situace je podle něj neudržitelná a Evropa „se střílí sama do nohy“.
+  citace:
+  - text: Pokud prostě neukončíme Green Deal, tak Green Deal ukončí nás.
+    cas: "02:59"
+  vazby:
+  - {na: rajchl-2026-11-29-08, typ: souhlas}
