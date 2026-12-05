@@ -2973,3 +2973,23 @@ osoby:
   popis: Tajemník Rady bezpečnosti Ruska, bývalý ministr obrany
   sledovany: false
   vlastni_stranka: false
+- slug: radovan-vich
+  jmeno: Radovan Vích
+  aliasy:
+  - Vých
+  - Radovan Vých
+  popis: Náměstek ministra obrany za SPD
+  sledovany: false
+  vlastni_stranka: false
+- slug: john-bolton
+  jmeno: John Bolton
+  popis: Bývalý poradce Donalda Trumpa pro národní bezpečnost
+  sledovany: false
+  vlastni_stranka: false
+- slug: george-galloway
+  jmeno: George Galloway
+  aliasy:
+  - George Galovej
+  popis: Britský politik, předseda Workers Party
+  sledovany: false
+  vlastni_stranka: false
