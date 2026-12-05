@@ -2951,3 +2951,13 @@ osoby:
   popis: Předseda španělské Lidové strany (PP)
   sledovany: false
   vlastni_stranka: false
+- slug: frank-walter-steinmeier
+  jmeno: Frank-Walter Steinmeier
+  popis: Německý spolkový prezident
+  sledovany: false
+  vlastni_stranka: false
+- slug: dmitrij-peskov
+  jmeno: Dmitrij Peskov
+  popis: Mluvčí Kremlu
+  sledovany: false
+  vlastni_stranka: false
