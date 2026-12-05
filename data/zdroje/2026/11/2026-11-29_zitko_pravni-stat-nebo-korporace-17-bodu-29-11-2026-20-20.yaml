@@ -1,0 +1,202 @@
+zdroj:
+  id: 2026-11-29_zitko_pravni-stat-nebo-korporace-17-bodu-29-11-2026-20-20
+  mluvci: zitko
+  kanal: Československo TV2 (jana peterkova official 3)
+  titul: Právní stát Československo, nebo korporace Česko a Slovensko? 17 bodů a „jízdní řád“ prosince
+  datum: 2026-11-29
+  cas: "20:20"
+  url: https://m.facebook.com/watch/?v=2307421573453766&_rdr
+  prepis: prepisy/done/2026-11-30_Československo-TV2_28-reactions-12-shares-jana-peterkova-official-3-v.txt
+  delka: "01:11:43"
+  rezim: standard
+  poznamka: Druhé nedělní vysílání 29. 11. (titul „28/11“ = datum dotazníku, soubor 30. 11. = stažení). Jádrem je
+    Zítkův vlastní dotazník 17 bodů („Čechoslovák, nebo korporátník“) a převzatý „jízdní řád“ z Trump TV na
+    1.–20. 12. Pouštěná čtená Deklarace lidu ČSR a TikTok s podpisy nezapisovány; spor s manželi Maruškovými
+    (osobní) vynechán. Zpracováno podle vlastního uvážení 12 výroků, 2 predikce, 1 hraniční stoch. teror
+    (vojenský tribunál pro Fauciho a Babiše). Výrok „mohli byste vzít klacky a jít na ně“ (43:17) bez
+    pojmenovaného terče nezapsán. Rozbor pomocným agentem.
+vyroky:
+- id: zitko-2026-11-29-16
+  typ: tvrzeni
+  temata:
+  - konspirace-ceskoslovensko
+  nadpis: O obnově ČSR rozhodnou „vítězné mocnosti“ Trump, Putin a Si; vlastizradu nelegalizuje „zvyk“ ani čas
+    (Zítko, 29. 11. 2026)
+  text: |-
+    Řešením je podle něj aktivita „vítězných mocností“ Trump–Putin–Si; rozdělení v roce 1992 bez referenda bylo
+    podvodem a vlastizradou, kterou „žádným uplynutím doby“ nelze legalizovat. Referendum se proto nemusí vypisovat
+    — mělo být v roce 1992. Mladí jsou podle něj „cíleně odpojeni“ od paměti národa (telefony, tablety).
+  citace:
+  - text: Pokud něco byl podvod, velezrada a vlastizrada, tak to žádným uplynutím doby prostě nelze v žádném případě
+      legalizovat tím, že jsme si na to zvykli.
+    cas: "28:20"
+  osoby:
+  - {osoba: suchomel, vztah: negativni, kontext: '„Nedělní spoludiskutující“, podle něhož by referendum neprošlo'}
+  vazby:
+  - {na: zitko-2026-11-27-29, typ: opakovani}
+- id: zitko-2026-11-29-17
+  typ: postoj
+  temata:
+  - konspirace-ceskoslovensko
+  - politicky-system
+  nadpis: Dotazník 17 bodů — „Čechoslovák, nebo korporátník?“; tribunál za vlastizradu, vrácení majetku 14,7 miliardy
+    na osobu (Zítko, 29. 11. 2026)
+  text: |-
+    Předčítá vlastní dotazník: kdo se po „sametovém puči v režii StB a KGB“ cítí Čechoslovákem a kdo „korporátníkem“.
+    Body: vlastizrada spojená s rozdělením má stanout „před tribunálem, nejlépe vojenským“; rozkradený majetek
+    (456 „trilionů“ se složeným úrokem) vrátit lidu — „záloha 14,7 miliardy korun“ na Čechoslováka; reparace
+    29 bilionů; soudy jsou jen „firemní“ s obchodním číslem; ČSR mimo EU a NATO a bez protěžování „cizáků
+    s dvoubarevnými vlajkami a přivandrovalců“; z ČR ročně odteče 1 bilion (podle „vládního poslance Rajchla“);
+    skutečná inflace je dvouciferná a oficiální koš slouží „k oblbování lidí“; státní znak je podle Jiřího Loudy
+    padělek; potravinová soběstačnost a ochrana seniorů.
+  citace:
+  - text: Chceš, aby vlastizrada, spojená s rozdělením Československa po roce 1989, která je ze zákona nepromlčitelná,
+      stanula před tribunálem, nejlépe vojenským?
+    cas: "31:42"
+  - text: Aby tady nebyli naopak protěžováni cizáci, tím je myšleno ti s dvoubarevnými vlajkami, a další přivandrovalci
+      na úkor domácích.
+    cas: "37:49"
+  osoby:
+  - {osoba: rajchl, vztah: pozitivni, kontext: 'Citován jako zdroj údaje o 1 bilionu ročně'}
+  vazby:
+  - {na: zitko-2026-11-22-45, typ: posun}
+  - {na: zitko-2026-11-29-07, typ: opakovani}
+- id: zitko-2026-11-29-18
+  typ: tvrzeni
+  temata:
+  - covid-vakciny
+  nadpis: Remdesivir propagovali Fauci i Babiš, kdo ho přežil, umíral „8 z 10“ na ventilátoru; seniory cíleně v izolaci
+    (Zítko, 29. 11. 2026)
+  text: |-
+    V dotazníku opakuje, že spolupachatelé „masových vražd, genocidy a sterilizace“ biologickými zbraněmi v injekcích
+    mají stanout před vojenským tribunálem — teprve pak skončí „pandemie“. Remdesivir propagovali Fauci i Babiš
+    a z přeživších umíralo osm z deseti na ventilátorech; senioři byli „cíleně“ očkováni v izolovaných domovech,
+    protože se očkování nejvíc bránili. Příznaky covidu připomínaly nemoc z ozáření z 5G (Bergamo 2019).
+  citace:
+  - text: Remdesivir … ten propagoval velmi usilovně nejenom Anthony Fauci, ale i Andrej Babiš a další, a kdo přežil
+      Remdesivir, tak umíral 8 z 10 lidí na ventilátorech.
+    cas: "39:16"
+  osoby:
+  - {osoba: anthony-fauci, vztah: negativni, kontext: 'Propagoval „vražedný“ Remdesivir'}
+  - {osoba: andrej-babis, vztah: negativni, kontext: '„Propagátor zabodávání“ a Remdesiviru'}
+  vazby:
+  - {na: zitko-2026-11-25-06, typ: opakovani}
+- id: zitko-2026-11-29-19
+  typ: tvrzeni
+  temata:
+  - konspirace-deep-state-qanon
+  nadpis: Orgány se odebírají zaživa, „mozková smrt je kec“; adrenochrom „nejtěžší zločin číslo jedna“ (Zítko, 29. 11. 2026)
+  text: Žádá tvrdé tresty za obchod s orgány, které podle něj „musí být odebírány zaživa“ — „mozková smrt je kec“ —,
+    za obchod s krví a za výrobu adrenochromu jako „nejtěžší zločin číslo jedna“.
+  citace:
+  - text: Obchodování s lidskými orgány, které musí být odebírány zaživa, mozková smrt je kec … výroba a distribuce
+      adrenochromu, což je nejtěžší zločin číslo jedna.
+    cas: "40:19"
+  vazby:
+  - {na: zitko-2026-11-27-08, typ: posun}
+- id: zitko-2026-11-29-20
+  typ: tvrzeni
+  temata:
+  - konspirace-deep-state-qanon
+  - covid-vakciny
+  nadpis: QFS, MedBeds a vrácení „ukradených vynálezů“ Tesly i Tartárie; Q-phone jen z 15 % telefon (Zítko, 29. 11. 2026)
+  text: Mezi body dotazníku — zlatem kryté peníze QFS místo peněz tvořených Fedem „z ničeho“ (8 720× od roku 1953),
+    léčení frekvencemi v MedBeds centrech a vrácení „ukradených vynálezů“ — Teslovy volné energie a technologií
+    „běžně používaných v Tartárii“. Dnešní telefon je podle něj telefonem jen z 15 %, jinak nástrojem tajných služeb.
+  citace:
+  - text: Aby všechny ukradené vynálezy byly vráceny lidstvu, včetně i Teslových vynálezů volné energie, věcí, které
+      běžně se používaly v Tartárii.
+    cas: "51:20"
+  vazby:
+  - {na: zitko-2026-11-29-11, typ: opakovani}
+- id: zitko-2026-11-29-21
+  typ: postoj
+  temata:
+  - politicky-system
+  nadpis: Matovič, Naď, Kolíková, Mikulec, Lipšic a Remišová jsou „zločinci“; Babiš „zapůjčený“ řídit stát jako firmu
+    (Zítko, 29. 11. 2026)
+  text: |-
+    Lidé jsou podle něj reprezentováni „zločinci typu“ Matovič, Naď, Kolíková, Mikulec, Lipšic a Remišová; Babiše
+    „nám rádi ze Slovenska zapůjčili“, aby stát řídil jako firmu, „protože to firma je“; Fialova vláda lockdowny
+    „dojebávala“ lidem životy, aby mohla krást — „jedna strana vlády je za 18 a druhá bez dvou za 20“. Za
+    zkreslování zaútočil i na lidoveckého poslance Hayata Okamuru („chtěli nás zatáhnout do války proti Rusku“).
+  citace:
+  - text: Že vás reprezentujou zločinci typu na Slovensku Matovič, Naď, Kolíková, Mikulec, Lipšic, Remišová.
+    cas: "56:39"
+  osoby:
+  - {osoba: igor-matovic, vztah: negativni, kontext: '„Zločinec“'}
+  - {osoba: andrej-babis, vztah: negativni, kontext: '„Zapůjčený“ ze Slovenska, řídí stát jako firmu'}
+  - {osoba: petr-fiala, vztah: negativni, kontext: 'Jeho vláda lockdowny „dojebávala“ životy'}
+  vazby:
+  - {na: zitko-2026-11-28-06, typ: posun}
+- id: zitko-2026-11-29-22
+  typ: predikce
+  temata:
+  - konspirace-deep-state-qanon
+  nadpis: Zítko — „jízdní řád“ prosince podle Trump TV — 1. 12. „deset dnů temnoty“ a GESARA, 3. 12. pohotovost,
+    4. 12. nová republika, 6. 12. stanné právo a EBS, 7. 12. JFK Jr. (29. 11. 2026)
+  text: |-
+    Přebírá a schvaluje „materiál Trump TV“: od 1. 12. „deset dnů temnoty“, kdy budou vypnuta globální média,
+    aktivována GESARA/NESARA a vymazány dluhy; 3. 12. nejvyšší pohotovost armád 22 zemí; 4. 12. „začíná nová
+    republika“; 6. 12. celosvětové stanné právo, reset a globální měna, start EBS; 7. 12. bude „vytažen“ JFK Jr.
+    (možná v masce Stephena Millera); 20. 12. konec výjimečného stavu podle EO 13848 a do 1. 1. 2027 „odtajnění
+    všeho“. Do 18. 12. (45 dní) budou viditelné tresty demokratů, do Vánoc „vám budou oči přecházet“ — doporučuje
+    popcorn, vodu a zásoby jídla.
+  citace:
+  - text: Podle tohoto materiálu vydaného na Trump TV je deset dnů temnoty odstartováno, kdy globální média budou
+      sundány a bude aktivována Gesara, Nesara a budou vám vymazány dluhy.
+    cas: "01:02:07"
+  - text: 7. decembra bude vytaženej John Fitzgerald Kennedy a uvidíme, jestli byl v masce toho nového sekáče, který
+      nastoupil do Bílého domu jako Stephen Miller.
+    cas: "01:04:54"
+  vazby:
+  - {na: zitko-2026-11-29-12, typ: posun}
+  - {na: zitko-2026-11-22-21, typ: posun}
+  predikce:
+    horizont: 1.–7. 12. 2026 (temnota, stanné právo, EBS, JFK Jr.); 20. 12. 2026; 1. 1. 2027 (odtajnění)
+    horizont_do: 2026-12-07
+    stav: ceka
+- id: zitko-2026-11-29-23
+  typ: predikce
+  temata:
+  - konspirace-deep-state-qanon
+  nadpis: Zítko — „příští týden“ se budou dít věci i v Kanadě, stane se 51. státem USA (29. 11. 2026)
+  text: Je přesvědčen, že „příští týden“ se budou dít věci, které uvidí i v Kanadě, a Kanada se stane 51. státem
+    Spojených států.
+  citace:
+  - text: Příští týden se budou dít věci, který uvidí i v Kanadě. O tom jsem přesvědčený. 51. stát Spojených států
+      amerických. To taky bude.
+    cas: "01:11:19"
+  vazby:
+  - {na: zitko-2026-11-21-02, typ: posun}
+  predikce:
+    horizont: příští týden (30. 11.–6. 12. 2026); 51. stát neurčeno
+    horizont_do: 2026-12-06
+    stav: ceka
+- id: zitko-2026-11-29-24
+  typ: postoj
+  temata:
+  - konspirace-deep-state-qanon
+  nadpis: „Mockrát jsem se nespletl — co se neukázalo, ještě není hotové“ (Zítko, 29. 11. 2026)
+  text: K propadlým termínům tvrdí, že se „mockrát nesplet“ a že to, co se ještě neukázalo, „ještě není hotové“ —
+    v pohádce vše dobře dopadne, a pokud ještě nedopadlo, „není konec“.
+  citace:
+  - text: Myslím si, že jsem se mockrát nesplet v odhadu věcí a to, co se ještě neukázalo, tak ještě není hotový.
+    cas: "01:09:47"
+- id: zitko-2026-11-29-25
+  typ: stoch-teror
+  temata:
+  - covid-vakciny
+  nadpis: Fauci, Babiš a „spolupachatelé genocidy“ mají stanout před vojenským tribunálem (Zítko, 29. 11. 2026)
+  text: V dotazníku žádá, aby „spolupachatelé masových vražd, genocidy národa a sterilizace“ stanuli před „spravedlivým
+    vojenským tribunálem“, a jmenovitě spojuje „vražedný“ Remdesivir s Faucim a Babišem. Výzva k trestu s částečně
+    pojmenovanými terči — hraniční.
+  citace:
+  - text: Aby spolupachatelé masových vražd, genocidy národa a sterilizace původního československého obyvatelstva …
+      stanuli před spravedlivým vojenským tribunálem.
+    cas: "38:27"
+  teror:
+    terc: Anthony Fauci, Andrej Babiš a „spolupachatelé“ covidové politiky
+    hranicni: true
+  vazby:
+  - {na: zitko-2026-11-22-23, typ: opakovani}
