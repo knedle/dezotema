@@ -1,0 +1,36 @@
+zdroj:
+  id: 2026-12-04_rajchl_snemovna-unik-informaci-komise-dozimetr-4-12-2026
+  mluvci: rajchl
+  kanal: Jindřich Rajchl
+  titul: 'Tohle si dejte! Vystoupení ve Sněmovně k vynášení informací z komise k Dozimetru'
+  datum: 2026-12-04
+  url: https://www.facebook.com/100063460865205/videos/2374485260054639
+  prepis: prepisy/done/2026-12-04_Jindřich-Rajchl_170K-views-15K-reactions-Tohle-si-dejte-Dnes-jsem-ve-.txt
+  delka: "00:02:08"
+  rezim: standard
+  poznamka: Návrh na zařazení bodu schůze o úniku informací z vyšetřovací komise. Zpracováno téma 1 (únik
+    informací); poděkování ostatním opozičním členům komise (Pláteník, Zuna, Žáček, Ančincová) nevybráno.
+    „Mafie“ zazněla jen v popisku příspěvku — nezpracováno. Stochastický teror nezazněl.
+vyroky:
+- id: rajchl-2026-12-04-01
+  typ: tvrzeni
+  temata:
+  - kauzy
+  podtema: Dozimetr
+  nadpis: Papjanovský vynášením informací z komise k Dozimetru vědomě porušil § 48 odst. 8 jednacího řádu —
+    návrh bodu schůze (Rajchl, 4. 12. 2026)
+  text: |-
+    Navrhuje zařadit na schůzi bod o úniku informací z vyšetřovací komise k Dozimetru. Šebelová podle něj
+    „v návalu emocí“ prozradila, že Papjanovský vynesl neveřejné informace, a pak tvrdila, že šlo jen
+    o porušení interního pravidla, podle něhož smí informovat pouze předseda. Rajchl oponuje, že pravidlo
+    umožňuje informovat i místopředsedovi či pověřenému členovi a Papjanovský nabídky účastnit se tiskových
+    konferencí vždy odmítl. Nejde tedy o interní pravidlo, ale o vědomé porušení zákona (§ 48 odst. 8
+    jednacího řádu Sněmovny); únik podle něj ohrožuje práci komise, protože se svědci mohou bát.
+  citace:
+  - text: Nedošlo k porušení žádného interního pravidla, došlo k porušení zákona, vědomému porušení zákona.
+    cas: "01:41"
+  osoby:
+  - {osoba: jan-papjanovsky, vztah: negativni, kontext: 'Jediný člen komise, který podle Rajchla vědomě vynáší neveřejné informace'}
+  - {osoba: sebelova, vztah: negativni, kontext: 'Papjanovského „prozradila“ a pak věc zlehčovala jako porušení interního pravidla'}
+  vazby:
+  - {na: rajchl-2026-11-27-01, typ: posun}
