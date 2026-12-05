@@ -1,0 +1,43 @@
+zdroj:
+  id: 2026-12-01_rajchl_tiskova-konference-paragraf-405-seznam-1-12-2026
+  mluvci: rajchl
+  kanal: Jindřich Rajchl
+  titul: Dnes jsem na tiskové konferenci napálil lháře ze Seznamu
+  datum: 2026-12-01
+  url: https://www.facebook.com/100063460865205/videos/910292505444034
+  prepis: prepisy/done/2026-12-01_Jindřich-Rajchl_190K-views-14K-reactions-Dnes-jsem-na-tiskové-konfere.txt
+  delka: "00:03:11"
+  rezim: standard
+  poznamka: Tisková konference ve Sněmovně k novele § 405; vše opakování dříve zaznamenaných výroků (krátké
+    výroky s vazbou). Stochastický teror nezazněl.
+vyroky:
+- id: rajchl-2026-12-01-01
+  typ: postoj
+  temata:
+  - dsa-cenzura
+  - media-propaganda
+  podtema: Trestání politického projevu
+  nadpis: Titulek Novinek o § 405 je „boha pustá lež“ — novela kopíruje německý § 130 a 16 států EU (Rajchl, 1. 12. 2026)
+  text: Na tiskové konferenci opakuje, že titulek Novinek je lež, schvalování genocidy zůstane trestné (nacistické přísněji) a novela jen přebírá formulaci z usnesení z roku 2008 jako 16 států EU.
+  osoby:
+  - {osoba: seznam-zpravy-novinky, vztah: negativni, kontext: 'Titulek o § 405 „boha pustá lež“, žádá média, ať nemanipulují'}
+  vazby:
+  - {na: rajchl-2026-11-29-11, typ: opakovani}
+- id: rajchl-2026-12-01-02
+  typ: postoj
+  temata:
+  - benesovy-dekrety
+  nadpis: Jurečka v Lidicích nebyl, „připravoval sjezd landsmanšaftu“ (Rajchl, 1. 12. 2026)
+  text: Opakuje, že na pietě v Lidicích byl, Jurečka ne — ten měl prý „práci s přípravou sjezdu sudetoněmeckého landsmanšaftu“ založeného bývalými členy SS.
+  osoby:
+  - {osoba: marian-jurecka, vztah: negativni, kontext: 'Místo Lidic prý připravoval sjezd landsmanšaftu'}
+  vazby:
+  - {na: rajchl-2026-11-25-02, typ: opakovani}
+- id: rajchl-2026-12-01-03
+  typ: postoj
+  temata:
+  - valka-ukrajina-prubeh
+  nadpis: SPD odsuzuje nacismus včetně „ukrajinského“, který opozice a média přehlížejí (Rajchl, 1. 12. 2026)
+  text: Opakuje, že klub SPD odsuzuje nacismus v jakékoli podobě, „i ten ukrajinský nacismus“, před nímž opozice a média zavírají oči.
+  vazby:
+  - {na: rajchl-2026-11-25-03, typ: opakovani}
