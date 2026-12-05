@@ -2873,3 +2873,10 @@ osoby:
   popis: Bývalý tajemník magistrátu Českých Budějovic
   sledovany: false
   vlastni_stranka: false
+- slug: wieslaw-michalik
+  jmeno: Wieslaw Michálik
+  aliasy:
+  - Věslav Michalík
+  popis: Bývalý místopředseda STAN a pražský radní, obviněný v kauze Dozimetr
+  sledovany: false
+  vlastni_stranka: false

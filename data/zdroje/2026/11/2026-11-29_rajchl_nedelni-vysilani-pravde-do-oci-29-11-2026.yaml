@@ -1,0 +1,412 @@
+zdroj:
+  id: 2026-11-29_rajchl_nedelni-vysilani-pravde-do-oci-29-11-2026
+  mluvci: rajchl
+  kanal: Jindřich Rajchl
+  titul: Jsme schopni podívat se pravdě do očí? (nedělní živé vysílání)
+  datum: 2026-11-29
+  url: https://www.facebook.com/100063460865205/videos/29859735406994987
+  prepis: prepisy/done/2026-11-29_Jindřich-Rajchl_Jsme-schopni-podívat-se-pravdě-do-očí.txt
+  delka: "00:56:04"
+  rezim: standard
+  poznamka: Nedělní živé vysílání (1. adventní neděle). Zpracováno všech 15 témat; dva hraniční stochastické
+    terory (STAN „gauneři, mafiáni … nebezpečné sdružení, které je potřeba zastavit“; Jurečka, Kupka,
+    Havel jako „šmejdi“). Zákaz Antify jako teroristické organizace veden u programu AfD (postoj, ne
+    teror). Závěrečná pozvánka na setkání v Ostravě vynechána.
+vyroky:
+- id: rajchl-2026-11-29-01
+  typ: postoj
+  temata:
+  - media-propaganda
+  - valka-ukrajina-prubeh
+  podtema: Česká televize a mainstreamová média
+  nadpis: '„Pavučina lží“ a prázdná gesta — zrušené ruské kolo v Opavě místo řešení podstatného (Rajchl, 29. 11. 2026)'
+  text: |-
+    Kolem nás se podle něj vytváří „pavučina lží mediálních manipulací“, která nás zavírá v „matrixu“
+    nepodstatných gest, zatímco se Evropa „brutální rychlostí“ mění k horšímu. Příkladem prázdného gesta
+    je zrušení ruského kola na vánočních trzích v Opavě — „z toho Putin nebude spát“, příště prý zrušíme
+    ruskou zmrzlinu. Taková gesta podle něj život nezlepšují, ale ochuzují a brání racionálnímu řešení
+    ekonomických i válečných problémů.
+  citace:
+  - text: Myslím, že z toho Putin nebude spát, když prostě v Opavě nebude ruské kolo. Ještě můžeme zrušit
+      ruskou zmrzlinu a pak už to bude úplně komplet.
+    cas: "03:43"
+- id: rajchl-2026-11-29-02
+  typ: postoj
+  temata:
+  - migrace
+  nadpis: Na vánoční trhy do Německa by rodinu nevzal; migrace „ničí tvář Evropy“, je třeba nulový příliv
+    a remigrace (Rajchl, 29. 11. 2026)
+  text: |-
+    Rodinu by dnes na vánoční trhy do Německa ze strachu z teroristického útoku nevzal. Útok
+    třináctiletého chlapce s pokřikem „Allahu Akbar“ ve Velké Británii dává do souvislosti s migrací;
+    Gregorové, podle níž statistiky souvislost vyvracejí, vyčítá, že statistiky vykazují potomky migrantů
+    jako občany — „ať tu politiku nedělá“. Tvrdí, že v Německu loni proběhlo 150 sexuálních útoků na
+    ženy a dívky denně (polovina na nezletilé) jako důsledek migrace, že tam dívky „už nemůžou chodit
+    v sukních“ a že migraci paradoxně hájí ženy. Hájí předvolební plakát SPD s africkým migrantem
+    s nožem jako „férové upozornění“ a požaduje ochranu hranic, nulový příliv „jako Trump v Americe“,
+    konec financování neziskovek „vozících“ migranty přes Středomoří a remigraci — doktrínu, kterou
+    podle něj Evropa bude muset „zcela vážně prosazovat“. Kritizuje i Německo za nevykonaná vyhoštění.
+  citace:
+  - text: Já osobně bych třeba dnes svoji rodinu, svoje dcery, svoji manželku na vánoční trhy do Německa
+      nevzal.
+    cas: "03:01"
+  - text: Je nezbytné chránit hranice České republiky a přispět k tomu, aby Evropa začala proces remigrace.
+    cas: "09:39"
+  - text: V Německu za loňský rok proběhlo 150 útoků, sexuálních útoků na ženy a dívky denně.
+    cas: "07:14"
+  osoby:
+  - {osoba: marketa-gregorova, vztah: negativni, kontext: '„Neumí používat zdravý rozum“, účelově interpretuje statistiky — „ať tu politiku nedělá“'}
+  - {osoba: spd, vztah: pozitivni, kontext: 'Plakát s migrantem s nožem podle něj férově upozorňoval na problém'}
+  - {osoba: tomio-okamura, vztah: pozitivni, kontext: 'Hájen proti snahám odsoudit ho za předvolební plakát'}
+  - {osoba: donald-trump, vztah: pozitivni, kontext: 'Vzor „nulového přílivu“ migrantů'}
+  vazby:
+  - {na: rajchl-2026-10-18-02, typ: posun}
+- id: rajchl-2026-11-29-03
+  typ: postoj
+  temata:
+  - migrace
+  - dsa-cenzura
+  nadpis: Opilý Ukrajinec srazil autobus a dostal podmínku jako Bednářová či Kapal za názory — automatické
+    vyhoštění cizinců (Rajchl, 29. 11. 2026)
+  text: |-
+    Ukrajinský migrant, který opilý vjel do silnice a srazil autobus na železniční koleje (pět těžce
+    zraněných), dostal podmíněný trest — stejně jako Bednářová, Kapal a Skála za své výroky. Stát podle
+    něj ztrácí důvěru, když persekuuje lidi za názory a neodsuzuje vážnou trestnou činnost. Opakuje svůj
+    návrh, aby každý trestný čin cizince vedl automaticky k vyhoštění („nebudeme ho živit v našich
+    vězeních“); dotyčný byl „s velkou pravděpodobností ekonomický migrant“. Ukrajinci „nejsou pro nás
+    přínosem, to je naprosto evidentní“ a páchají nejvíc trestné činnosti ze všech cizinců.
+  citace:
+  - text: Ten člověk nejenom, že měl dostat nepodmíněný trest, ten Ukrajinec, ale měl být okamžitě vyhoštěn.
+    cas: "12:52"
+  - text: Nejsou pro nás přínosem, to je naprosto evidentní.
+    cas: "15:32"
+  osoby:
+  - {osoba: martina-bednarova, vztah: pozitivni, kontext: 'Uvedena jako odsouzená jen za názor („v Kyjevě se nic neděje“)'}
+  - {osoba: vladimir-kapal, vztah: pozitivni, kontext: 'Uveden jako odsouzený za debatu o Katyni'}
+  - {osoba: josef-skala, vztah: pozitivni, kontext: 'Uveden jako odsouzený za debatu o Katyni'}
+  vazby:
+  - {na: rajchl-2026-06-10-01, typ: posun}
+- id: rajchl-2026-11-29-04
+  typ: postoj
+  temata:
+  - migrace
+  nadpis: Dovoz Filipínců a Indonésanů tlačí dolů mzdy — v tom nesouhlasí s ANO (Rajchl, 29. 11. 2026)
+  text: '**29. 11.** — Opakuje, že levná zahraniční pracovní síla (Filipínci, Indové, Indonésané, Bangladéšané)
+    krátkodobě pomůže firmám i rozpočtu, ale dlouhodobě sníží mzdy a vezme Čechům práci; Češi pracovat
+    chtějí, jen za adekvátní mzdu. Výslovně uvádí, že v tom má „naprosto jiný názor než kolegové z ANO“.'
+  osoby:
+  - {osoba: andrej-babis, vztah: rozporuplny, kontext: 'Jeho ANO podporuje dovoz pracovní síly — s tím Rajchl nesouhlasí'}
+  vazby:
+  - {na: rajchl-2026-10-18-03, typ: opakovani}
+- id: rajchl-2026-11-29-05
+  typ: postoj
+  temata:
+  - suverenita-eu
+  - rodina-deti
+  podtema: EU, euro a geopolitika sousedů (Maďarsko, Srbsko)
+  nadpis: Návrh rozpočtu EU je neakceptovatelný — Ukrajina, gender, Green Deal, ale ne rodina; „raději
+    traktory než tanky“ (Rajchl, 29. 11. 2026)
+  text: |-
+    Oceňuje, že se s ANO shodli na odmítnutí návrhu víceletého rozpočtu EU: jsou v něm podle něj
+    „obrovské peníze“ na Ukrajinu, genderové a zelené iniciativy, LGBTQ a média, která „mají manipulovat
+    našimi názory“, ale slovo rodina v něm chybí a zemědělcům se peníze krátí ve prospěch války.
+    Chválí Babiše, že se postavil proti a ČR je jedním z nejsilnějších kritiků návrhu.
+  citace:
+  - text: Já radši budu vyrábět traktory než tanky.
+    cas: "20:36"
+  osoby:
+  - {osoba: andrej-babis, vztah: pozitivni, kontext: 'Chválen za odpor proti návrhu rozpočtu EU'}
+- id: rajchl-2026-11-29-06
+  typ: postoj
+  temata:
+  - valka-ukrajina-prubeh
+  - suverenita-eu
+  podtema: EU, euro a geopolitika sousedů (Maďarsko, Srbsko)
+  nadpis: Záruka za půjčku Ukrajině = ručit za bankrotáře; Merz chrání německé banky; „ani halíř na
+    Ukrajinu“ (Rajchl, 29. 11. 2026)
+  text: |-
+    Odmítá ručit poměrnou částí za evropskou půjčku Ukrajině 45 mld. eur: Ukrajina je „reálně v bankrotu“
+    a nikdy nesplatí, takže záruka je totéž jako peníze rovnou dát. Banky ji požadují právě proto, že
+    z Ukrajiny peníze nedostanou; Merz na ČR tlačí, protože velkou část pohledávek drží německé banky,
+    které by bankrot Ukrajiny stáhl ke dnu. Opozice, která „řve“ kvůli miliardě pro důchodce, podle něj
+    nemá problém se 60 mld. Kč ročně pro Ukrajinu, a to po další desítky let. Evropa prý zmařila
+    istanbulské mírové dohody v dubnu 2022; „od prvního dne“ varovali, že to skončí miliony mrtvých
+    a zničenou Ukrajinou. Peníze chce dát raději seniorům, postiženým a pečovatelkám.
+  citace:
+  - text: Já odmítám dát korunu z vašich peněz na Ukrajinu. Korunu, protože to je vyhozená koruna.
+    cas: "24:20"
+  - text: Proto na nás tlačí Friedrich Merz, protože velká část pohledávek za Ukrajinou je v rukou německých
+      bank.
+    cas: "23:27"
+  osoby:
+  - {osoba: friedrich-merz, vztah: negativni, kontext: '„Vydírání“ ČR kvůli záruce; podle Rajchla hájí zájmy německých bank'}
+  vazby:
+  - {na: rajchl-2026-11-10-02, typ: posun}
+  - {na: rajchl-2026-11-15-11, typ: opakovani}
+- id: rajchl-2026-11-29-07
+  typ: postoj
+  temata:
+  - nato-zbrojeni-militarizace
+  - valka-ukrajina-prubeh
+  podtema: NATO, zbrojení a militarizace ČR/Evropy
+  nadpis: Sklady munice jsou prázdné — Ukrajině už ani náboj; „nebojím se ruských tanků na Smíchově“
+    (Rajchl, 29. 11. 2026)
+  text: |-
+    ČR podle něj dala Ukrajině tolik, že by se sama neměla čím bránit — chybí munice a základní
+    vybavení, sklady jsou prázdné v celé Evropě. Kdo chce zachovat obranyschopnost, nemůže dát Ukrajině
+    „ani jeden náboj“, takže to není proruský postoj, ale „přesně obráceně“. Ruských tanků na Smíchově,
+    které „předpověděl Petr Fiala“, se nebojí; obranu chce budovat „ne proti někomu, ale pro naši zemi“.
+  citace:
+  - text: Pokud my chceme být dál obranyschopní, tak už nemůžeme dát Ukrajině ani jeden náboj.
+    cas: "25:41"
+  osoby:
+  - {osoba: petr-fiala, vztah: negativni, kontext: 'Zesměšněn za varování před ruskými tanky na Smíchově'}
+- id: rajchl-2026-11-29-08
+  typ: postoj
+  temata:
+  - suverenita-eu
+  - ceny-energie
+  podtema: Česká suverenita
+  nadpis: Zrušení práva veta je „totální podraz“ — jeho zastánci „chtějí zničit Českou republiku“; ETS2
+    = „game over“ (Rajchl, 29. 11. 2026)
+  text: |-
+    Merz podle něj chce, aby se ČR vzdala jednomyslnosti při rozhodování o společných financích — pak by
+    o našich penězích rozhodovali „soudruzi v Bruselu“. Právo veta chrání menší státy; kdo prosazuje jeho
+    zrušení — „od Pirátů, STAN, TOP 09 počínaje po prezidenta Petra Pavla konče“ — „reálně chce zničit,
+    zdemolovat Českou republiku“ a nasadit jí „obojek od bruselských technokratů“. Uspíšení emisních
+    povolenek ETS2, které Merz také žádá, by znamenalo „game over“ pro evropskou ekonomiku: průmysl
+    by odešel kvůli drahému plynu, pohonným hmotám a nejdražší elektřině v paritě kupní síly.
+  citace:
+  - text: Kdokoliv, kdo tady teď chce zrušit právo veta, tak fakticky podráží Českou republiku, podkopává
+      naši suverenitu, podkopává naši budoucnost.
+    cas: "27:50"
+  - text: A to pokud se stane, tak to je game over s evropskou ekonomikou.
+    cas: "28:33"
+  osoby:
+  - {osoba: friedrich-merz, vztah: negativni, kontext: 'Požaduje zrušení jednomyslnosti a uspíšení ETS2'}
+  - {osoba: petr-pavel, vztah: negativni, kontext: 'Řazen mezi ty, kdo zrušením veta „chtějí zničit Českou republiku“'}
+  - {osoba: pirati, vztah: negativni, kontext: 'Řazeni mezi zastánce zrušení veta'}
+  - {osoba: stan, vztah: negativni, kontext: 'Řazeno mezi zastánce zrušení veta'}
+  vazby:
+  - {na: rajchl-2026-04-11-01, typ: posun}
+  - {na: rajchl-2026-06-11-02, typ: souhlas}
+- id: rajchl-2026-11-29-09
+  typ: postoj
+  temata:
+  - ceny-energie
+  - politicky-system
+  nadpis: Vážit si podnikatelů — Babiše, Tykače, Křetínského, Kellnerové; Green Deal a byrokracie vyhánějí
+    investice, „osekat stát, ne lidi“ (Rajchl, 29. 11. 2026)
+  text: |-
+    ČR podle něj nemůže přilákat investice z Ameriky, Asie ani od domácích podnikatelů, když má
+    nejdražší elektřinu a „stokrát byrokratičtější“ prostředí než USA či Čína. Podnikatelům je třeba
+    vytvořit podmínky místo „plivání“ — patří mezi ně Babiš, proti němuž Piráti vedou „svatou válku“
+    a jsou kvůli tomu ochotni zlikvidovat zemědělství, i Tykač, Křetínský a Kellnerová; Křetínský dělá
+    skvělé akvizice v zahraničí, protože „tady se podnikat nedá“. Hlavním viníkem je Green Deal
+    a evropská byrokracie; chce rušit agendy, úřady i ministerstva.
+  citace:
+  - text: Musíme osekat stát. Ne lidi.
+    cas: "30:41"
+  osoby:
+  - {osoba: andrej-babis, vztah: pozitivni, kontext: 'Podnikatel, který „něco vybudoval a zaslouží si plný respekt“'}
+  - {osoba: karel-tykac, vztah: pozitivni, kontext: 'Podnikatel hodný respektu'}
+  - {osoba: daniel-kretinsky, vztah: pozitivni, kontext: 'Dělá „skvělé akvizice“ v zahraničí, doma mu chybí podmínky'}
+  - {osoba: renata-kellnerova, vztah: pozitivni, kontext: 'Podnikatelka hodná respektu'}
+  - {osoba: pirati, vztah: negativni, kontext: 'Vedou „svatou válku“ proti Babišovi na úkor zemědělství'}
+  vazby:
+  - {na: rajchl-2026-11-15-05, typ: souhlas}
+- id: rajchl-2026-11-29-10
+  typ: postoj
+  temata:
+  - ceny-energie
+  - suverenita-eu
+  nadpis: Směrnice EPBD 4 — zákaz plynových kotlů od 2030 by bydlení zdražil o desítky procent; „nátlak,
+    aby vás připravili o nemovitosti“ (Rajchl, 29. 11. 2026)
+  text: |-
+    Podle toho, co četl, má směrnice EPBD 4 od roku 2030 zakázat plynové kotle i kotle na uhlí a dřevo,
+    takže by se fakticky smělo topit jen tepelnými čerpadly na elektřinu. To by podle něj zdražilo
+    výstavbu bytů a domů o desítky procent i jejich provoz a učinilo by většinu nemovitostí nedostupnými;
+    jde o „absolutní sebevraždu“ a „nátlak na to, aby vás připravili o vaše byty“. Je to další bod, kde
+    se podle všeho neshodne s ANO (připouští, že informace může být mediální lež).
+  citace:
+  - text: To je nátlak na to, aby vás připravili o vaše byty, o vaše nemovitosti, protože prostě vy na ně
+      nebudete mít.
+    cas: "31:47"
+- id: rajchl-2026-11-29-11
+  typ: postoj
+  temata:
+  - dsa-cenzura
+  - media-propaganda
+  podtema: Trestání politického projevu
+  nadpis: Novela § 405 podle německého § 130 odst. 5 — titulek Novinek byl záměrná lež, aby se zalekli
+    poslanci ANO a Motoristů (Rajchl, 29. 11. 2026)
+  text: |-
+    Podrobně brání svou novelu § 405: u „zločinů proti míru“ přidává znak způsobilosti podněcovat
+    nenávist či násilí vůči skupině — doslova jako německý § 130 odst. 5 StGB, letos Finsko, před dvěma
+    lety Švédsko a podle něj nejméně 17 států EU na základě rozhodnutí z roku 2008; Francie je ještě
+    restriktivnější. Nacistické genocidy dostanou samostatný odstavec s přísnějším trestem. Titulek
+    Novinek/Seznamu „Rajchl chce, aby popírání genocidy nebylo trestné“ je podle něj vědomá lež
+    („komunikační kartička“), která měla dát „Jurečkům, Kupkům, Havlům“ záminku k útokům a vyděsit
+    koaliční poslance — např. Borise Šťastného s rodinnou zkušeností s nacistickou genocidou —, aby návrh
+    nepodpořili, aniž ho četli. Cílem je přestat kriminalizovat Kapala, Skálu, Bednářovou či Panenku.
+  citace:
+  - text: Ten titulek je lež. A nemá s obsahem toho článku vůbec nic společného.
+    cas: "36:42"
+  - text: Přestaňme se řídit novinovými titulky. Přestaňme se řídit tím, co píše Seznam. Je to lež jedna
+      za druhou. A je to úmyslná lež.
+    cas: "43:21"
+  osoby:
+  - {osoba: seznam-zpravy-novinky, vztah: negativni, kontext: 'Titulek o § 405 označen za záměrnou lež'}
+  - {osoba: boris-stastny, vztah: neutralni, kontext: 'Uveden jako koaliční poslanec, kterého lživý titulek mohl odradit'}
+  - {osoba: motoriste, vztah: neutralni, kontext: 'Jejich poslanci měli být titulkem zastrašeni, aby návrh nepodpořili'}
+  - {osoba: radim-panenka, vztah: pozitivni, kontext: 'Uveden mezi kriminalizovanými za názor'}
+  vazby:
+  - {na: rajchl-2026-11-24-01, typ: posun}
+  - {na: rajchl-2026-11-25-01, typ: opakovani}
+- id: rajchl-2026-11-29-12
+  typ: postoj
+  temata:
+  - valka-ukrajina-prubeh
+  nadpis: Usnesení proti „ukrajinskému nacismu“ — UPA horší než nacisté, test spojenectví s Polskem;
+    Jurečku v Lidicích neviděl (Rajchl, 29. 11. 2026)
+  text: |-
+    Opakuje, že předloží usnesení Sněmovny odsuzující „nacistické tendence na Ukrajině“, zejména
+    pojmenovávání vojenských jednotek po „hrdinech UPA“. Jednotky UPA spolu s ustašovci podle něj
+    „překonávaly v brutalitě i německé nacisty“ — drasticky líčí zločiny na Volyni. Usnesení má být
+    testem, zda ČR dokáže držet linii se spojencem Polskem, které to pobouřilo. Jurečkovi, který ho
+    „posílal do Lidic“, vzkazuje, že tam jezdí, ale z opozice tam letos viděl jen Vystrčila.
+  citace:
+  - text: Buďme tedy féroví a opravdu odporujme nacismu na všech frontách. Nejenom tomu německému nacismu,
+      ale také tomu ukrajinskému nacismu.
+    cas: "38:06"
+  osoby:
+  - {osoba: marian-jurecka, vztah: negativni, kontext: 'Posílal ho do Lidic, sám tam ale podle Rajchla nebyl'}
+  - {osoba: milos-vystrcil, vztah: neutralni, kontext: 'Jediný opoziční politik, kterého letos viděl na pietě v Lidicích'}
+  vazby:
+  - {na: rajchl-2026-11-25-03, typ: opakovani}
+  - {na: rajchl-2026-05-31-08, typ: souhlas}
+- id: rajchl-2026-11-29-13
+  typ: tvrzeni
+  temata:
+  - kauzy
+  podtema: Dozimetr
+  nadpis: Šebelová lže o § 405 i Dozimetru; komise prokáže, že z Dozimetru se financoval STAN a věděl
+    o tom Rakušan (Rajchl, 29. 11. 2026)
+  text: |-
+    Šebelová podle něj „prásknula“ Papjanovského, že vynesl informace z vyšetřovací komise, a pak tento
+    „průšvih“ zakrývala urážkami všech od Babiše po Macinku; věc půjde na mandátový a imunitní výbor.
+    Její tvrzení, že by podle novely nebylo trestné říct, že „Hitler to s Židy myslel dobře“, je lež —
+    takový výrok by byl stíhán ještě přísněji. Vzkazuje jí, ať „jde radši tancovat nebo dělat
+    fyzioterapii“, umí jen „čerpat poslanecké náhrady“ a ve Sněmovně nemá co dělat. Je přesvědčen, že
+    komise prokáže, že z Dozimetru se financoval STAN, zapojeny byly jeho špičky, řídil to Michálik
+    a Rakušan o všem věděl (odkazuje i na schůzku v Rakušanově kanceláři v dubnu 2022).
+  citace:
+  - text: Lžete, vymýšlíte si, nemáte na to vůbec morálně, neměla byste vůbec být ve Sněmovně.
+    cas: "42:20"
+  - text: Z Dozimetru se financovalo hnutí STAN, … do něj byly zapojeny špičky STAN, … celé to věděl Wieslaw
+      Michálik a řídil Wieslaw Michálik a … Vít Rakušan o tom byl seznámen.
+    cas: "45:05"
+  osoby:
+  - {osoba: sebelova, vztah: negativni, kontext: 'Obviněna ze lží o § 405 a Dozimetru; „nemá ve Sněmovně co dělat“'}
+  - {osoba: jan-papjanovsky, vztah: negativni, kontext: 'Podle Rajchla vědomě porušil zákon vynesením informací z komise'}
+  - {osoba: vit-rakusan, vztah: negativni, kontext: 'O financování STAN z Dozimetru měl podle Rajchla celou dobu vědět'}
+  - {osoba: wieslaw-michalik, vztah: negativni, kontext: 'Podle Rajchla Dozimetr řídil'}
+  - {osoba: stan, vztah: negativni, kontext: 'Financované z Dozimetru, „nebezpečné sdružení“'}
+  vazby:
+  - {na: rajchl-2026-11-27-01, typ: posun}
+- id: rajchl-2026-11-29-14
+  typ: postoj
+  temata:
+  - politicky-system
+  - ceny-energie
+  - migrace
+  - fara-neziskovky
+  podtema: Zahraniční aktéři a precedenty
+  nadpis: Dvanáctibodový program AfD Alice Weidelové jako vzor pro ČR — od konce Energiewende po zákaz
+    Antify (Rajchl, 29. 11. 2026)
+  text: |-
+    Předčítá 12 bodů, které v Bundestagu představila Alice Weidelová, a ke všem se hlásí („klobouk dolů“):
+    konec Energiewende a dotací na větrnou a solární energii, zrušení poplatků za CO2 i emisních povolenek;
+    návrat k jádru (pro ČR dostavba Temelína, Dukovan, SMR); nákup ropy a plynu tam, kde je nejlevnější,
+    „včetně obnovení dovozu z Ruska“; zrušení zákona o vytápění (u nás EPBD 4); konec zákazu spalovacích
+    motorů a regulací; snížení daní, rodinné zdanění a zrušení solidární přirážky (u nás zdanit Google,
+    Facebook, banky — Česká spořitelna je nejvýdělečnější částí Erste); dávky jen přispěvatelům
+    a „aktivizace“ nezaměstnaných („notoričtí nemakačenkové“); státní důchodový fond z majetku státu;
+    hraniční kontroly, deportace, věcné dávky místo peněz, občanství až po 10 letech práce (i pro
+    Ukrajince); konec peněz pro politické neziskovky, zrušení poplatků za veřejnoprávní média a zákaz
+    Antify jako teroristické organizace („to jsou ti levičáci, kteří tady páchají teroristické útoky“).
+    Takový program chce „ve velmi podobném duchu“ prosadit v ČR — „jsme jediní, kdo je připraven ho
+    zrealizovat“.
+  citace:
+  - text: Nákup ropy a zemního plynu tam, kde je nejlevnější, včetně obnovení dovozu z Ruska. Tečka. Přesně
+      podepisuji, Alice Weidelová, tleskám.
+    cas: "47:18"
+  - text: Antifa měla být postavena mimo zákon už delší dobu a my bychom se k tomu měli připojit.
+    cas: "52:44"
+  osoby:
+  - {osoba: alice-weidelova, vztah: pozitivni, kontext: 'Její program AfD označen za vzor („klobouk dolů“)'}
+  - {osoba: afd, vztah: pozitivni, kontext: 'Program, díky němuž „Němci otevřeli oči“ a AfD roste'}
+  vazby:
+  - {na: rajchl-2026-11-22-15, typ: souhlas}
+- id: rajchl-2026-11-29-15
+  typ: postoj
+  temata:
+  - migrace
+  - valka-ukrajina-prubeh
+  nadpis: Ukrajinci před 24. 2. 2022 vítáni, ti, kdo „zneužili dočasnou ochranu k rozkrádání dávek“,
+    mají odejít (Rajchl, 29. 11. 2026)
+  text: |-
+    Rozlišuje Ukrajince, kteří přišli před 24. 2. 2022 podle českých zákonů, poctivě pracují a odvádějí
+    daně — těch si váží a chce, aby zůstali —, od těch, kteří podle něj „zneužili institut dočasné
+    ochrany, aby sem přišli a rozkrádali naše sociální dávky“; s jejich dalším pobytem nesouhlasí
+    a obecně je „za přínos pro Českou republiku nepovažuje“.
+  citace:
+  - text: Ti, kteří zneužili institut dočasné ochrany, aby sem přišli a rozkrádali naše sociální dávky, tak
+      u těch prostě já nebudu souhlasit s tím, aby pokračovali v pobytu na území České republiky.
+    cas: "54:38"
+- id: rajchl-2026-11-29-16
+  typ: stoch-teror
+  temata:
+  - kauzy
+  podtema: Dozimetr
+  nadpis: STAN jako „gauneři, mafiáni“ a „nebezpečné sdružení, které je potřeba zastavit“ (Rajchl, 29. 11. 2026)
+  text: |-
+    Navazuje na označování STAN za mafii: ptá se diváků, zda chtějí „STAN — gaunery, mafiány?“ a hnutí
+    označuje za „nebezpečné sdružení, které je potřeba zastavit“, doufá, že komise k Dozimetru bude
+    „konec tohoto mafiánského hnutí“. Kriminalizace pojmenované politické strany s výzvou ji „zastavit“
+    (v kontextu vyšetřovací komise, bez výzvy k násilí) — hraniční případ.
+  citace:
+  - text: Tohle chcete? Tohle chcete? STAN? Gaunery, mafiány?
+    cas: "41:46"
+  - text: Piráti, ti jsou úplně ulítlí, ti jsou mimo, ale STAN je skutečně nebezpečné sdružení, které je
+      potřeba zastavit.
+    cas: "45:33"
+  osoby:
+  - {osoba: stan, vztah: negativni, kontext: '„Gauneři, mafiáni“, „nebezpečné sdružení, které je potřeba zastavit“'}
+  vazby:
+  - {na: rajchl-2026-11-27-03, typ: opakovani}
+  teror:
+    terc: hnutí STAN
+    hranicni: true
+- id: rajchl-2026-11-29-17
+  typ: stoch-teror
+  temata:
+  - dsa-cenzura
+  podtema: Trestání politického projevu
+  nadpis: Jurečka, Kupka, Havel a další kritici novely § 405 jako „šmejdi toho nejhoršího možného kalibru“
+    (Rajchl, 29. 11. 2026)
+  text: |-
+    Opoziční politiky, kteří novelu § 405 kritizovali na základě titulku Novinek, souhrnně označuje
+    za „šmejdy toho nejhoršího možného kalibru“. Hrubá dehonestace pojmenovaných politiků bez výzvy
+    k trestu či násilí — hraniční případ.
+  citace:
+  - text: Aby se mohli chytit všichni tihleti Jurečkové, Kupkové, Havlové a všichni tihle šmejdi toho
+      nejhoršího možného kalibru.
+    cas: "36:52"
+  osoby:
+  - {osoba: marian-jurecka, vztah: negativni, kontext: 'Mezi „šmejdy toho nejhoršího kalibru“'}
+  - {osoba: martin-kupka, vztah: negativni, kontext: 'Mezi „šmejdy toho nejhoršího kalibru“'}
+  - {osoba: matej-ondrej-havel, vztah: negativni, kontext: 'Mezi „šmejdy toho nejhoršího kalibru“ (jen příjmení „Havlové“)'}
+  teror:
+    terc: Marian Jurečka, Martin Kupka, Matěj Ondřej Havel
+    hranicni: true
