@@ -2880,3 +2880,31 @@ osoby:
   popis: Bývalý místopředseda STAN a pražský radní, obviněný v kauze Dozimetr
   sledovany: false
   vlastni_stranka: false
+
+- slug: hynek-herman
+  jmeno: Hynek Heřman
+  aliasy:
+  - Hinek Heřman
+  - Heřman Hinek
+  popis: Gynekolog, bývalý přednosta v Ústavu pro péči o matku a dítě v Podolí
+  sledovany: false
+  vlastni_stranka: false
+- slug: susan-wojcicki
+  jmeno: Susan Wojcicki
+  aliasy:
+  - Suzanne Vojčický
+  popis: Bývalá generální ředitelka YouTube
+  sledovany: false
+  vlastni_stranka: false
+- slug: pedro-sanchez
+  jmeno: Pedro Sánchez
+  aliasy:
+  - Pedro Sánčez
+  popis: Španělský premiér (PSOE)
+  sledovany: false
+  vlastni_stranka: false
+- slug: francis-collins
+  jmeno: Francis Collins
+  popis: Bývalý ředitel amerických National Institutes of Health (NIH)
+  sledovany: false
+  vlastni_stranka: false

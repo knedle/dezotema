@@ -91,6 +91,8 @@ vyroky:
     horizont: za týden (cca 2. 12. 2026)
     horizont_do: 2026-12-02
     stav: ceka
+    vyhodnoceni:
+    - {datum: 2026-11-30, text: '30. 11. Zítko ohlašuje Fauciho rozsudek smrti „v repríze“ znovu na „tento týden“ a zároveň tvrdí, že odplata „už byla vyřešena“ (festival dvojníků) — viz [pondělní zpravodajství](/zdroje/2026-11.md#2026-11-30_zitko_pondelni-zpravodajstvi-30-11-2026-11-11).', stav: ceka}
 - id: zitko-2026-11-25-05
   typ: stoch-teror
   temata:

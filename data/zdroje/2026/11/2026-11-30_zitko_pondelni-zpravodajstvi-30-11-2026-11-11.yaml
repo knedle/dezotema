@@ -1,0 +1,346 @@
+zdroj:
+  id: 2026-11-30_zitko_pondelni-zpravodajstvi-30-11-2026-11-11
+  mluvci: zitko
+  kanal: Československo TV2 (jana peterkova official 3)
+  titul: Pondělní zpravodajství — Kam mizí děti z porodnic, které jsou prohlášeny za mrtvé?
+  datum: 2026-11-30
+  cas: "11:11"
+  url: https://m.facebook.com/watch/?v=1818646582773990&_rdr
+  prepis: prepisy/done/2026-11-30_Československo-TV2_15K-views-39-reactions-jana-peterkova-official-3-v.txt
+  delka: "01:03:21"
+  rezim: standard
+  poznamka: Čas 11:11 podle titulku. Velkou část tvoří předčítané cizí texty a klipy (Trump o popravách, Malone,
+    Wojcicki, „mimořádná zpráva“ od „Vladimíry“, Ricardo Bosi). Zapsány jen tam, kde je Zítko výslovně přebírá
+    nebo komentuje. Zpracováno podle vlastního uvážení, většinou krátká opakování. Vynechány reklama BEWIT
+    a osobní historka o odsouzení a zákazu vstupu do Prahy. Hraniční stoch. teror zapsán u H. Heřmana
+    („zrůdička“), F. Collinse („neměli by vystrčit rypák na ulici“) a „chazarské mafie“ („vyhladit havěť“,
+    čtený a schválený text). Fauciho „rozsudek smrti tento týden“ zapsán jako opakování. „Zrůdičky“ u Wojcicki
+    a souhlasné ohlášení poprav bez jmen (Trumpův text) nezapsány. U 11. září antisemitský podtón
+    („nešli tam židovští obyvatelé“). Rozbor pomocným agentem, jména z přepisu opravena (Pěkin = Pjakin,
+    Mellon = Malone, Vojčický = Wojcicki, Trumpsfeld = Rumsfeld).
+vyroky:
+- id: zitko-2026-11-30-01
+  typ: tvrzeni
+  temata:
+  - konspirace-deep-state-qanon
+  - rodina-deti
+  nadpis: Děti prohlášené v porodnicích za mrtvé se prodávaly pro adrenochrom; Podolí a Apolinář propojeny katakombami
+    pod Vyšehradem (Zítko, 30. 11. 2026)
+  text: |-
+    Novorozenci prohlášení po porodu za mrtvé se podle Zítka mohli cíleně ztrácet a prodávat, a to „globálně“ —
+    děti byly nejcennějším zbožím obchodu s lidmi pro „pedofilní hrátky“ a výrobu adrenochromu. Pražské porodnice
+    Podolí a Apolinář mají být propojeny katakombami pod Vyšehradem s podzemními základnami. Sám říká, že jeho
+    odhad „třeba polovina dětí“ je jen odhad. Rodičům radí nespouštět novorozence z očí „ani na 10 vteřin“.
+  citace:
+  - text: Nejcennější na trhu při obchodování s lidmi byly děti a nemluvňata na ty jejich pedofilní hrádky a výrobu
+      adrenochromu.
+    cas: "02:49"
+  - text: Střežte, kdo tam bude u porodu, jako oko v hlavě ty miminka a nespouštějte je ani na 10 vteřin z dohledu.
+    cas: "05:30"
+  osoby:
+  - {osoba: donald-trump, vztah: pozitivni, kontext: 'Přebírá jeho „boží děti nejsou na prodej“'}
+  vazby:
+  - {na: zitko-2026-11-27-08, typ: posun}
+  - {na: zitko-2026-11-22-13, typ: posun}
+- id: zitko-2026-11-30-02
+  typ: tvrzeni
+  temata:
+  - konspirace-ceskoslovensko
+  nadpis: O obnově ČSR rozhodnou Trump, Putin a Si; Pjakin „na 99,9 %“ (Zítko, 30. 11. 2026)
+  text: Opakuje, že obnovu Československa rozhodnou „tito tři“ (Bílá aliance USA, Rusko a Čína). Odvolává se
+    na deklaraci lidu ČSR a na Pjakina.
+  citace:
+  - text: Jsou to tito tři, kteří budou rozhodovat i o obnově Československa.
+    cas: "55:57"
+  osoby:
+  - {osoba: valerij-pjakin, vztah: pozitivni, kontext: 'Odkazuje na jeho „99,9 %“ pro obnovu ČSR'}
+  vazby:
+  - {na: zitko-2026-11-27-22, typ: opakovani}
+- id: zitko-2026-11-30-03
+  typ: tvrzeni
+  temata:
+  - media-propaganda
+  - fara-neziskovky
+  - covid-vakciny
+  nadpis: USAID financovala terorismus, cenzuru i „dementy“ v diskusích; ČT 4,2 mil. USD, WEF 68 mil., Politico
+    8,1 mil. (Zítko, 30. 11. 2026)
+  text: Opakuje, že USAID platila neziskovky (Člověk v tísni), „boj s dezinformacemi“ a lidi v internetových
+    diskusích, financovala i terorismus a ČT dostala 4,2 mil. USD na pozitivní informování o vakcínách. K tomu
+    přidává čísla z čtených článků, podle nichž WEF dostalo 68 mil. a Politico 8,1 mil. USD.
+  citace:
+  - text: USAID nesponzoroval a nefinancoval jen ty dementy, který zatěžují internetové diskuze prostřednictvím
+      nejrůznějších neziskových organizací, ale financoval terorismus ve světě.
+    cas: "17:29"
+  osoby:
+  - {osoba: elon-musk, vztah: rozporuplny, kontext: 'Odhalil USAID přes DOGE, ale „už byl taky nahrazen“'}
+  - {osoba: klaus-schwab, vztah: negativni, kontext: 'WEF měl dostat 68 mil. USD z USAID'}
+  vazby:
+  - {na: zitko-2026-11-27-10, typ: opakovani}
+- id: zitko-2026-11-30-04
+  typ: tvrzeni
+  temata:
+  - dsa-cenzura
+  - covid-vakciny
+  nadpis: YouTube smazal přes milion videí o covidu v koordinaci s Bidenem a Faucim — „vládou řízená cenzura“
+    (Zítko, 30. 11. 2026)
+  text: Souhlasně čte text, podle něhož bývalá šéfka YouTube Susan Wojcicki přiznala, že v koordinaci s „loutkovým
+    Bidenem, instalovaným podvodem ve volbách“, a s Faucim odstranila přes milion videí o covidu. Podle Zítka to
+    nebylo moderování obsahu, ale masová vládou řízená cenzura v rozporu s čl. 17 Listiny. Spojuje to i se svým
+    soudním psychiatrickým vyšetřením.
+  citace:
+  - text: S tím loutkovým Bidenem během jeho působení od 21. ledna 2021, kdy byl instalován podvodem ve volbách.
+    cas: "22:12"
+  - text: Tak proti tomu tyhle ty zrůdičky bojovali cenzurou.
+    cas: "23:50"
+  osoby:
+  - {osoba: susan-wojcicki, vztah: negativni, kontext: 'Cenzura covidových videí; „zrůdička“'}
+  - {osoba: joe-biden, vztah: negativni, kontext: '„Loutkový“, „instalován podvodem ve volbách“'}
+  - {osoba: anthony-fauci, vztah: negativni, kontext: 'Koordinoval cenzuru na YouTube'}
+  vazby:
+  - {na: zitko-2026-11-26-12, typ: posun}
+- id: zitko-2026-11-30-05
+  typ: tvrzeni
+  temata:
+  - konspirace-deep-state-qanon
+  nadpis: Central Casting — všichni „nejvýznamnější“ byli popraveni tribunálem, veřejnost sleduje herce, aby nebyla
+    v šoku (Zítko, 30. 11. 2026)
+  text: K čteným výrokům Trumpa opakuje, že popravy proběhly v minulosti a veřejnosti jsou předváděni herci
+    a dvojníci, „aby na to veřejnost neměla negativní reakci“. Dodává, že mu je jedno, když ho nazývají bláznem.
+  citace:
+  - text: Všichni sledovali herce, kteří hráli popravené, aby na to veřejnost neměla negativní reakci.
+    cas: "14:40"
+  - text: Jsem si zvykl na to, že mě za to, že mluvím pravdu, nazývají bláznem, a upřímně řečeno je mi to jedno.
+    cas: "15:10"
+  osoby:
+  - {osoba: donald-trump, vztah: pozitivni, kontext: '„Poslouchejte slova Donalda Trumpa“ — podle Zítka potvrzuje popravy'}
+  vazby:
+  - {na: zitko-2026-11-24-08, typ: opakovani}
+- id: zitko-2026-11-30-06
+  typ: tvrzeni
+  temata:
+  - konspirace-deep-state-qanon
+  nadpis: Bankomaty bez peněz jako důkaz přechodu na kvantový systém; NESARA/GESARA podepsalo 209 států (Zítko, 30. 11. 2026)
+  text: Čtený text o přechodu na „kvantový finanční systém“ přejímá za svůj („kdo používá zdravý selský rozum,
+    se zařídí“). Podle textu podepsalo NESARA/GESARA 209 států, „Vánoce přijdou o trochu dřív“ a armáda aliance
+    řídí školství i zdravotnictví.
+  citace:
+  - text: Ten, kdo používá kognitivní myšlení a zdravý selský rozum, tak se na základě těchto informací zařídí.
+    cas: "42:02"
+  vazby:
+  - {na: zitko-2026-11-27-03, typ: opakovani}
+  - {na: zitko-2026-11-29-11, typ: opakovani}
+- id: zitko-2026-11-30-07
+  typ: tvrzeni
+  temata:
+  - konspirace-ceskoslovensko
+  - konspirace-deep-state-qanon
+  nadpis: „Pyramida“ moci — City of London finance, Vatikán duše, Washington exekutor; Klaus a Mečiar létali rozdělit ČSR
+    (Zítko, 30. 11. 2026)
+  text: Opakuje, že na vrcholu „loutkovodičů“ stojí City of London, kam v roce 1992 létali Klaus s Mečiarem, aby
+    rozdělili Československo. Vatikán podle něj ovládal duše a Washington DC byl „globální exekutor“ (CIA, Fed,
+    USAID na „špinavou práci“).
+  citace:
+  - text: City of London ovládali finance globálně, Vatikán ovládal duše a ducha lidí spirituálně a Washington DC
+      byl globální exekutor.
+    cas: "33:26"
+  osoby:
+  - {osoba: vaclav-klaus, vztah: negativni, kontext: 'Létal do Londýna rozdělit ČSR'}
+  - {osoba: vladimir-meciar, vztah: negativni, kontext: 'Létal do Londýna rozdělit ČSR'}
+  vazby:
+  - {na: zitko-2026-11-25-14, typ: opakovani}
+- id: zitko-2026-11-30-08
+  typ: postoj
+  temata:
+  - politicky-system
+  nadpis: Sánchez „končí a bude nahrazen“ — radost z jeho prohry (Zítko, 30. 11. 2026)
+  text: S potěšením cituje Trumpa, podle něhož Pedro Sánchez „prohrál a zaslouží si prohrát“. Sám tvrdí, že
+    Sánchez „končí a bude nahrazen“, protože mu „přestala fungovat ochrana“.
+  citace:
+  - text: Pedro Sánčez končí a bude nahrazen.
+    cas: "16:56"
+  osoby:
+  - {osoba: pedro-sanchez, vztah: negativni, kontext: '„Končí a bude nahrazen“'}
+  - {osoba: donald-trump, vztah: pozitivni, kontext: 'Souhlasně cituje jeho komentář ke Španělsku'}
+- id: zitko-2026-11-30-09
+  typ: tvrzeni
+  temata:
+  - covid-vakciny
+  nadpis: Za čtyři roky o 35 tisíc dětí méně „vinou očkovaných žen“; dodnes umírají 20–40letí „náhle“ (Zítko, 30. 11. 2026)
+  text: K souhlasně pouštěnému varování Roberta Malonea před očkováním dětí přidává tvrzení, že podle dat ÚZIS
+    (vzorek 1,3 milionu žen) se za čtyři roky narodilo o 35 tisíc dětí méně „vinou nižší porodnosti očkovaných
+    žen“. Mladí lidé podle něj kvůli očkování dodnes umírají „náhle“.
+  citace:
+  - text: Za čtyři roky se nám narodilo o 35 tisíc dětí v korporaci Česko méně … vinou nižší porodnosti očkovaných
+      žen. Tohle je prokázaný daty z ÚZISu a vzorku 1,3 milionu žen.
+    cas: "20:44"
+  - text: Proto stále umírají 20, 30, 40letí lidé na příčinu úmrtí zemřel náhle.
+    cas: "36:06"
+  osoby:
+  - {osoba: robert-malone, vztah: pozitivni, kontext: 'Souhlasně pouští jeho varování před očkováním dětí'}
+  vazby:
+  - {na: zitko-2026-11-22-47, typ: posun}
+- id: zitko-2026-11-30-10
+  typ: tvrzeni
+  temata:
+  - covid-vakciny
+  nadpis: Virus nebyl izolován, zabíjela očkování; covid jako plánovaná depopulace — Rothschildův patent a Kissinger
+    (Zítko, 30. 11. 2026)
+  text: Opakuje, že SARS-CoV-2 „nebyl izolován“, a proto zabít nemohl. Zabíjely podle něj vakcíny, v některých šaržích
+    „biologická zbraň“. Rothschild si covid patentoval už v letech 2015 a 2017 a pandemie byla „dlouhodobě plánovaný
+    akt depopulace“. Přidává výrok připisovaný Kissingerovi, že „pitomci budou stát frontu, aby je zabili“.
+  citace:
+  - text: Ale nejdřív si Richard Rothschild nechal COVID-19 patentovat v roce 2015 a 2017 a teprve potom se to dozvěděl
+      ten netopír na trhu ve Wuhanu v roce 2019.
+    cas: "35:22"
+  osoby:
+  - {osoba: henry-kissinger, vztah: negativni, kontext: 'Připisuje mu výrok o lidech stojících frontu na vlastní smrt'}
+  vazby:
+  - {na: zitko-2026-11-27-07, typ: opakovani}
+- id: zitko-2026-11-30-11
+  typ: tvrzeni
+  temata:
+  - konspirace
+  nadpis: Lékařské chyby jako třetí nejčastější příčina úmrtí — „další skládačka do puzzle“ (Zítko, 30. 11. 2026)
+  text: Přebírá čtené údaje odvolávající se na Johns Hopkins (250 tisíc úmrtí ročně v USA na lékařské chyby, třetí
+    nejčastější příčina úmrtí). Vykládá je jako další důkaz, že „nic se v minulosti nedělo úplně náhodně“.
+  citace:
+  - text: Tak to je, myslím si, další skládačka do těch puclí a to, že nic se v minulosti nedělo úplně náhodně.
+    cas: "30:45"
+- id: zitko-2026-11-30-12
+  typ: tvrzeni
+  temata:
+  - konspirace
+  nadpis: 11. září jako řízená demolice připravená Rumsfeldem, Cheneym a Bushem — „někdo věděl dopředu“ (Zítko, 30. 11. 2026)
+  text: Opakuje, že WTC byla řízená demolice s výbušninami navezenými týden předem, na Pentagon dopadla raketa kvůli
+    díře v rozpočtu a operaci připravili Rumsfeld, Cheney a Bush. Mezi „předem varovanými“ zmiňuje židovské
+    obyvatele a majitele WTC 7.
+  citace:
+  - text: Byla to řízená demolice, kdy se navážely výbušniny do budov více jak týden dopředu.
+    cas: "38:41"
+  osoby:
+  - {osoba: donald-rumsfeld, vztah: negativni, kontext: 'Připravoval 11. září'}
+  - {osoba: dick-cheney, vztah: negativni, kontext: 'Připravoval 11. září'}
+  - {osoba: george-w-bush, vztah: negativni, kontext: 'Připravoval 11. září'}
+  vazby:
+  - {na: zitko-2026-11-24-12, typ: opakovani}
+  - {na: zitko-2026-11-29-03, typ: opakovani}
+- id: zitko-2026-11-30-13
+  typ: tvrzeni
+  temata:
+  - konspirace-deep-state-qanon
+  nadpis: Bílé klobouky zabavují zlato v Antarktidě a Švýcarsku, 3200 zatčených z BlackRocku, Pfizeru i Vatikánu —
+    „sledujete reprízu“ (Zítko, 30. 11. 2026)
+  text: Předčítá a schvaluje „mimořádnou zprávu“, podle níž bílé klobouky zabavují zlato za 300 bilionů USD, likvidují
+    Deep State a za týden zatkly 3200 lidí z BlackRocku, Pfizeru, Vatikánu, CIA, královských rodin a vedení médií.
+    Sám dodává, že se to „stalo dávno“ a lidé sledují reprízu, a zároveň, že se to „děje v reálném čase“.
+  citace:
+  - text: Tohleto se už stalo dávno. Vy sledujete reprízu v rámci těchto soudních procesů, který odhalují vojenskou
+      operaci armády.
+    cas: "44:37"
+  vazby:
+  - {na: zitko-2026-11-27-03, typ: posun}
+- id: zitko-2026-11-30-14
+  typ: postoj
+  temata:
+  - benesovy-dekrety
+  - politicky-system
+  nadpis: Primátorka Vaňková „přebornice ve fetování“ pustila Landsmannschaft do Brna; na magistrátu „se normálně fetovalo“
+    (Zítko, 30. 11. 2026)
+  text: K medaili, kterou brněnská primátorka Markéta Vaňková (ODS) dostala v Řezně, se posmívá, že umožnila sjezd
+    sudetoněmeckého Landsmannschaftu v Brně. Podsouvá jí drogovou závislost a tvrdí, že se na brněnském magistrátu
+    „normálně fetovalo“.
+  citace:
+  - text: Přebornice ve fetování, koksu a v dalších těchto disciplínách umožnila v květnu rejdit sudetoněmeckému
+      Landsmannschaftu po Brně.
+    cas: "51:30"
+  osoby:
+  - {osoba: marketa-vankova, vztah: negativni, kontext: 'Posměch, podsouvá jí drogovou závislost'}
+- id: zitko-2026-11-30-15
+  typ: predikce
+  temata:
+  - konspirace-deep-state-qanon
+  nadpis: Zítko — v prosinci akce „nebude možné nevidět“, utajená fáze přejde ve viditelnou (30. 11. 2026)
+  text: Prosinec bude podle něj „báječným měsícem“, kdy operace přejde z utajené do viditelné fáze a „v prosinci
+    to bude jízda“. Trump, Putin a Si „nepotřebují Hujerovu nápovědu“.
+  citace:
+  - text: Prosinec bude báječným měsícem, kdy ty akce už nebude možno nevidět a už si to budete moct odfajfkovat
+      a zjistit, že opravdu fáze utajená přešla do fáze viditelné.
+    cas: "45:46"
+  - text: Krásný pondělí, poslední listopadový, protože v prosinci to bude jízda.
+    cas: "01:03:14"
+  osoby:
+  - {osoba: donald-trump, vztah: pozitivni, kontext: 'Součást „Bílé aliance“'}
+  - {osoba: vladimir-putin, vztah: pozitivni, kontext: 'Součást „Bílé aliance“'}
+  vazby:
+  - {na: zitko-2026-11-28-08, typ: posun}
+  - {na: zitko-2026-11-22-55, typ: posun}
+  predikce:
+    horizont: prosinec 2026
+    horizont_do: 2026-12-31
+    stav: ceka
+- id: zitko-2026-11-30-16
+  typ: stoch-teror
+  temata:
+  - covid-vakciny
+  nadpis: Bývalý přednosta Podolí Hynek Heřman jako „zrůdička“ (Zítko, 30. 11. 2026)
+  text: Bývalého přednostu porodnice v Podolí kritizuje za to, že v televizi propagoval očkování těhotných
+    „biologickou zbraní“, a nazývá ho „zrůdičkou“. Dehumanizace pojmenované osoby bez výzvy k trestu, proto hraniční.
+  citace:
+  - text: Nebral jsem si servítky u téhleté zrůdičky při informování o těchto věcech.
+    cas: "04:52"
+  osoby:
+  - {osoba: hynek-herman, vztah: negativni, kontext: '„Zrůdička“, propagoval očkování těhotných'}
+  teror:
+    terc: Hynek Heřman
+    hranicni: true
+- id: zitko-2026-11-30-17
+  typ: stoch-teror
+  temata:
+  - covid-vakciny
+  nadpis: Fauciho „čeká rozsudek smrti tento týden“ (Zítko, 30. 11. 2026)
+  text: Opět souhlasně ohlašuje, že Fauciho „v repríze“ čeká tento týden rozsudek smrti podle tribunálu na Guantánamu.
+    Zároveň tvrdí, že odplata „už byla vyřešena“.
+  citace:
+  - text: Fauci, který ho čeká teď v repríze rozsudek smrti tento týden podle vyjádření tribunálu.
+    cas: "22:30"
+  osoby:
+  - {osoba: anthony-fauci, vztah: negativni, kontext: 'Ohlašuje jeho rozsudek smrti'}
+  teror:
+    terc: Anthony Fauci
+    hranicni: false
+  vazby:
+  - {na: zitko-2026-11-25-05, typ: opakovani}
+- id: zitko-2026-11-30-18
+  typ: stoch-teror
+  temata:
+  - covid-vakciny
+  nadpis: Francis Collins a „zrůdičky“ by „neměli vystrčit rypák na ulici“ bez konfrontace (Zítko, 30. 11. 2026)
+  text: S odkazem na Francise Collinse, kterého lidé v restauraci „verbálně naložili“, vyzývá, aby „tyhle zrůdičky“,
+    které „podplatily a zkorumpovaly všechno“, nemohly vyjít na ulici, aniž by je někdo konfrontoval, protože
+    „společenská diskvalifikace“ je pro ně nejhorší trest. Dehumanizace a výzva ke společenskému trestu, ne k násilí,
+    proto hraniční.
+  citace:
+  - text: Tyhle zrůdičky, který za peníze podplatili a zkorumpovali naprosto všechno, tak by neměli mít šanci vystrčit
+      rypák na ulici, aniž by někdo to neokomentoval.
+    cas: "28:23"
+  osoby:
+  - {osoba: francis-collins, vztah: negativni, kontext: 'Příklad „zrůdičky“, kterou je třeba veřejně konfrontovat'}
+  teror:
+    terc: Francis Collins a covidoví „zrůdičky“
+    hranicni: true
+- id: zitko-2026-11-30-19
+  typ: stoch-teror
+  temata:
+  - konspirace-deep-state-qanon
+  nadpis: Rusko vede podzemní válku, aby „vyhladilo havěť z planety“ — „chazarskou mafii“ (Zítko, 30. 11. 2026)
+  text: Souhlasně čte a pak sám opakuje text Ricarda Bosiho, podle něhož Rusové a další armády vedou podzemní válku
+    proti „chazarské mafii“, která „ničí planetu po generace“, aby „vyhladili havěť z planety“. Skupinový terč
+    s antisemitským kódem, dehumanizace a vyhlazení, ale převážně čtený cizí text, proto hraniční.
+  citace:
+  - text: Ve skutečnosti vedou podzemní válku, aby vyhladili havěť z planety.
+    cas: "25:06"
+  - text: Takže i v Rusku bojují proti havěti globální.
+    cas: "25:30"
+  teror:
+    terc: „chazarská mafie“
+    hranicni: true
