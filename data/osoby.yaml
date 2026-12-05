@@ -2918,3 +2918,13 @@ osoby:
   popis: Americký kardiolog, kritik očkování proti covidu
   sledovany: false
   vlastni_stranka: false
+- slug: dominik-hasek
+  jmeno: Dominik Hašek
+  popis: Bývalý hokejový brankář, zvažovaný prezidentský kandidát
+  sledovany: false
+  vlastni_stranka: false
+- slug: robert-brovdi
+  jmeno: Robert Brovdi
+  popis: Velitel ukrajinských bezpilotních systémů (přezdívka Maďar)
+  sledovany: false
+  vlastni_stranka: false

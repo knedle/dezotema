@@ -1,0 +1,564 @@
+zdroj:
+  id: 2026-11-28_vrabel_zpravy-v-devet-28-11-2026
+  mluvci: vrabel
+  kanal: Ladislav Vrabel
+  titul: Zprávy v devět s komentářem 28. 11. 2026
+  datum: 2026-11-28
+  url: https://www.facebook.com/100087923704145/videos/1674537447452322
+  prepis: prepisy/done/2026-11-28_Ladislav-Vrabel_28-11-2026-Zprávy-v-devět-s-komentářem.txt
+  delka: "01:17:25"
+  rezim: vrabel
+  poznamka: "Sobotní vysílání se spolumoderátorkou Zuzkou, která čte zprávy; Vrabel vysílá z cesty (benzínka, slabší signál). 24 položek denního přehledu, 23 z nich s vlastním úhlem (⚡); celkem 30 výroků (24 tvrzení a postojů, 5 predikcí, 1 stochastický teror). Predikce: 5 (příměří v Černém moři nedopadne, AI brzy čtení myšlenek, dalších cca 520 tis. Ukrajinců do ČR, Rakousko neutrální nezůstane, schválení půjčky 45 mld. eur 18. 12.). Stochastický teror: 1 hraniční (civilní zaměstnanci zbrojních továren jako „legitimní cíle“ pro Rusko, Vrabel jen převypráví ruské ministerstvo zahraničí a doporučí tam nepracovat). Nezpracováno: soukromé historky (doktor Vajíčko, dezinfekce z Krumlova, Srbsko), vtipy o Dominiku Haškovi, Euro 7 (bez komentáře). Citace ověřeny v přepisu."
+  prehled:
+  - tema: "Euro 7 od 29. listopadu"
+    text: "ironicky podotýká, že tato zpráva „netřeba by měla komentář“."
+  - tema: "Zelenský prý nařídil úplné zničení Krymského mostu (Telegraph)"
+    text: "Zelenský podle něj eskaluje válku ve spolupráci s Merzem a Evropany a Merz s touto strategií přišel už před nástupem do funkce."
+    vyrok: vrabel-2026-11-28-01
+  - tema: "Ukrajina používá izraelský systém místo Starshieldu"
+    text: "Musk prý nedovolil vojenské navádění přes Starlink; Vrabel z toho vyvozuje, že se proti Rusku spojují mocnosti spojené s Hitlerem, USA, Francie, Británie i Izrael, a že izraelská podpora Ukrajiny je „pokračování nacismu“."
+    vyrok: vrabel-2026-11-28-02
+  - tema: "Meloniová vytkla Zelenskému útok v libyjském Bengází"
+    text: "Zelenský podle něj lže, že akce byla odsouhlasena, a Ukrajina se nemůže bránit na území Libye (opakuje)."
+    vyrok: vrabel-2026-11-28-03
+  - tema: "Sybiha: příměří v Černém moři a Lavrov o Evropanech"
+    text: "po oznámení záměru zničit Krymský most Rusové příměří hledat nebudou, Lavrov mluví otevřeně a Rusko je blíž otevřenému konfliktu; koridor pro obilí při potápění ruských lodí prý nedopadne."
+    vyrok: vrabel-2026-11-28-04
+  - tema: "Zrušen zákaz vstupu do Schengenu pro velitele dronů Brovdiho"
+    text: "Petr Maďar je podle něj stejně špatný jako čeští obdivovatelé a „vysloužilí konky“ z Ukrajiny budou v EU žít jako hrdinové."
+    vyrok: vrabel-2026-11-28-06
+  - tema: "Gazprom a Botaš prodloužily smlouvu na plyn do Turecka"
+    text: "Erdogan „bruslí jako Hašek“ a dostává levný ruský plyn, zatímco Česko se podle něj plynu zbavuje a lidé mrznou, protože „politicky je to správný“."
+    vyrok: vrabel-2026-11-28-07
+  - tema: "Protiruská nenávist v Česku a invaze (odbočka)"
+    text: "protiruská nenávist se podle něj budovala léta před invazí a invaze byla důsledkem toho, že Rusko viděli okolní státy jako nepřítele."
+    vyrok: vrabel-2026-11-28-08
+  - tema: "Prezidentské volby: Hašek, Sládek"
+    text: "Hašek asi bude kandidovat také, ale Sládek ohlásil první a podle zkušenosti z rozhovoru s Čechy v Srbsku má hezký nástup."
+    vyrok: vrabel-2026-11-28-09
+  - tema: "Protest v Tiraně, 10 000 lidí proti vládě Edi Ramy"
+    text: "Albánci to „vedou ostřeji“ než Srbové a Češi, kteří už podle něj celou zemi odevzdali miliardářům ze západu, mají klid, teplo a „zahnívají“."
+    vyrok: vrabel-2026-11-28-10
+  - tema: "Kids Act EK a Viera Jourová"
+    text: "Jourová je pro něj nejhorší člověk v EU, chtěla by zavírat provozovatele pořadů na internetu a regulace míří k plné kontrole internetu pod dohledem AI."
+    vyrok: vrabel-2026-11-28-11
+  - tema: "Umělá inteligence a čtení myšlenek"
+    text: "podle něj není cílem jen sledovat komunikaci, ale pomalu lidem „implementovat do hlavy“ příběh, čemu mají věřit; nejbližší riziko je ovlivňování myšlení pomocí AI."
+    vyrok: vrabel-2026-11-28-12
+  - tema: "Kariéra Jourové: prorektorka UK a poradkyně prezidenta Pavla"
+    text: "komisaři řídí EU, europoslanci jsou „košťata“ bez vlivu, a Jourová je teď poradkyně prezidenta Pavla."
+    vyrok: vrabel-2026-11-28-11
+  - tema: "Generální štáb chce povolávat zálohy i v době míru"
+    text: "změnu zákona vidí jako krok k válce, který nepřichází jen od SPD, ale od EU, a vyzývá záložáky, ať se připraví."
+    vyrok: vrabel-2026-11-28-14
+  - tema: "Ruské ministerstvo zahraničí: civilisté ve zbrojovkách jako legitimní cíle"
+    text: "převyprávěno jako výzva: zaměstnanci továren vyrábějících zbraně proti Rusku jsou pro Rusko legitimní cíle a on nedoporučuje do takových továren chodit pracovat."
+    vyrok: vrabel-2026-11-28-15
+  - tema: "Mélenchon podpořil kreolizaci a univerzální lidskou kulturu"
+    text: "EU stojí na „Kalergiho“ myšlence likvidace národů, Francie je „muslimská země“ s no-go zónami a hrozí jí ekonomický kolaps."
+    vyrok: vrabel-2026-11-28-17
+  - tema: "Trump označil bouři na ostrově za boží zásah ve prospěch golfového hřiště"
+    text: "Trump je „mistr“ realitních makléřů a podle něj to zapadá do propojení americké politiky s křesťanským a židovským sionismem (proroctví o Mesiáši)."
+    vyrok: vrabel-2026-11-28-18
+  - tema: "Zelenského režim žádá odstranění Kushnera a Witkoffa z jednání"
+    text: "Kushner a Witkoff jsou „výborní realitní makléři“, Trump je jejich „král“."
+    vyrok: vrabel-2026-11-28-19
+  - tema: "Kampanie Be Ready ve Velké Británii a zásoby"
+    text: "britská vláda doporučuje zásoby a hotovost, což je prý nezvyklé a signalizuje, že se „něco chystá“; radí nakoupit vodu, jídlo, rádio a nepanikařit."
+    vyrok: vrabel-2026-11-28-20
+  - tema: "Zelenský omezil informování o zasažené infrastruktuře; Poláci čekají Ukrajince"
+    text: "podle něj nejde o bezpečnost, ale o strach, že Ukrajinci uprchnou a nebude koho „lovit“ na ulicích; do ČR prý přijdou další stovky tisíc a Ukrajinci půjdou do policie."
+    vyrok: vrabel-2026-11-28-21
+  - tema: "Rakouský soud vzal do vazby dva Ukrajince podezřelé ze špionáže"
+    text: "sarkasticky: česká tajná služba podle něj úzce spolupracuje s ukrajinskou a Rakousko dlouho neutrální nezůstane."
+    vyrok: vrabel-2026-11-28-23
+  - tema: "Erdogan ratifikoval dohodu o společné obraně (Turecko, Pákistán, Saúdská Arábie)"
+    text: "vzniká „islámské nukleární NATO“ a Erdogan je nevyzpytatelný, ale potenciálně nebezpečný hráč."
+    vyrok: vrabel-2026-11-28-25
+  - tema: "Izraelský dron zabil dva pracovníky Lékařů bez hranic"
+    text: "lituje obětí, ale tvrdí, že většina členů organizace nejsou lékaři a jsou součástí agend o migraci; na závěr se ohrazuje, že není proti Izraeli."
+    vyrok: vrabel-2026-11-28-26
+  - tema: "Předvánoční období a půjčka Ukrajině 45 mld. eur"
+    text: "advent je prý nejlepší doba pro schválení půjčky, otevření hranic Ukrajincům a zákona o zálohách; půjčka vznikne jako sdílený dluh mimo rozpočtovou debatu, a to 18. prosince."
+    vyrok: vrabel-2026-11-28-28
+vyroky:
+- id: vrabel-2026-11-28-01
+  typ: tvrzeni
+  temata:
+  - valka-ukrajina-prubeh
+  - valka-nato-rusko
+  podtema: Krymský most
+  nadpis: "Zelenský s Merzem a Evropany eskalují válku zničením Krymského mostu; Merzova „hlavní strategie“ (Vrabel, 28. 11. 2026)"
+  text: |
+    K informaci Telegraphu o Zelenského rozkazu k úplnému zničení Krymského mostu Vrabel říká, že válka pokračuje a Zelenský eskaluje. Tvrdí, že záměr rozbít most, aby Rusové nemohli zásobovat armádu přes Krym, je starší než Merzovo kancléřství a že Zelenský dnes eskaluje ve spolupráci s Merzem a dalšími Evropany. K útoku z 18. 11. dodává, že „už víme, jak to tam vlastně bylo“.
+  citace:
+  - text: "Válka pokračuje, Volodymyr Zelenský eskaluje a chce zničit celý kerčský most."
+    cas: "05:40"
+  - text: "Takže evidentně Volodymyr Zelenský ve spolupráci s Friedrichem Merzem a ve spolupráci s Evropany ví, jak eskalovat tuhletu válku ještě dál."
+    cas: "06:05"
+  osoby:
+  - {osoba: volodymyr-zelenskyj, vztah: negativni, kontext: 'Podle Vrabela eskaluje válku a chce zničit celý Krymský most'}
+  - {osoba: friedrich-merz, vztah: negativni, kontext: 'Podle Vrabela byl autorem myšlenky zničit most a spolupracuje se Zelenským na eskalaci'}
+  vazby:
+  - {na: vrabel-2026-11-20-10, typ: posun}
+- id: vrabel-2026-11-28-02
+  typ: tvrzeni
+  temata:
+  - valka-nato-rusko
+  - blizky-vychod
+  podtema: Spojenci Ukrajiny a druhá světová válka
+  nadpis: "Spojenci Ukrajiny včetně Izraele jako „pokračování nacismu“; Izrael vyzbrojuje Ukrajinu a pozapomněl na holokaust (Vrabel, 28. 11. 2026)"
+  text: |
+    K zprávě o ukrajinských jednotkách, které využívají izraelský systém místo Starshieldu, Vrabel tvrdí, že Musk nikdy nedovolil vojenské navádění přes své systémy a Ukrajinci proto přecházejí na izraelskou alternativu. Z toho vyvozuje, že proti Rusku se spojují bývalé mocnosti spojené s Hitlerem a k nim přibyly USA (které prý válku vyprovokovaly), Francie, Británie a Izrael. Tvrdí, že americký kongres v roce 2018 zakázal vyzbrojovat Ukrajinu kvůli Azovu a převzaly to Kanada a Izrael, a že Izrael, vzniklý jako následek holokaustu, je tak na straně toho, co lze označit za pokračování nacismu „minimálně z určité části“.
+  citace:
+  - text: "my můžeme vidět, že celá tato válka, že se nám tady sjednocují bývalé mocnosti, které byly spojené s hitlerovským Německem proti, řekněme, ruské federaci"
+    cas: "07:32"
+  - text: "tak i Izrael na straně Ukrajiny vlastně v tom, co by se dalo nazvat nějakým nacistickým nebo pokračováním toho nacismu druhé světové války, minimálně z určité části"
+    cas: "09:34"
+  osoby:
+  - {osoba: elon-musk, vztah: neutralni, kontext: 'Podle Vrabela odmítl, aby se jeho systémy používaly k vojenskému navádění raket'}
+- id: vrabel-2026-11-28-03
+  typ: postoj
+  temata:
+  - valka-ukrajina-prubeh
+  nadpis: "Zelenský podle Vrabela lže Meloniové o útoku v Libyi; Ukrajina se nemůže bránit v cizí zemi (Vrabel, 28. 11. 2026)"
+  text: |
+    Vrabel opakuje, že Ukrajina má právo se bránit jen na vlastním území, a ke sporu Meloniové se Zelenským o útok v libyjském Bengází dodává, že podle italského ministra zahraničí Zelenský lže, protože libyjská vláda akci popřela.
+  citace:
+  - text: "tak to vypadá, že Volodymyr Zelenský lže, že Ukrajina nebyla dohodnutá s žádnou částí Libye, protože libyjská vláda to taky popřela."
+    cas: "11:17"
+  osoby:
+  - {osoba: volodymyr-zelenskyj, vztah: negativni, kontext: 'Obviněn z lži o souhlasu libyjské vlády s ukrajinským útokem'}
+  - {osoba: giorgia-meloniova, vztah: neutralni, kontext: 'Podle zprávy vytkla Zelenskému útok bez koordinace s partnery'}
+  vazby:
+  - {na: vrabel-2026-11-26-14, typ: opakovani}
+- id: vrabel-2026-11-28-04
+  typ: postoj
+  temata:
+  - valka-ukrajina-prubeh
+  - valka-nato-rusko
+  podtema: Jednání o míru
+  nadpis: "Po záměru zničit Krymský most Rusové příměří hledat nebudou; Lavrov mluví „na tvrdo“ a Rusko je blíž otevřenému konfliktu (Vrabel, 28. 11. 2026)"
+  text: |
+    K Sybihově prohlášení o čekání na ruskou reakci na příměří v Černém moři Vrabel soudí, že po veřejně oznámeném záměru zničit Krymský most Rusové příměří nehledají. Podle Lavrovových slov o Evropanech tvrdí, že Rusové už „úplně na otevřeno“ říkají, jak věci jsou, a že jsou blíž otevřenému konfliktu, a odvolává se na nedávný Šen-čen, kde prý Putin popsal ukončení jednání po ukrajinských útocích. Dodává, že chápe ukrajinskou potřebu vyvážet obilí, ale nevěří, že Ukrajinci mohou potápět ruské lodě a zároveň žádat koridor v Černém moři.
+  citace:
+  - text: "Myslím si, že Rusové už úplně na otevřeně a na tvrdo říkají, jak věci jsou a mně připadá, že to znamená, že jsou blíž ke konfliktu, k otevřenému konfliktu."
+    cas: "13:34"
+  - text: "ale jestli Volodymyr Zelenský bude útočit na civilní cíle, což je třeba Krymský most, tak jako nevěřím tomu, že by nějaký příměří se udělalo."
+    cas: "14:29"
+  osoby:
+  - {osoba: sergej-lavrov, vztah: pozitivni, kontext: 'Cituje jeho slova o tom, že Evropané chtějí příměří jen kvůli vyzbrojení Ukrajiny, a chválí jeho otevřenost'}
+  - {osoba: andrij-sybiha, vztah: neutralni, kontext: 'Referuje jeho slova o čekání na reakci Moskvy na příměří v Černém moři'}
+  - {osoba: vladimir-putin, vztah: neutralni, kontext: 'Odkazuje na jeho slova v Šen-čenu o připravenosti na příměří'}
+- id: vrabel-2026-11-28-05
+  typ: predikce
+  temata:
+  - valka-ukrajina-prubeh
+  nadpis: "Vrabel — příměří v Černém moři a obilný koridor „úplně nedopadne“ (28. 11. 2026)"
+  text: Vrabel nevěří, že vznikne příměří nebo obilný koridor v Černém moři, pokud Ukrajina bude dál útočit na ruské lodě a Krymský most.
+  citace:
+  - text: "Ukrajinci budou teď potápět ruský lodě v Libii, ve Finsku a pak řeknou, hele, ale udělejte nám tady koridor v Černém moři, jak můžeme vyvážet obilí. To si myslím, že úplně nedopadne."
+    cas: "15:00"
+  predikce:
+    horizont: neurčeno
+    stav: ceka
+  vazby:
+  - {na: vrabel-2026-11-20-18, typ: opakovani}
+- id: vrabel-2026-11-28-06
+  typ: postoj
+  temata:
+  - valka-ukrajina-prubeh
+  - migrace
+  podtema: Maďarsko po změně vlády
+  nadpis: "Petr Maďar a čeští obdivovatelé jsou stejně špatní; ukrajinští dronáři budou v EU žít „jako králové“ (Vrabel, 28. 11. 2026)"
+  text: |
+    Ke zrušení tříletého zákazu vstupu do Schengenu pro velitele ukrajinských dronových sil Roberta Brovdiho Vrabel říká, že po změně maďarské vlády je Petr Maďar stejně problematický jako jeho čeští obdivovatelé. Tvrdí, že Maďar po vítězství „odstřelil“ prezidenta, nechal zavřít příbuzné Viktora Orbána a podepsal pro unijní fondy vše, co EU potřebovala o Ukrajině, čemu se Orbán bránil. Dodává, že bývalí vojáci z Ukrajiny budou v EU žít „jako králové“ a média o nich budou psát jako o hrdinech.
+  citace:
+  - text: "že nevím, který z nich dvou je horší."
+    cas: "16:08"
+  - text: "teď konky vysloužilí na Ukrajině a vysloužili si tam jméno, tak teď konky budou chodit do Evropské unie a budou si tady žít jako králové"
+    cas: "17:26"
+  osoby:
+  - {osoba: peter-magyar, vztah: negativni, kontext: 'Označen za stejně špatného jako jeho čeští obdivovatelé; obviněn z ovládnutí moci a ústupků EU v otázce Ukrajiny'}
+  - {osoba: viktor-orban, vztah: pozitivni, kontext: 'Podle Vrabela se bránil vstupu Ukrajiny do EU a je terčem snahy o uvěznění'}
+  - {osoba: robert-brovdi, vztah: negativni, kontext: 'Velitel ukrajinských dronových sil, kterému byl zrušen zákaz vstupu do Schengenu'}
+- id: vrabel-2026-11-28-07
+  typ: postoj
+  temata:
+  - ceny-energie
+  - valka-nato-rusko
+  podtema: Ruský plyn
+  nadpis: "Erdogan dostává levný ruský plyn, Češi se plynu zbavují a mrznou; Okamurova kniha o zbavení se ruského plynu (Vrabel, 28. 11. 2026)"
+  text: |
+    K prodloužení smlouvy Gazpromu s tureckým Botašem Vrabel říká, že Erdogan „bruslí“ mezi Ruskem a protiruskou politikou a přitom jako člen NATO dostává levný plyn s dlouhodobými kontrakty, stejně jako Srbsko. Česko podle něj naopak hrozí nedostatkem plynu, lidé netopí a mrznou, ale prý je to „politicky správné“. Ironicky dodává, že potřebu zbavit se ruského plynu čeští politici znají „už od roku 2015 z Okamurovy knížky“.
+  citace:
+  - text: "Podívejte, země, která je v NATO, druhá největší armáda v NATO, a najednou od Ruska dostává levný plyn."
+    cas: "18:41"
+  - text: "Lidi mrznou doma, ale politicky je to správný."
+    cas: "19:06"
+  osoby:
+  - {osoba: recep-tayyip-erdogan, vztah: rozporuplny, kontext: 'Vtipně označen za hráče, který „bruslí“ mezi Ruskem a Západem'}
+  - {osoba: aleksandar-vucic, vztah: neutralni, kontext: 'Zmíněn jako příklad vyjednaného levného plynu pro Srbsko'}
+  - {osoba: tomio-okamura, vztah: negativni, kontext: 'Ironicky zmíněna jeho kniha o nutnosti zbavit se ruského plynu'}
+- id: vrabel-2026-11-28-08
+  typ: tvrzeni
+  temata:
+  - valka-nato-rusko
+  - media-propaganda
+  podtema: Příčiny války
+  nadpis: "Protiruská nenávist se v Česku budovala roky před invazí; invaze byla následek nepřátelského rámování Ruska (Vrabel, 28. 11. 2026)"
+  text: |
+    Vrabel odmítá výklad, že protiruská nenávist začala až po ruské invazi na Ukrajinu. Tvrdí, že se budovala léta před tím, a jako příklad uvádí parlamentní jednání o Vrběticích a „projevy jak v 50. letech za bolševika, akorát na druhou stranu“. Podle něj Rusové na Ukrajinu vstoupili jako důsledek toho, že kolem nich země mluvily o nenávisti, zbrojily a ve svých zbrojních materiálech označovaly Rusko za nepřítele.
+  citace:
+  - text: "Ne, ta protiruská nenávist se tady budovala pěkně roky."
+    cas: "21:15"
+  - text: "A to, že Rusové přišli na Ukrajinu, to je prostě následek toho, že viděli, že tady všechny země okolo nich mluví o nenávisti a zbrojí a v těch zbrojních materiálech se píše o tom, že Rusko je nepřítel"
+    cas: "21:20"
+- id: vrabel-2026-11-28-09
+  typ: postoj
+  temata:
+  - volby-2026
+  nadpis: "Sládek má „hezký nástup“ do prezidentské kampaně; Hašek asi také kandiduje (Vrabel, 28. 11. 2026)"
+  text: |
+    Vrabel předpokládá, že prezidentem se chce stát i Dominik Hašek, ale Miroslav Sládek ohlásil kandidaturu první a podle Vrabelových zkušeností (Češi v severním Srbsku mu řekli, že budou volit „jednoznačně Sládka“) má velký ohlas. Nástup Sládka srovnává s Haškovým jako útočníka s brankářem.
+  citace:
+  - text: "Jako první to ohlásil Miroslav Sládek a myslím, že to má velký ohlas v České republice"
+    cas: "22:25"
+  - text: "takže začíná to vypadat, že má hezký nástup."
+    cas: "22:45"
+  osoby:
+  - {osoba: miroslav-sladek, vztah: pozitivni, kontext: 'Označuje jeho nástup do prezidentské kampaně za povedený'}
+  - {osoba: dominik-hasek, vztah: negativni, kontext: 'Předpokládá jeho kandidaturu a posmívá se jeho nástupu a vyjadřováním'}
+  vazby:
+  - {na: vrabel-2026-11-25-01, typ: souhlas}
+- id: vrabel-2026-11-28-10
+  typ: tvrzeni
+  temata:
+  - politicky-system
+  - suverenita-eu
+  podtema: Protesty na Balkáně
+  nadpis: "Albánci bojují za zemi, Češi už ji odevzdali miliardářům ze západu a „zahnívají“; Kushnerův ostrov v Albánii (Vrabel, 28. 11. 2026)"
+  text: |
+    K protestu v Tiraně Vrabel tvrdí, že Albánci jdou do protestů „ostřeji“ než Srbové, a spojuje je s plány Ivanky Trump a Kushnera na luxusní resort na ostrově. Sarkasticky srovnává, že Češi podle něj „pochopili“, že mají odevzdat celou zemi miliardářům ze západu: elektřinu, vodu, pivovary a banky vlastní cizinci, a doma je „klid, teplo“, ale zemi už nevlastní.
+  citace:
+  - text: "Prostě už jsme se zbavili celý republiky, ne jako ty hloupí Albánci, který bojují jako za nějakou svoji zemi."
+    cas: "25:41"
+  - text: "Nám už ta země nepatří prakticky, ale máme doma klid, pěkně teploučko a zahníváme."
+    cas: "25:49"
+  osoby:
+  - {osoba: ivanka-trumpova, vztah: negativni, kontext: 'Podle Vrabela spolu s Jaredem Kushnerem plánovala luxusní resort na albánském ostrově'}
+  - {osoba: jared-kushner, vztah: negativni, kontext: 'Spojován s realitním projektem na albánském ostrově'}
+  - {osoba: edi-rama, vztah: neutralni, kontext: 'Zmíněn jako premiér, jehož rezignaci protestující požadují'}
+  vazby:
+  - {na: vrabel-2026-11-21-04, typ: posun}
+- id: vrabel-2026-11-28-11
+  typ: postoj
+  temata:
+  - dsa-cenzura
+  - digitalni-kontrola
+  podtema: Regulace internetu
+  nadpis: "Jourová je „nejhorší člověk v EU“, chce zavírat provozovatele pořadů; regulace internetu pod dohledem AI (Vrabel, 28. 11. 2026)"
+  text: |
+    Ke zprávě o evropském Kids Actu a podpoře bývalé komisařky Jourové Vrabel říká, že neznámého horšího člověka v EU než Jourová nezná, a děkuje ironicky Babišovi, který ji do Bruselu poslal. Tvrdí, že by chtěla trestat provozovatele pořadů na internetu za dezinformace, takže by „měli být ve vězení“, a že regulace míří k plné kontrole internetu pod dohledem umělé inteligence. Po připomenutí, že Jourová byla prorektorkou Univerzity Karlovy a teď je poradkyní prezidenta Pavla, dodává, že europoslanci jsou „košťata“ bez vlivu, kdežto komisaři řídí EU.
+  citace:
+  - text: "Co se týče paní Jourové, tak samozřejmě velký díky Andreji Babišovi, že nám ji poslal do Evropské unie, protože neznám horšího člověka v Evropské unii, než je Viera Jourová."
+    cas: "27:06"
+  - text: "Ta by chtěla zavírat lidi za to, že dělají nějaké svoje pořady na internetu a podávají tam dezinformace."
+    cas: "27:23"
+  - text: "Komisaři, to je něco jiného. To jsou ty lidi, který v podstatě řídí Evropskou unii."
+    cas: "31:37"
+  osoby:
+  - {osoba: vera-jourova, vztah: negativni, kontext: 'Označena za nejhoršího člověka v EU, který by chtěl zavírat tvůrce dezinformačních pořadů'}
+  - {osoba: andrej-babis, vztah: negativni, kontext: 'Ironický dík za nominaci Jourové do EU'}
+  - {osoba: petr-pavel, vztah: negativni, kontext: 'Jourová je podle zprávy jeho poradkyní'}
+- id: vrabel-2026-11-28-12
+  typ: tvrzeni
+  temata:
+  - digitalni-kontrola
+  - konspirace
+  podtema: Umělá inteligence
+  nadpis: "Cílem AI není jen číst myšlenky, ale „implementovat lidem do hlavy“ příběh, čemu věřit; největší nebezpečí je ovlivňování myšlení (Vrabel, 28. 11. 2026)"
+  text: |
+    Vrabel popisuje experiment Bostonské univerzity, v němž AI prý z magnetických změn v mozku rekonstruovala příběh, který člověk poslouchal. Podle něj už nás „mají přečtené docela dost“, ale cílem není jen kontrola komunikace, nýbrž vytvoření příběhu, který si lidé mají myslet a čemu mají věřit. Přirovnává to k rodiči, který dítě pomalu vede, aniž by si toho dítě všimlo, a největší nebezpečí vidí v ovlivňování myšlení pomocí AI. Téma slibuje rozvést v nedělním vysílání.
+  citace:
+  - text: "Jsem přesvědčený o tom, že cílem je vytvořit jakýsi příběh, který si lidi mají myslet, čemu mají věřit a tadyhle to pomalu implementovat lidem do hlavy."
+    cas: "29:50"
+  - text: "Takže to, co je největší nebezpečí pro nás, je ovlivňování myšlení pomocí umělý inteligence"
+    cas: "30:28"
+- id: vrabel-2026-11-28-13
+  typ: predikce
+  temata:
+  - digitalni-kontrola
+  nadpis: "Vrabel — AI brzy dokáže rozpoznávat, na co myslíme (28. 11. 2026)"
+  text: Vrabel předpokládá, že AI a skenování mozku brzy dokážou rozpoznat, na co lidé myslí, případně i konkrétní slova.
+  citace:
+  - text: "podle mého názoru brzo budou dokázat rozpoznávat i podle jiných věcí, na co myslíme, jak možná dokonce i slova."
+    cas: "29:30"
+  predikce:
+    horizont: brzy
+    stav: ceka
+- id: vrabel-2026-11-28-14
+  typ: tvrzeni
+  temata:
+  - nato-zbrojeni-militarizace
+  podtema: Branná povinnost a zálohy
+  nadpis: "Povolávání záložáků v době míru je krok na „cestě do války“; SPD i vláda slouží EU; „záložáci, připravte se“ (Vrabel, 28. 11. 2026)"
+  text: |
+    Ke zprávě o plánu generálního štábu povolávat zálohy i bez krizového stavu Vrabel tvrdí, že jde o „naprosto zásadní“ krok na cestě do války. Připomíná, že o něco podobného jako v Británii (dopisy 100 tisícům záložníků) tu předpověděl, a vidí v zákonu o povolávání záložníků v době míru další fázi, po záložácích prý přijdou na řadu vojáci po základní službě. Tvrdí, že změnu připraví SPD, která má ministerstvo obrany, i když ji „dělá Evropská unie“ a vláda jí slouží, a že SPD zároveň hraje hru o tom, že naši vojáci nepůjdou na Ukrajinu.
+  citace:
+  - text: "A když bychom se podívali dopředu, jak by měla vypadat ta cesta, abychom se dostali do války, no tak jedna z těch věcí je, že máme málo vojáků a je potřeba mít víc vojáků."
+    cas: "33:23"
+  - text: "SPD má jenom ministerstvo obrany, ale tohle dělá Evropská unie na to a všichni ty lidi v té vládě jim jenom slouží."
+    cas: "36:04"
+  - text: "Takže záložáci, připravte se. I v době míru se připravte."
+    cas: "36:44"
+  osoby:
+  - {osoba: spd, vztah: negativni, kontext: 'Podle Vrabela hraje hru o nenasazení vojáků na Ukrajině a přitom změní zákon o zálohách'}
+  vazby:
+  - {na: vrabel-2026-11-14-04, typ: posun}
+- id: vrabel-2026-11-28-15
+  typ: tvrzeni
+  temata:
+  - nato-zbrojeni-militarizace
+  - valka-nato-rusko
+  podtema: Mezinárodní právo a zbrojní průmysl
+  nadpis: "Civilní zaměstnanci zbrojovek jsou podle ruského MZV „legitimními cíli“; Vrabel nedoporučuje do takových továren chodit (Vrabel, 28. 11. 2026)"
+  text: |
+    Vrabel převypráví, že ruské ministerstvo zahraničí podle něj uvedlo, že civilní zaměstnanci firem vyrábějících zbraně nebo produkty používané proti Rusku jsou legitimními vojenskými cíli bez ohledu na umístění továrny a že státy, které se zapojí do výroby zbraní, ztrácejí status neutrální země. Vrabel to „přeloží jednoduše“: kdo v továrně vyrábí zbraně použité proti Rusku, je pro Rusko legitimním cílem a objektem trestního stíhání, a nedoporučil by lidem v takových továrnách pracovat. Uvádí analogii z náletu na Birmingham ve druhé světové válce.
+  citace:
+  - text: "Kdo pracuje v továrnách a vyrábí zbraně, které jsou následně použité proti Rusku, ať už sedí v České republice, v Polsku, v Německu, nebo kdekoliv, tak je pro Ruskou federaci ten civilní zaměstnanec legitimní vojenský cíl."
+    cas: "38:35"
+  - text: "bych nedoporučoval lidem, aby šli do takovýchto továren pracovat"
+    cas: "40:19"
+  vazby:
+  - {na: vrabel-2026-11-16-03, typ: posun}
+- id: vrabel-2026-11-28-16
+  typ: stoch-teror
+  temata:
+  - nato-zbrojeni-militarizace
+  nadpis: "Zaměstnanci zbrojních továren jako „legitimní vojenské cíle“ pro Rusko (hraniční)"
+  text: "Vrabel opakovaně převypráví a bez výhrad přijímá výklad, že civilní zaměstnanci továren, které vyrábí zbraně použité proti Rusku, jsou pro Ruskou federaci legitimními vojenskými cíli, a vyjmenovává i konkrétní příklad zaměstnance továrny na drony v Písku. Hraniční: terč je pojmenovaná skupina (civilní zaměstnanci zbrojních firem), ale Vrabel mluví o stanovisku ruské strany a doporučuje jen v takových továrnách nepracovat, bez vlastní výzvy k násilí."
+  citace:
+  - text: "ten, kdo v Písku sedí v továrně a vyrábí drony, který se potom používají proti Rusku, tak bude pro Rusko někým, a jedná se o civilní zaměstnance těch továren."
+    cas: "39:22"
+  - text: "tak jsou pro Ruskou federaci legitimní vojenské cíle."
+    cas: "38:54"
+  teror:
+    terc: civilní zaměstnanci zbrojních továren (např. výrobci dronů v Písku)
+    hranicni: true
+- id: vrabel-2026-11-28-17
+  typ: postoj
+  temata:
+  - migrace
+  - suverenita-eu
+  podtema: Multikulturalismus
+  nadpis: "Mélenchonova „kreolizace“ potvrzuje podle Vrabela Kalergiho plán; Francie je „muslimská země“ s no-go zónami a hrozí jí kolaps (Vrabel, 28. 11. 2026)"
+  text: |
+    K Mélenchonově podpoře kreolizace a univerzální lidské kultury Vrabel tvrdí, že EU stojí na „Kalergiho“ myšlence zlikvidovat národy, smíchat původní obyvatele s migranty a vytvořit „nového evropského člověka“, a Mélenchon to podle něj říká otevřeně. Popisuje Francii jako zemi, kterou lze obdivovat, ale kterou „přetvořili“ muslimové: ve městech jsou prý islámské komunity, no-go zóny a okrádání kamionů. Francii podle něj navíc jako první v EU hrozí ekonomický kolaps.
+  citace:
+  - text: "A říkám to celou dobu, že prostě Evropská unie stojí na základech Kalergiho Evropy, že stojí na základech té myšlenky, že je potřeba zlikvidovat národy a promíchat původního obyvatele s těmi migranty, aby se vytvořil nový evropský člověk."
+    cas: "41:59"
+  - text: "Dneska ve Francii, ve většině měst, už máte islámský komunity, kam se budete bát jít, tam se bojí často i policie chodit, máte tam no-go zóny"
+    cas: "43:49"
+  osoby:
+  - {osoba: jean-luc-melenchon, vztah: negativni, kontext: 'Podle Vrabela chce zničit francouzskou národní kulturu ve prospěch multikulturní společnosti'}
+  vazby:
+  - {na: vrabel-2026-10-24-04, typ: opakovani}
+  - {na: vrabel-2026-10-31-06, typ: opakovani}
+- id: vrabel-2026-11-28-18
+  typ: tvrzeni
+  temata:
+  - blizky-vychod
+  - konspirace
+  podtema: Trump a sionismus
+  nadpis: "Trump jako „král realitních makléřů“ prodává bouři jako boží zásah; propojení americké politiky s křesťanským a židovským sionismem (Vrabel, 28. 11. 2026)"
+  text: |
+    K Trumpovu označení bouře na ostrově v Potomaku za boží zásah ve prospěch golfového hřiště Vrabel říká, že pokud to Trump takhle prodává, nedivil by se, že americká politika je propojená s křesťanským a židovským sionismem (zmiňuje Chabad). Tvrdí, že tyto skupiny věří v příchod Mesiáše po velké válce a vzniku „velkého Izraele“, a že válka Izraele a USA na Blízkém východě podle lidí slouží i tomu, aby Trump naplnil „proroctví“ sionistů, kteří ho platí. Trumpa přitom ironicky označuje za „mistra“ a „krále realitních makléřů“.
+  citace:
+  - text: "tak se ani nedivím moc tomu, jakým způsobem je vlastně ta americká politika dneska propojená s tím křesťanským a židovským sionismem."
+    cas: "45:10"
+  - text: "to je prostě král realitních makléřů, protože ten, když chce postavit golfový hřiště, tak nechá boha z hora, aby sundal bouří ostrov."
+    cas: "47:25"
+  osoby:
+  - {osoba: donald-trump, vztah: negativni, kontext: 'Ironicky označen za „mistra“ realitních makléřů, který využívá boží zásah pro golfové hřiště'}
+- id: vrabel-2026-11-28-19
+  typ: tvrzeni
+  temata:
+  - valka-ukrajina-prubeh
+  nadpis: "Zelenského režim chce odstranit Kushnera a Witkoffa z jednání; ti jsou „výborní realitní makléři“ (Vrabel, 28. 11. 2026)"
+  text: |
+    Vrabel upozorňuje, že Zelenského režim žádá odstranění Kushnera a Witkoffa z jednání o míru kvůli Kushnerovu rozhovoru, a opakuje, že oba jsou „výborní realitní makléři“, kteří jedou „ve velkém“ (Albánie, Rusko, Ukrajina). Později cituje Meroškovu kritiku Kushnera za označení války za zástupnou a za chválu Putina.
+  citace:
+  - text: "Když se podívám na Jareda Kushnera a Stevea Witkoffa, tak musím říct, že to jsou výborný realitní makléři"
+    cas: "47:13"
+  osoby:
+  - {osoba: jared-kushner, vztah: rozporuplny, kontext: 'Označen za výborného realitního makléře, který jedná o míru ve velkém'}
+  - {osoba: steve-witkoff, vztah: rozporuplny, kontext: 'Označen za výborného realitního makléře'}
+  - {osoba: volodymyr-zelenskyj, vztah: negativni, kontext: 'Jeho režim žádá odstranění Kushnera a Witkoffa za šíření ruské propagandy'}
+  vazby:
+  - {na: vrabel-2026-11-25-29, typ: opakovani}
+- id: vrabel-2026-11-28-20
+  typ: postoj
+  temata:
+  - nato-zbrojeni-militarizace
+  - konspirace
+  podtema: Příprava na krizi
+  nadpis: "Kampaň Be Ready: vlády chtějí, aby lidé měli zásoby a hotovost, „něco se chystá“; nepanikařit, ale zásobit se (Vrabel, 28. 11. 2026)"
+  text: |
+    Ke zprávě o britské kampani Be Ready a doporučeních zásob vody, jídla a hotovosti Vrabel říká, že je „velmi nezvyklé“, aby vláda chtěla, aby lidé měli doma hotovost, a že to podle něj signalizuje, že se „něco chystá“. Radí nakoupit alespoň na několik dní vodu, jídlo, léky, rádio, baterky a solární nabíječky, nepanikařit a zachovat klid, a zmiňuje i americkou armádu s plánem na 90 dnů zásob.
+  citace:
+  - text: "To je velmi nezvyklý, že vlády chtějí, aby lidé měli doma hotovost. Obvykle tlačí naopak."
+    cas: "48:49"
+  - text: "takže žádná panika, ale štěstí přeje připraveným"
+    cas: "52:08"
+  vazby:
+  - {na: vrabel-2026-09-04-04, typ: souhlas}
+- id: vrabel-2026-11-28-21
+  typ: tvrzeni
+  temata:
+  - valka-ukrajina-prubeh
+  - migrace
+  podtema: Ukrajinští uprchlíci a mobilizace
+  nadpis: "Zelenský cenzuruje informace o infrastruktuře, protože se bojí odchodu Ukrajinců; další statisíce míří do ČR a Ukrajinci půjdou do policie (Vrabel, 28. 11. 2026)"
+  text: |
+    K Zelenského dekretu o zákazu informování o následcích útoků na kritickou infrastrukturu Vrabel tvrdí, že důvodem není bezpečnost, ale strach, že Ukrajinci zdrhnou a nebude koho „lovit“ na ulicích pro armádu. Upozorňuje, že Polsko čeká 2,2 milionu Ukrajinců, a přepočtem odhaduje, že do Česka by mohlo přijít kolem 520 tisíc dalších. Sarkasticky dodává, že Ukrajinci založí politickou stranu, půjdou do policie s nástupním příspěvkem a budou „zkušení“ díky zkušenostem s TCK.
+  citace:
+  - text: "Podle mě to je kvůli tomu, že se bojí, že mu zdrhnou Ukrajinci a nebude mít koho lovit na ulicích, aby doplňoval armádu."
+    cas: "55:46"
+  - text: "Myslíte, že nepůjdou k policejním službám, když je nedostatek policajtů a dávají jim tam nástupní poplatek 80 tisíc za to, aby šli dělat policajta?"
+    cas: "58:13"
+  osoby:
+  - {osoba: volodymyr-zelenskyj, vztah: negativni, kontext: 'Podle Vrabela omezuje informace kvůli strachu z odchodu Ukrajinců, kterými doplňuje armádu'}
+  - {osoba: major-kolar, vztah: negativni, kontext: 'Sarkasticky označen za „měkkého“ policistu, který jen zatýká'}
+  vazby:
+  - {na: vrabel-2026-11-26-06, typ: posun}
+- id: vrabel-2026-11-28-22
+  typ: predikce
+  temata:
+  - migrace
+  nadpis: "Vrabel — do ČR přijde odhadem dalších cca 520 tisíc Ukrajinců (28. 11. 2026)"
+  text: Vrabel odvozuje z polského očekávání 2,2 milionu Ukrajinců na zimu, že do ČR přijde úměrně přibližně 520 tisíc dalších, přičemž ČR už má podle něj asi 2 miliony Ukrajinců.
+  citace:
+  - text: "Poláků je 40 milionů, nás je 10, ... vyjde vám kolik? 520 tisíc. No. Na Českou republiku."
+    cas: "57:54"
+  predikce:
+    horizont: na zimu 2026/27
+    stav: ceka
+- id: vrabel-2026-11-28-23
+  typ: tvrzeni
+  temata:
+  - valka-ukrajina-prubeh
+  - politicky-system
+  podtema: Ukrajinské tajné služby
+  nadpis: "Česká tajná služba je podle Vrabela „v úzké spolupráci“ s ukrajinskou; Rakousko, které zadrželo ukrajinské agenty, je „třeba řešit“ (Vrabel, 28. 11. 2026)"
+  text: |
+    Ke zprávě o rakouské vazbě dvou Ukrajinců podezřelých ze špionáže Vrabel sarkasticky tvrdí, že v Česku mají ukrajinské tajné služby „docela silný slovo“, a jako příklad uvádí, že v procesu s Ivanem Kratochvílem byly použity informace z ukrajinských služeb. Ironicky popisuje, že česká strana by při příjezdu ukrajinských agentů „stála v pozoru“, a Rakušané to „vidí jinak“.
+  citace:
+  - text: "To znamená, že česká tajná služba a ukrajinská tajná služba jsou ve velmi úzký spolupráci."
+    cas: "59:48"
+  - text: "v České republice ukrajinských tajných služby, bych řekl, že mají docela silný slovo."
+    cas: "01:00:04"
+  osoby:
+  - {osoba: ivan-kratochvil, vztah: neutralni, kontext: 'Zmíněn jako příklad procesu, v němž byly použity informace ukrajinských tajných služeb'}
+- id: vrabel-2026-11-28-24
+  typ: predikce
+  temata:
+  - nato-zbrojeni-militarizace
+  nadpis: "Vrabel — Rakousko dlouho vojensky neutrální nezůstane (28. 11. 2026)"
+  text: Vrabel předpokládá, že Rakousko dlouho vojensky neutrální nezůstane.
+  citace:
+  - text: "Oni moc dlouho asi vojensky neutrální nezůstanou."
+    cas: "01:00:57"
+  predikce:
+    horizont: neurčeno
+    stav: ceka
+- id: vrabel-2026-11-28-25
+  typ: tvrzeni
+  temata:
+  - jaderne-zbrane
+  - blizky-vychod
+  podtema: Vojenské aliance
+  nadpis: "Turecko, Pákistán a Saúdská Arábie vytvářejí „islámské nukleární NATO“; Erdogan je nevyzpytatelný (Vrabel, 28. 11. 2026)"
+  text: |
+    K ratifikaci dohody o společné obraně mezi Tureckem, Pákistánem a Saúdskou Arábií Vrabel tvrdí, že vzniká „islámské nukleární NATO“, silná vojenská aliance s jadernou zemí a bohatými státy, a označuje ji za „velmi nebezpečnou“. Erdogana opět přirovnává ke korčulujícímu hokejistovi, který se střídavě staví na stranu Ruska a proti němu, a upozorňuje, že všechny tři země mají vlastní konflikty (Indie, Řecko, Kypr, Kurdové).
+  citace:
+  - text: "Islámské nukleární NATO, nebo tak nějak tomu říkají?"
+    cas: "01:01:56"
+  - text: "Takováhle malá vojenská aliance, nukleární, islámská."
+    cas: "01:03:34"
+  osoby:
+  - {osoba: recep-tayyip-erdogan, vztah: rozporuplny, kontext: 'Označen za obratného, ale nevyzpytatelného hráče, který se střídavě přiklání k Rusku a proti němu'}
+- id: vrabel-2026-11-28-26
+  typ: tvrzeni
+  temata:
+  - fara-neziskovky
+  - blizky-vychod
+  podtema: Neziskovky
+  nadpis: "Lékaři bez hranic „nejsou z velké části doktoři“, ale lidé placení neziskovkami za agendy 2030/2050 a „přesouvání migrantů“ (Vrabel, 28. 11. 2026)"
+  text: |
+    K zprávě o smrti dvou pracovníků Lékařů bez hranic při izraelském útoku v Gaze Vrabel vyjadřuje lítost nad zabitými, ale tvrdí, že organizace není tvořena „doktory“, ale mnoha lidmi, které živí neziskovkové peníze a kteří dělají politické agendy a „přemisťují migranty“. Domnívá se, že jsou „prolezlí agenty“, a dodává, že dva zabití mohli být členy Hamásu, ale ne každý člen Hamásu je terorista, protože jde o politickou organizaci. Závěrem se ohrazuje, že není proti Izraeli ani Palestincům a vadí mu politické systémy a teroristické skupiny.
+  citace:
+  - text: "A stejně to je s těma lékaři bez hranic, to nejsou z velký částky doktoři, to jsou různý lidi, kteří jsou placený z těch peněz, z těch neziskových organizací"
+    cas: "01:06:49"
+  - text: "Takže, že to je občas nebezpečná práce a že to je určitě prolezlý agenty, to jsem si jistý"
+    cas: "01:08:20"
+  - text: "Nejsem proti Izraeli."
+    cas: "01:10:23"
+- id: vrabel-2026-11-28-27
+  typ: postoj
+  temata:
+  - blizky-vychod
+  nadpis: "Vrabel: nejsem proti Izraeli ani Palestincům, vadí mi politické systémy a teroristické skupiny (28. 11. 2026)"
+  text: |
+    Vrabel se ohrazuje proti tomu, že ho lidé považují za protiizraelského kvůli častým komentářům o Gaze, Libanonu, Chabadu a sionismu, a tvrdí, že má rád Izrael, jeho kulturu a lidi, ale nemá rád ortodoxní fundamentalisty žijící mimo společnost. Vadí mu politické systémy v Izraeli, Palestině i Libanonu a teroristické skupiny včetně Hamásu.
+  citace:
+  - text: "Prostě mě vadí ty společenský, politický systémy, který tam pořád válčí a produkují války a ty různý teroristický skupiny, který tam jsou."
+    cas: "01:12:01"
+  - text: "Takže nejsem rozhodně proti Izraeli."
+    cas: "01:11:55"
+- id: vrabel-2026-11-28-28
+  typ: tvrzeni
+  temata:
+  - suverenita-eu
+  - valka-ukrajina-prubeh
+  podtema: Rozpočet a půjčka EU
+  nadpis: "Předvánoční klid jako příležitost pro schválení půjčky Ukrajině, otevření hranic a zákona o zálohách (Vrabel, 28. 11. 2026)"
+  text: |
+    K začátku adventu Vrabel tvrdí, že v předvánočním období je „zakázáno kritizovat“ politiku a že právě tehdy „globalističtí politici“ prosadí dar 45 miliard Ukrajině, otevření hranic pro další stovky tisíc Ukrajinců a zákon umožňující povolávat zálohy v době míru. Lidé se podle něj „probudí po Vánocích“ s novými zákony.
+  citace:
+  - text: "A to je ta nejlepší doba pro to, aby se schválil dar 45 miliard pro Ukrajinu, aby se otevřely hranice pro další 100 tisíce Ukrajinců do České republiky, aby se přijal rychle zákon, který umožní armádě povolávat zálohy i bez toho, aniž by byla válka a tak dál."
+    cas: "01:13:38"
+  vazby:
+  - {na: vrabel-2026-11-26-02, typ: posun}
+- id: vrabel-2026-11-28-29
+  typ: tvrzeni
+  temata:
+  - suverenita-eu
+  - valka-ukrajina-prubeh
+  podtema: Sdílený dluh EU
+  nadpis: "Půjčka Ukrajině 45 mld. eur jako „sdílený dluh“: dluh se platí přednostně a nikdo pak nebude řešit, jestli peníze máme (Vrabel, 28. 11. 2026)"
+  text: |
+    Vrabel vysvětluje, že půjčka z unijního dluhu je „chytrá metoda“, jak se vyhnout debatě o prioritách (školství, zemědělství, důchody) v rozpočtu: vznikne dluh, který se musí zaplatit jako první, a rozpočet se dělí až ze zbytku. Podle něj tak půjčka Ukrajině bude v rozpočtu v „dluhové položce“ a nikdo už nebude spekulovat, zda na ni máme peníze.
+  citace:
+  - text: "Prostě se vytvoří dluh. A pak už nad tím nikdo nespekuluje."
+    cas: "01:16:26"
+  - text: "V rozpočtu se nejdřív musí zaplatit dluhy. A z toho, co zbyde, se teprve rozdělujou peníze."
+    cas: "01:16:09"
+  vazby:
+  - {na: vrabel-2026-11-17-06, typ: posun}
+- id: vrabel-2026-11-28-30
+  typ: predikce
+  temata:
+  - suverenita-eu
+  - valka-ukrajina-prubeh
+  nadpis: "Vrabel — 18. 12. EU schválí půjčku 45 mld. eur (28. 11. 2026)"
+  text: Vrabel říká, že 18. prosince před Vánoci v EU dojde ke schválení půjčky Ukrajině 45 miliard eur formou sdíleného dluhu.
+  citace:
+  - text: "Takže pěkně před Vánocemi 18. v Evropské unii 45 miliard zadluží všechny země."
+    cas: "01:16:30"
+  predikce:
+    horizont: 18. 12. 2026 (před Vánocemi)
+    horizont_do: 2026-12-18
+    stav: ceka
+  vazby:
+  - {na: vrabel-2026-11-26-02, typ: souhlas}
