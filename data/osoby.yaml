@@ -3033,3 +3033,9 @@ osoby:
   popis: Prezident společnosti Microsoft
   sledovany: false
   vlastni_stranka: false
+- slug: navi-pillay
+  jmeno: Navi Pillay
+  aliasy: [Pilajová, Pillayová]
+  popis: Jihoafrická právnička, bývalá vysoká komisařka OSN pro lidská práva
+  sledovany: false
+  vlastni_stranka: false

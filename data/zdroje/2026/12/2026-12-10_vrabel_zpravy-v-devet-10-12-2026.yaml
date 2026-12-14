@@ -1,0 +1,524 @@
+zdroj:
+  id: 2026-12-10_vrabel_zpravy-v-devet-10-12-2026
+  mluvci: vrabel
+  kanal: Ladislav Vrabel
+  titul: Zprávy v devět s komentářem 10. 12. 2026
+  datum: 2026-12-10
+  url: https://www.facebook.com/100087923704145/videos/1741196087611152
+  prepis: prepisy/done/2026-12-10_Ladislav-Vrabel_10-12-2026-Zprávy-v-devět-s-komentářem.txt
+  delka: "00:54:21"
+  rezim: vrabel
+  poznamka: "Čtvrteční vysílání se spolumoderátorkou Zuzkou, která čte zprávy (video začíná od 02:59; Vrabel je „pořád trošku nemocnej“). 22 položek denního přehledu, 26 výroků (z toho 3 predikce, 2 hraniční stochastické terory a 2 krátké výroky s vazbou opakování na dřívější). Hlavní témata: návštěva indického premiéra Módího a Vrabelova kritika dovozu levné pracovní síly, Macinka a zrušený zmocněnec pro Rusko, Vystrčil v Kyjevě a „nacistický režim“ na Ukrajině, zbrojní zakázky bez výběrových řízení (Pavel, Kolář, Strnad, Okamura), krizový fond EU a financování Ukrajiny, memorandum Ukrajinian Armor – CSG, korupce elit jako příčina války, Politico a „hlásná trouba“, vojenský Schengen, scénář blackoutu a ruského útoku, Nobelova cena pro Pillayovou, Gaza, Putinova tisková konference, Trump a mírová jednání. Stochastický teror: jeden hraniční případ – o předsedovi Senátu Vystrčilovi říká, že by se měl „schovat někde do skříně“ na 30 let, a přirovnává ho vzhledem ke „štětce do záchodu“ (identifikace Vystrčila z kontextu, oslovení je v přepisu zkomolené; jde o urážku vzhledu a symbolické „zmizení“ bez výzvy k násilí, proto hraniční). Nezapsáno jako teror: označení ministra Macinky za „nácka stejného jako Turek“ (pejorativní nálepka bez dehumanizace či výzvy k trestu), přirovnání Zelenského k Hitlerovi v souvislosti s Politicem a drobné urážky (Vystrčil jako „manekýn“, Rumuni jako „blázní“, vtip o motykách a okupaci brambor, ruská zmrzlina pro Macinku). Ukrajinci jako „nejhorší národ“ (22:34) doplněno při kontrole jako hraniční stochastický teror (výrok 26). „Přičmoudlí lidi“ o zahraničních pracovnících (07:50) je hanlivé, ale bez konkrétně pojmenované skupiny a bez výzvy, proto jen zmínka. Nezpracováno: úvodní dilema o řazení zpráv a logistika vysílání, vtipy o překladu Eagle Spearhead, blokování trollů a závěrečné pozdravy. Vrabelova starší predikce v tomto videu vyhodnocena nebyla – nic nedoplněno do vyhodnocení. Citace ověřeny v přepisu (časy odpovídají videu)."
+  prehled:
+  - tema: Indický premiér Módí zahájil dvoudenní návštěvu ČR
+    text: Vrabel říká, že je rád, ale obává se, že Babiš chce z Indie levnou pracovní sílu pro své firmy, a komentuje podání rukou jako znak podřízenosti.
+    vyrok: vrabel-2026-12-10-01
+  - tema: Diskuse – Babiš ve střetu zájmů rozhoduje o dovozu pracovníků
+    text: tvrdí, že premiér z byznysu, „příliš všeho schopný“, nemá být premiérem a že dovoz 100 tisíc pracovníků změní strukturu obyvatelstva.
+    vyrok: vrabel-2026-12-10-02
+  - tema: Uzavřít hranice a přenastavit ekonomiku
+    text: osobně je pro uzavření hranic a soběstačnost, ČR je podle něj „montovna západu“ a od roku 2022 bojuje za výstup z EU.
+    vyrok: vrabel-2026-12-10-03
+  - tema: Macinka neprodloužil mandát zvláštnímu zmocněnci pro Rusko
+    text: Vrabel tvrdí, že ministr, který jede 8. května do Berlína a ruší funkce pro komunikaci s Ruskem, je „nácek“ jako Turek.
+    vyrok: vrabel-2026-12-10-04
+  - tema: Vystrčil v Kyjevě podpořil předání letounů L-159 Ukrajině
+    text: Vrabel navrhuje, ať jde Vystrčil dělat manekýna, a označuje ukrajinský režim za nacistický a fašistický, který porušuje lidská práva (TCK).
+    vyrok: vrabel-2026-12-10-05
+  - tema: Prezidentská kancelář a armáda (údajný podvržený obrázek)
+    text: omlouvá se za sdílený obrázek, ale tvrdí, že se Pavel do armády i nákupů zbraní motá; za zbrojní zakázky bez výběrových řízení viní Koláře, Pavla i politické strany.
+    vyrok: vrabel-2026-12-10-06
+  - tema: Krizový balíček EU a financování Ukrajiny 900 mld. eur
+    text: tvrdí, že za to, že lidé nemají co jíst a topit, mohou politici, kteří neříkají pravdu o Ukrajině.
+    vyrok: vrabel-2026-12-10-07
+  - tema: Ukrajinian Armor a CSG podepsaly memorandum o laserem naváděné munici (Copperhead)
+    text: Vrabel říká, že se Strnad s podporou Okamury podílí na předělávce munice na laserem naváděné střely, kterým budou Němci z BND určovat cíle v Rusku.
+    vyrok: vrabel-2026-12-10-09
+  - tema: Politico – žebříček nejvlivnějších osobností Evropy
+    text: označuje Politico za „hlásnou troubu Bruselu“ a tvrdí, že nezávislá média jsou jen ta, která nikdo neplatí, tedy on a Zuzka.
+    vyrok: vrabel-2026-12-10-12
+  - tema: Politico – Zelenský jako nejvlivnější muž Evropy
+    text: přirovnává to k tomu, kdyby ve 43. vyhlásili za nejvlivnějšího muže Evropy Hitlera.
+    vyrok: vrabel-2026-12-10-13
+  - tema: Dohoda o „vojenském Schengenu“ a navýšení financování vojenské mobility
+    text: poukazuje, že nařízení nebude vyžadovat ratifikaci státy, a ptá se, proč se staví silnice a armády, když se prý blíží mír.
+    vyrok: vrabel-2026-12-10-14
+  - tema: Cvičení NATO Eagle Spearhead v Rumunsku
+    text: Vrabel říká, že Rumuni se nechávají „prodat“ jako v Jugoslávii, a diví se, proč si Francouzi prohlížejí terén v Rumunsku.
+  - tema: Macron – transformace ozbrojených sil a nová éra válek
+    text: Vrabel souhlasí, že nastává nová éra válek, a opakuje, že by Rusko mohlo bez jaderných zbraní denně posílat tisíce dronů.
+    vyrok: vrabel-2026-12-10-15
+  - tema: Kybernetické výpadky a varování před 72 hodinami bez elektřiny
+    text: spekuluje o scénáři ruského hybridního útoku s blackoutem a doporučuje si situaci předem představit, aby člověk nezmrzl.
+    vyrok: vrabel-2026-12-10-16
+  - tema: Navi Pillayová převzala Nobelovu cenu míru
+    text: pochybuje, že bojuje za mezinárodní právo, a tvrdí, že OSN má nejsilnější kliku v Organizaci muslimských zemí.
+    vyrok: vrabel-2026-12-10-17
+  - tema: Diskuse o Gaze a „velkém Izraeli“
+    text: nesouhlasí s tím, co dělá izraelský stát řízený „sionistickými fanatiky“, ani s islámským džihádem; oběťmi jsou podle něj vždy obyčejní lidé.
+    vyrok: vrabel-2026-12-10-18
+  - tema: Pistorius – 40% podpora německé veřejnosti stačí pro dodávky zbraní
+    text: Vrabel říká, že 40 % je málo a že se v demokracii má spíš poslouchat většina, která se války bojí.
+    vyrok: vrabel-2026-12-10-19
+  - tema: Putinova výroční tisková konference
+    text: tvrdí, že Rusko nechce válku jinde, ale bude reagovat na útoky, a že nakonec dosáhne svých cílů.
+    vyrok: vrabel-2026-12-10-20
+  - tema: Putin dále – obnova Krymského mostu, odmítnutí útoku na Evropu
+    text: Vrabel to označuje za klasické věci, které nejsou novinkou.
+  - tema: Americký návrh obranného zákona – omezení stahování vojáků z Evropy
+    text: nevěří, že Trump vyjednává mír s Ruskem upřímně (přirovnává to k Íránu), ale uznává, že zachraňuje americkou ekonomiku na úkor světa.
+    vyrok: vrabel-2026-12-10-22
+  - tema: Umerov – shoda USA, Ukrajiny, Evropy a NATO na postupu mírových rozhovorů
+    text: podle Vrabela tam nejsou žádné průlomy, protože Ukrajina pořád chce do NATO, a při sepsání podmínek se podle něj vrátíme tam, kde jsme byli.
+    vyrok: vrabel-2026-12-10-24
+  - tema: Costa odložil jednání o rozpočtu EU 2028–2034
+    text: Vrabel říká, že když španělský premiér nic takového neudělá, musí se to odložit.
+vyroky:
+- id: vrabel-2026-12-10-01
+  typ: postoj
+  temata:
+  - migrace
+  - politicky-system
+  podtema: Dovoz pracovní síly
+  nadpis: "Babiš prý chce z Indie „levnou pracovní sílu“ do svých firem; Vrabel je proti dovozu pracovníků ze zahraničí (Vrabel, 10. 12. 2026)"
+  text: |
+    K návštěvě indického premiéra Módího Vrabel říká, že je rád, ale obává se, že se Babiš a jeho „kamarádi“ dozvědí, že potřebují levnou pracovní sílu do továren, a vezmou ze 1,4miliardové Indie třeba 100 tisíc lidí místo toho, aby přidali českým zaměstnancům. Tvrdí, že by byl Babiš rád za milion zaměstnanců „za dvacítku“, aby byly obdělané jeho pole a firmy, a že je proti dovozu pracovní síly, protože viděl, jak dopadla západní Evropa. Mladí lidé by podle něj měli víc pracovat i na pozicích, které považují za nedůstojné.
+  citace:
+  - text: "že Babiš potřebuje jeho kamarády do továren nějakou levnou pracovní sílu"
+    cas: "06:38"
+  - text: "Už jsem prostě viděl západní Evropu, v jakým je stavu."
+    cas: "07:30"
+  osoby:
+  - {osoba: modi, vztah: neutralni, kontext: 'Zahájil návštěvu ČR; Vrabel se z ní obává dovozu levné pracovní síly, ne z osoby Módího'}
+  - {osoba: andrej-babis, vztah: negativni, kontext: 'Podle Vrabela chce pro své firmy a pole levné pracovníky z Indie'}
+- id: vrabel-2026-12-10-02
+  typ: postoj
+  temata:
+  - politicky-system
+  - migrace
+  podtema: Střet zájmů
+  nadpis: "Premiér z byznysu „příliš všeho schopný“ je ve střetu zájmů; dovoz 100 tisíc pracovníků změní strukturu obyvatelstva (Vrabel, 10. 12. 2026)"
+  text: |
+    Ve výměně se Zuzkou Vrabel tvrdí, že Babiš si „prostřednictvím fondů“ nechal své firmy a předává je dětem, takže je ve střetu zájmů, a že takoví lidé nemají být premiéry. Když pak rozhoduje o najmutí 100 tisíc levných pracovníků, bude podle něj v ČR úplně jiná struktura obyvatelstva, náboženství a zvyklostí a lidé z chudých zemí budou časem požadovat standardy jako my. Zmiňuje i zdravotní rizika (nemoci, které podle něj v Indii jsou všude přítomné).
+  citace:
+  - text: "Takovýhle lidi prostě nemají být na pozicích premiérů."
+    cas: "09:03"
+  - text: "Samozřejmě ve střetu zájmů je."
+    cas: "09:23"
+  - text: "tak je prostě potřeba pochopit, že ale díky tomu my tady v České republice potom budeme mít úplně jinou strukturu obyvatelstva."
+    cas: "09:42"
+  osoby:
+  - {osoba: andrej-babis, vztah: negativni, kontext: 'Označen za člověka ve střetu zájmů, který nemá být premiérem'}
+- id: vrabel-2026-12-10-03
+  typ: postoj
+  temata:
+  - suverenita-eu
+  - migrace
+  podtema: Soběstačnost a výstup z EU
+  nadpis: "Zavřít hranice a přenastavit ekonomiku na soběstačnost; ČR je „montovna západu“; od roku 2022 bojuje za výstup z EU (Vrabel, 10. 12. 2026)"
+  text: |
+    Vrabel říká, že je osobně pro uzavření hranic ČR a přenastavení ekonomiky a průmyslu tak, aby byla země soběstačná. ČR je podle něj dnes „montovna západu“, do které se ještě dovážejí levní zaměstnanci, což označuje za „nesmyslný neokolonialismus“, z něhož má užitek jen Babiš a pár firem v „globalistické struktuře“, zatímco obyčejní lidé jsou vykořisťováni. Dodává, že se v roce 2022 rozhodl bojovat za vystoupení ČR z EU, protože ji už nepovažuje za zachranitelnou.
+  citace:
+  - text: "osobně jsem pro to, aby se zavřely hranice v České republice, aby se přenastavila ekonomika a průmysl, tak, aby jsme byli samostatní a soběstační."
+    cas: "10:39"
+  - text: "že někdy v 2022 jsem se rozhodl, že budu bojovat za vystoupení České republiky z Evropské unie"
+    cas: "08:26"
+  osoby:
+  - {osoba: andrej-babis, vztah: negativni, kontext: 'Podle Vrabela má z dovozu levné pracovní síly užitek on a pár bohatých lidí'}
+- id: vrabel-2026-12-10-04
+  typ: tvrzeni
+  temata:
+  - valka-nato-rusko
+  - politicky-system
+  podtema: Vztahy s Ruskem
+  nadpis: "Macinka ruší funkce pro komunikaci s Ruskem a jede do Berlína na oslavu konce války – „nácek úplně stejný jako Turek“ (Vrabel, 10. 12. 2026)"
+  text: |
+    Ke zprávě, že ministr zahraničí Macinka neprodloužil mandát zvláštnímu zmocněnci pro Rusko Čeňku Hajnému, Vrabel ironicky navrhuje poslat mu ruskou zmrzlinu a pak připomíná heydrichiádu (Lidice, Ležáky). Podivuje se, že ministr, který se prohlašuje za vlastence, jede na výročí osvobození od Německa do Berlína a ruší funkce pro komunikaci s Ruskem. Na závěr ho označuje za „nácka“ stejného jako Turek.
+  citace:
+  - text: "na tohle výročí jede do Berlína. Chápete to?"
+    cas: "13:19"
+  - text: "podle mě to je nácek úplně stejný jako Turek."
+    cas: "13:40"
+  osoby:
+  - {osoba: petr-macinka, vztah: negativni, kontext: 'Neprodloužil mandát zmocněnci pro Rusko a jede 8. 5. do Berlína; označen za „nácka“'}
+  - {osoba: filip-turek, vztah: negativni, kontext: 'Uveden jako „nácek“ srovnatelný s Macinkou'}
+  vazby:
+  - {na: vrabel-2026-12-08-09, typ: souhlas}
+- id: vrabel-2026-12-10-05
+  typ: tvrzeni
+  temata:
+  - valka-ukrajina-prubeh
+  - politicky-system
+  podtema: Ukrajinský režim a lidská práva
+  nadpis: "Vystrčil v Kyjevě; Ukrajina je podle Vrabela „nacistický“ a „fašistický“ režim, který unáší lidi na frontu a potlačuje práva (Vrabel, 10. 12. 2026)"
+  text: |
+    Ke zprávě o návštěvě předsedy Senátu Vystrčila v Kyjevě (podpora předání L-159 Ukrajině) Vrabel říká, že by ho měl někdo nabídnout módním časopisům jako manekýna a že už se nemá motat do politiky. K Vystrčilovu prohlášení o lidských právech tvrdí, že se na Ukrajině porušují: jednotky TCK s policií prý zatýkají a unášejí lidi z ulic na frontu bez povolávacích rozkazů, potlačují prý strany, svobodu slova, církev, jazyk i menšiny. Označuje to za „čistě nacistický“ a „absolutně fašistický“ režim a přiznává, že je mu „strašně nepříjemný“ podporovat takovou zemi.
+  citace:
+  - text: "na Ukrajině se skutečně porušují lidská práva."
+    cas: "14:57"
+  - text: "Prostě čistě nacistický režim, absolutně vytvořený tak, že potlačuje práva Rusů a absolutně fašistický režim"
+    cas: "15:38"
+  - text: "něco tak zvrácenýho, jako je dnešní Ukrajina, která vyvražďuje prostě svoje vlastní obyvatelstvo takovýmhle způsobem."
+    cas: "16:08"
+  osoby:
+  - {osoba: milos-vystrcil, vztah: negativni, kontext: 'V Kyjevě podpořil dodání L-159; Vrabel ho posílá „dělat manekýna“'}
+  vazby:
+  - {na: vrabel-2026-11-26-06, typ: souhlas}
+  - {na: vrabel-2026-11-28-02, typ: souhlas}
+  - {na: vrabel-2026-12-08-14, typ: souhlas}
+- id: vrabel-2026-12-10-06
+  typ: tvrzeni
+  temata:
+  - nato-zbrojeni-militarizace
+  - petr-pavel
+  - politicky-system
+  podtema: Zbrojní zakázky a Pavel
+  nadpis: "Pavel se motá do armády kvůli zbrojním lobbistům (Kolář); „všichni se perou“ o zakázky bez výběrových řízení – korupční prostředí (Vrabel, 10. 12. 2026)"
+  text: |
+    Vrabel se omlouvá za sdílený obrázek, že prezidentská kancelář radí armádě (údajně je to podvrh), ale tvrdí, že Pavel se do armády, nákupů zbraní i personálních obsazení skutečně neustále vyjadřuje. Důvod vidí v tom, že ho do funkce dostal Petr Kolář, „kšeftař se zbraněmi“, který dosadil i generála Pavla. Tvrdí, že o zbrojní zakázky se prý „perou“ Turek, Macinka, Babiš, Okamura (schází se se Strnadem) i Pavel, a zakázky se dělají bez výběrových řízení pod záminkou zhoršené bezpečnosti, takže se předražuje a ztrácejí peníze. Označuje to za „absolutně korupční prostředí“.
+  citace:
+  - text: "A to není funkce prezidenta."
+    cas: "16:52"
+  - text: "jeho přítel po boku kolář, je kšeftař se zbraněmi. Všichni to víme."
+    cas: "16:58"
+  - text: "Prostě všichni se tam perou o ty zakázky, které se dělají bez výběrových řízení."
+    cas: "17:36"
+  - text: "že to je absolutně korupční prostředí."
+    cas: "18:04"
+  osoby:
+  - {osoba: petr-pavel, vztah: negativni, kontext: 'Podle Vrabela se motá do armády a zbrojních nákupů kvůli zbrojním lobbistům'}
+  - {osoba: petr-kolar, vztah: negativni, kontext: 'Označen za „kšeftaře se zbraněmi“, který Pavla do funkce dostal a dosadil generála Pavla'}
+  - {osoba: michal-strnad, vztah: negativni, kontext: 'Podle Vrabela se schází s Okamurou kvůli zbrojním zakázkám'}
+  - {osoba: tomio-okamura, vztah: negativni, kontext: 'Podle Vrabela se schází se Strnadem kvůli zbrojním zakázkám'}
+  - {osoba: filip-turek, vztah: negativni, kontext: 'Uveden mezi těmi, kdo se „perou“ o zbrojní zakázky'}
+  - {osoba: petr-macinka, vztah: negativni, kontext: 'Uveden mezi těmi, kdo se „perou“ o zbrojní zakázky'}
+  - {osoba: andrej-babis, vztah: negativni, kontext: 'Uveden mezi těmi, kdo „chtějí dělat zbraňové kšefty“'}
+  vazby:
+  - {na: vrabel-2026-12-09-15, typ: posun}
+  - {na: vrabel-2026-12-09-16, typ: souhlas}
+- id: vrabel-2026-12-10-07
+  typ: postoj
+  temata:
+  - valka-ukrajina-prubeh
+  - suverenita-eu
+  podtema: Financování Ukrajiny
+  nadpis: "Financování Ukrajiny 500–900 mld. eur na deset let při tom, že lidé nemají čím topit; politici, kteří neříkají pravdu, „můžou za“ chudobu (Vrabel, 10. 12. 2026)"
+  text: |
+    Vrabel navazuje na krizový balíček EU (téměř 500 mld. eur) a říká, že se EU chce na deset let zavázat k financování Ukrajiny, kde to bude podle zmínek 900 mld. eur bez vstupu do NATO a 500 mld. při vstupu. Staví to proti situaci důchodců, kteří prý nemají na jídlo a topení, a lidí, kteří se bojí pustit pračku. Tvrdí, že na Ukrajině nebojují „za naše hodnoty“ ani bezpečí, že se brání Rusku a že s Ruskem by nebyly problémy, kdyby se NATO nerozšiřovalo. Za chudobu českých lidí podle něj mohou politici typu Vystrčila či Pavla, kteří neřeknou, „jak to doopravdy je“.
+  citace:
+  - text: "A v této situaci nám tady berou stovky miliard na zbraně na Ukrajinu a financování Ukrajiny."
+    cas: "19:19"
+  - text: "Oni tam nebojují ani za naše bezpečí, ani za žádný evropský hodnoty."
+    cas: "19:44"
+  - text: "Prostě všichni, který neřeknou, jak to doopravdy je, tak můžou za to, že naši lidi nemají co jíst."
+    cas: "20:21"
+  osoby:
+  - {osoba: milos-vystrcil, vztah: negativni, kontext: 'Podle Vrabela patří k politikům, kteří tvrdí, že Ukrajina bojuje za naše hodnoty'}
+  - {osoba: petr-pavel, vztah: negativni, kontext: 'Uveden mezi politiky, kteří se fotí se Zelenským a podle Vrabela mohou za chudobu lidí'}
+  - {osoba: volodymyr-zelenskyj, vztah: negativni, kontext: 'Podle Vrabela říká, že vstup do NATO by snížil náklady na 500 mld. eur'}
+  vazby:
+  - {na: vrabel-2026-12-09-02, typ: posun}
+- id: vrabel-2026-12-10-08
+  typ: stoch-teror
+  temata:
+  - valka-ukrajina-prubeh
+  - politicky-system
+  nadpis: "Vystrčil by se měl „schovat někde do skříně“ na 30 let; vypadá „jak štětka do záchodu“ (hraniční)"
+  text: Po zprávě o memorandu ukrajinské zbrojovky s CSG Vrabel o osobě, která je na Ukrajině a mluví o tom, že tam Ukrajinci bojují za „naši ochranu a hodnoty“ (z kontextu předseda Senátu Vystrčil; oslovení je v přepisu zkomolené), říká, že by se měla „v zájmu zachování estetiky České republiky“ schovat do skříně na minimálně 30 let a že vypadá „jak štětka do záchodu“. Ihned dodává, že vzhled není to nejhorší a že mu vadí hlavně chování. Jde o urážku vzhledu bez výzvy k násilí, proto hraniční.
+  citace:
+  - text: "tak nevím, jak mu mám říkat, Kvasimoro, nevím, ten člověk by měl prostě v zájmu zachování estetiky České republiky se schovat někde do skříně a zůstat tam minimálně 30 let."
+    cas: "21:46"
+  - text: "Nevím, vypadá je podle mě jak štětka do záchodu, kterou někdo strašně používal"
+    cas: "22:05"
+  osoby:
+  - {osoba: milos-vystrcil, vztah: negativni, kontext: 'Podle kontextu terčem výsměchu kvůli vzhledu a vystupování v Kyjevě'}
+  teror:
+    terc: Miloš Vystrčil (identifikace z kontextu)
+    hranicni: true
+- id: vrabel-2026-12-10-09
+  typ: tvrzeni
+  temata:
+  - nato-zbrojeni-militarizace
+  - valka-ukrajina-prubeh
+  podtema: Munice a zbrojní kšefty
+  nadpis: "Memorandum Ukrajinian Armor – CSG: Strnad s Okamurovou podporou jede podepsat předělávku munice na laserem naváděnou; Němci z BND budou určovat cíle v Rusku (Vrabel, 10. 12. 2026)"
+  text: |
+    Ke zprávě o memorandu ukrajinské zbrojovky Ukrajinian Armor a skupiny CSG o laserem naváděných dělostřeleckých granátech (dokumentace amerického Copperheadu) Vrabel tvrdí, že za tím stojí Strnad, který se prý nejprve domluvil s Okamurou na podpoře z ministerstva obrany („lidem řekneme, že to nepodporujeme, ale samozřejmě vás podpoříme“). Granáty ze sbírané České muniční iniciativy se podle něj budou předělávat na moderní americkou technologii a Němci (BND, vojenská rozvědka) budou od začátku roku posílat na Ukrajinu vojáky, kteří budou dávat souřadnice, aby laserem naváděné střely dopadaly na cíle na ruském území.
+  citace:
+  - text: "jasně, my vás podpoříme, to je jasný, to není žádný problém."
+    cas: "24:00"
+  - text: "aby tyhle chty lejzerem navágený střely mohly dopadat přímo na Terče v ruským území."
+    cas: "24:39"
+  osoby:
+  - {osoba: michal-strnad, vztah: negativni, kontext: 'Podle Vrabela jel na Ukrajinu podepsat memorandum o munici s Okamurovou podporou'}
+  - {osoba: tomio-okamura, vztah: negativni, kontext: 'Podle Vrabela veřejně odmítá podporu Ukrajiny, ale tajně slibuje podporu Strnadovi'}
+  vazby:
+  - {na: vrabel-2026-12-09-16, typ: posun}
+- id: vrabel-2026-12-10-10
+  typ: predikce
+  temata:
+  - valka-nato-rusko
+  - valka-ukrajina-prubeh
+  nadpis: "Vrabel — od začátku roku pojedou na Ukrajinu němečtí vojáci z BND určovat cíle v Rusku (10. 12. 2026)"
+  text: Vrabel tvrdí, že od začátku příštího roku pojedou na Ukrajinu němečtí vojáci z vojenské rozvědky BND, kteří budou dávat souřadnice pro laserem naváděné střely na cíle v Rusku.
+  citace:
+  - text: "kvůli čemu pojedou teďko Němci na Ukrajinu od začátku roku, jako BND, vojenská rozvědka"
+    cas: "24:29"
+  predikce:
+    horizont: od začátku roku 2027
+    stav: ceka
+- id: vrabel-2026-12-10-11
+  typ: postoj
+  temata:
+  - politicky-system
+  - valka-ukrajina-prubeh
+  podtema: Korupce elit a válka
+  nadpis: "Korupce elit dotáhla Ukrajinu do války proti Rusku; stejný mechanismus hrozí u nás – „nejrychlejší zisk“ je poslat lidi bojovat (Vrabel, 10. 12. 2026)"
+  text: |
+    Vrabel vypráví o kamarádce z Ukrajiny, která mu v roce 2013 říkala, že mají strašnou korupci, a tvrdí, že korumpované elity se pak s Američany domluvily, převzaly násilím zemi a nechaly se „skorumpovat“ ke zbrojení a válce proti Rusku, zatímco bohatí se vyplatili na hranicích a umírají obyčejní lidé. Podobný mechanismus popisuje i pro Česko: elity si skorumpují média, soudce a policajty, aby se lidé báli, a „idioty“ pošlou bojovat, protože vyrábět je drahé a nejrychlejší zisk je vzít sousední zemi. Říká, že už od roku 2003 bojuje proti korupci a že „celý to začíná u korupce“.
+  citace:
+  - text: "to udělala ta korupce, ta touha po penězích, po mamonu."
+    cas: "23:47"
+  - text: "aby nám ukradli tu sousední zemi. To je nejrychlejší zisk."
+    cas: "26:24"
+  - text: "A celý to začíná u korupce a to je to, co se děje."
+    cas: "26:28"
+  vazby:
+  - {na: vrabel-2026-12-04-15, typ: souhlas}
+  - {na: vrabel-2026-12-08-21, typ: souhlas}
+- id: vrabel-2026-12-10-12
+  typ: tvrzeni
+  temata:
+  - media-propaganda
+  podtema: Nezávislost médií
+  nadpis: "Politico je „hlásná trouba Bruselu“, ČT, CNN i Seznam Zprávy také; nezávislá média jsou jen ta, co nikdo neplatí (Vrabel, 10. 12. 2026)"
+  text: Ke zprávě o žebříčku Politica Vrabel říká, že Politico je „hlásná trouba Bruselu“, stejně jako Česká televize v ČR, CNN je hlásná trouba Washingtonu a Seznam Zprávy Kyjeva. Nezávislé je podle něj jen to, co se dělá zadarmo a s přesvědčením – tedy on (komentáře) a Zuzka (zprávy) – protože všichni ostatní jsou placení a musí se vyjadřovat podle šéfredaktora a majitele.
+  citace:
+  - text: "jediný, kdo dělá média, média, nezávislí média, jsme my."
+    cas: "27:47"
+  - text: "všichni ostatní jsou zaplacený a musí se vyjadřovat tak, jak jim to určí šéf-redaktor"
+    cas: "28:20"
+  vazby:
+  - {na: vrabel-2026-11-25-12, typ: souhlas}
+- id: vrabel-2026-12-10-13
+  typ: postoj
+  temata:
+  - media-propaganda
+  - valka-ukrajina-prubeh
+  podtema: Zelenský a Politico
+  nadpis: "Zelenský jako „nejvlivnější muž Evropy“ je „ostuda“; je to jako Hitler ve čtyřicátém třetím (Vrabel, 10. 12. 2026)"
+  text: Vrabel označuje za „ostudu“, že Politico vyhlásilo za nejvlivnější osobnost Evropy Zelenského, a přirovnává to k tomu, kdyby ve čtyřicátém třetím vyhlásili za nejvlivnějšího muže Evropy Hitlera; říká, že mezi tím není žádný rozdíl.
+  citace:
+  - text: "To je jako kdyby prostě ve čtyřicátém třetím vyhlásili Hitlera za nejvlivnějšího muže Evropy."
+    cas: "28:50"
+  osoby:
+  - {osoba: volodymyr-zelenskyj, vztah: negativni, kontext: 'Přirovnán k Hitlerovi v souvislosti s žebříčkem Politica'}
+- id: vrabel-2026-12-10-14
+  typ: postoj
+  temata:
+  - suverenita-eu
+  - nato-zbrojeni-militarizace
+  podtema: Vojenský Schengen
+  nadpis: "Vojenský Schengen bez ratifikace a s desetinásobkem peněz: „cesty pro tanky“ se namalují v Bruselu; proč se staví silnice, když má být mír? (Vrabel, 10. 12. 2026)"
+  text: Ke zprávě o dohodě na pravidlech pro přesun vojsk v EU (financování z 1,7 na 17,65 mld. eur, bez ratifikace členskými státy) Vrabel říká, že se ani nevyžaduje ratifikace ani veto, protože se to „namaluje v Bruselu“. Tvrdí, že budou nové cesty pro tanky a milionové armády, a ptá se, proč se staví silnice a armády, když se prý Ukrajina blíží k míru a Evropa nechce válku s Ruskem.
+  citace:
+  - text: "no tak se to pěkně udělá v Bruselu, namaluje a je to platný pro všechny."
+    cas: "30:07"
+  - text: "proč se staví silnice, když Ukrajina bude mít mír s Ruskem?"
+    cas: "31:23"
+  vazby:
+  - {na: vrabel-2026-12-09-03, typ: posun}
+- id: vrabel-2026-12-10-15
+  typ: tvrzeni
+  temata:
+  - valka-nato-rusko
+  - nato-zbrojeni-militarizace
+  podtema: Scénář války s Ruskem
+  nadpis: "Opakuje: Rusko by mohlo bez jaderných zbraní denně posílat 3 000 dronů; jaderná válka je méně pravděpodobná (Vrabel, 10. 12. 2026)"
+  text: K Macronově projevu o nové éře válek (drony, roboti, AI) a k Putinovu prohlášení o ruských zásobách Vrabel opakuje scénář, že by Rusko mohlo na Evropu dlouho posílat tisíce dronů denně a že válka vůbec nemusí být jaderná.
+  citace:
+  - text: "že jsou schopní házet 3000 dronů za den"
+    cas: "36:27"
+  - text: "Myslím si, že to je menší pravděpodobnost, že by byla válka jaderná."
+    cas: "36:43"
+  osoby:
+  - {osoba: emmanuel-macron, vztah: neutralni, kontext: 'Vyzval k transformaci ozbrojených sil; Vrabel souhlasí, že nastává nová éra válek'}
+  vazby:
+  - {na: vrabel-2026-12-09-05, typ: opakovani}
+- id: vrabel-2026-12-10-16
+  typ: tvrzeni
+  temata:
+  - valka-nato-rusko
+  - digitalni-kontrola
+  podtema: Hybridní útok a blackout
+  nadpis: "Spekulace o scénáři: výpadek internetu a telefonů, válka a „probuzení ve válce“; šéfové služeb radí připravit se na 72 hodin bez elektřiny (Vrabel, 10. 12. 2026)"
+  text: |
+    Po zmínce o výpadku webů ministerstva vnitra, policie a hasičů a o útoku na 17 států USA (podle CNN údajně od umělé inteligence) a o varování šéfky MI6, aby se lidé připravili na 72 hodin bez elektřiny, Vrabel rozehrává „spekulaci“: pokud by někdo chtěl vyvolat v Evropě válku s Ruskem, výpadek sítí by lidem zabránil se domluvit, protestovat a klást odpor, a za pár dní by se probudili ve válce. Zdůrazňuje, že neříká, že se to stane, a radí si situaci předem představit podle zásady z bojového tréninku, aby člověk při děsivé situaci nezmrzl.
+  citace:
+  - text: "tak někdo bude chtít udělat v Evropě válku s Ruskem a najednou přijde útok ze strany Ruska, že najednou nebudou fungovat sociální sítě, nebude fungovat internet, nebudou fungovat telefony."
+    cas: "38:09"
+  - text: "jenom říkám prostě spekulace, co se může stát, neříkám, jestli něco takového stane"
+    cas: "38:55"
+- id: vrabel-2026-12-10-17
+  typ: postoj
+  temata:
+  - blizky-vychod
+  - politicky-system
+  podtema: Nobelova cena míru
+  nadpis: "Nobelova cena pro Navi Pillayovou: nevím, co udělala pro mír; OSN má nejsilnější kliku v Organizaci muslimských zemí (Vrabel, 10. 12. 2026)"
+  text: Ke zprávě, že Navi Pillayová převzala Nobelovu cenu míru (vedla komisi OSN, která obvinila Izrael z genocidy v Gaze), Vrabel říká, že nevěří, že bojuje za mezinárodní právo, a nevidí, co udělala pro mír. Tvrdí, že nejsilnější klikou v OSN je Organizace muslimských zemí, kterou paní zřejmě zastupuje, a proto Izrael protestuje. Žertuje, že ceny za mír dostává i Trump a že by mohl dostat i on, protože aspoň organizoval demonstrace za mír.
+  citace:
+  - text: "protože OSN má nejsilnější kliku, kterou má je Organizace muslimských zemí."
+    cas: "41:02"
+  - text: "Nevím, co udělala. Pro mír?"
+    cas: "41:21"
+  osoby:
+  - {osoba: navi-pillay, vztah: negativni, kontext: 'Podle Vrabela zřejmě zastupuje Organizaci muslimských zemí a nevidí, co udělala pro mír'}
+  - {osoba: donald-trump, vztah: neutralni, kontext: 'Zmíněn ironicky jako další držitel Nobelovy ceny míru'}
+- id: vrabel-2026-12-10-18
+  typ: postoj
+  temata:
+  - blizky-vychod
+  - konspirace
+  podtema: Gaza a Velký Izrael
+  nadpis: "V Gaze se střetává džihád se sionistickými fanatiky, kteří chtějí „velký Izrael“; oběťmi jsou obyčejní lidé (Vrabel, 10. 12. 2026)"
+  text: |
+    Vrabel říká, že už několikrát vysvětloval svůj pohled na Gazu a že ji nechce rozebírat ve zprávách. Izraelský stát označuje za řízený „sionistickými fanatiky“, kteří chtějí projekt Velký Izrael (včetně západního břehu a Ukrajiny) a podle něj i „židovskou“ světovou vládu a příchod svého mesiáše. Vedle nich staví muslimy, kteří podle něj chtějí celý svět islámský přes džihád. Oběťmi jsou prý v obou případech obyčejní lidé.
+  citace:
+  - text: "tak nesouhlasím s tím, co dělají, a už vůbec nesouhlasím s kým, co tyhle stisionistický náboženský fanatici chtějí udělat s celým světem."
+    cas: "42:30"
+  - text: "Takže tady se prostě setkává džehád a sionistický fanatici, který chtějí udělat velký Izrael."
+    cas: "43:03"
+  - text: "Samozřejmě vždycky ty obyčejní lidi, který jsou normální, jsou tam oběti."
+    cas: "43:10"
+  vazby:
+  - {na: vrabel-2026-11-28-27, typ: souhlas}
+  - {na: vrabel-2026-11-28-18, typ: souhlas}
+- id: vrabel-2026-12-10-19
+  typ: postoj
+  temata:
+  - nato-zbrojeni-militarizace
+  - politicky-system
+  podtema: Podpora zbrojení
+  nadpis: "Pistorius: 40 % podpory stačí? Vrabel – je to málo, v demokracii by se mělo poslouchat většinu, která se války bojí (Vrabel, 10. 12. 2026)"
+  text: Ke zprávě, že německý ministr obrany Pistorius označil podporu 40 % obyvatel za dostatečnou pro dodávky zbraní Ukrajině, Vrabel říká, že 40 % mu připadá docela málo. Pokud většina lidí nechce investice do obrany, protože se bojí války s Ruskem, měla by se v demokratickém systému spíš poslouchat ona.
+  citace:
+  - text: "Mně připadá 40 % lidí, že je docela málo."
+    cas: "44:12"
+  - text: "tak možná by se v demokratickém systému mělo spíš poslouchat tu většinu."
+    cas: "44:19"
+  osoby:
+  - {osoba: boris-pistorius, vztah: negativni, kontext: 'Označil podporu 40 % Němců za dostatečnou pro dodávky zbraní Ukrajině'}
+- id: vrabel-2026-12-10-20
+  typ: postoj
+  temata:
+  - valka-nato-rusko
+  podtema: Putinova tisková konference
+  nadpis: "Rusko nechce rozšiřovat válku, ale bude reagovat na útoky v Černém i Středozemním moři; Vrabel chce suverénní ČR (Vrabel, 10. 12. 2026)"
+  text: K Putinovu prohlášení, že Rusko neusiluje o expanzi, ale bude reagovat na provokace, Vrabel říká, že Rusové jsou se všemi v pohodě a nechtějí válku šířit, ale pokud je někdo napadá v Černém či Středozemním moři, budou reagovat dál. Přirovnává to ke svému vlastnímu cíli – samostatné, suverénní a funkční ČR – a žertuje, že místo zbraní by se lidem, kteří ji chtějí ničit, mohly koupit motyky a poslat je „okupovat brambory“.
+  citace:
+  - text: "No, tak jako Rusové se všema jsou v pohodě, nechtějí rozstavovat válku někam jinam."
+    cas: "45:10"
+  - text: "no ale když někdo napadá v Černém moři, když někdo napadá ve středozemním moři, když je napadají všude možně, no tak na to prostě reagují a budou reagovat dál."
+    cas: "45:15"
+  osoby:
+  - {osoba: vladimir-putin, vztah: pozitivni, kontext: 'Vrabel hájí jeho tvrzení, že Rusko jen reaguje na provokace'}
+  vazby:
+  - {na: vrabel-2026-12-08-12, typ: souhlas}
+- id: vrabel-2026-12-10-21
+  typ: predikce
+  temata:
+  - valka-nato-rusko
+  - valka-ukrajina-prubeh
+  nadpis: "Vrabel — Rusové nakonec dosáhnou svých cílů (10. 12. 2026)"
+  text: Vrabel stroze předpovídá, že Rusko při dalších útocích na svou stranu nakonec dosáhne svých cílů.
+  citace:
+  - text: "A nakonec dosáhnou svých cílů."
+    cas: "45:23"
+  predikce:
+    horizont: neurčeno
+    stav: ceka
+- id: vrabel-2026-12-10-22
+  typ: postoj
+  temata:
+  - valka-ukrajina-prubeh
+  - valka-nato-rusko
+  podtema: Trump a mírová jednání
+  nadpis: "Vrabel nevěří, že Trump za každou cenu vyjednává mír s Ruskem; může to být stejná přetvářka jako u Íránu (Vrabel, 10. 12. 2026)"
+  text: Ke zprávě o americkém návrhu zákona o obraně (omezení stahování vojáků z Evropy, bez trvalé základny v Polsku) Vrabel říká, že Trump mění stanoviska ohledně vojáků v Evropě a že mu osobně nevěří, že se snaží za každou cenu vyjednávat mír s Ruskem. Nejistě to přirovnává k jednáním s Íránem, kde prý dvakrát vyjednával mír a mezi tím napadl.
+  citace:
+  - text: "Osobně nevěřím ani Donaldu Trumpovi moc s to, že se snaží za každou cenu vyjednávat mír s Ruskem."
+    cas: "47:33"
+  - text: "Nejsem si úplně jistý, jestli to není stejná přetvářka, jako vůči Iránu"
+    cas: "47:41"
+  osoby:
+  - {osoba: donald-trump, vztah: negativni, kontext: 'Podle Vrabela může být jeho snaha o mír s Ruskem přetvářka jako u Íránu'}
+  vazby:
+  - {na: vrabel-2026-12-04-08, typ: souhlas}
+- id: vrabel-2026-12-10-23
+  typ: tvrzeni
+  temata:
+  - politicky-system
+  podtema: Trump a ekonomika USA
+  nadpis: "Opakuje: Trump zachraňuje americkou ekonomiku, ale na úkor zbytku světa (Vrabel, 10. 12. 2026)"
+  text: Vrabel opakuje, že mu musí „nechat za dobrý“, že Trump dokázal udělat věci, které zachraňují americkou ekonomiku, a že to nečekal; dodává, že je to na úkor zbytku světa a Evropy.
+  citace:
+  - text: "který zachraňují americkou ekonomiku."
+    cas: "47:54"
+  - text: "Bohužel na úkor zbytku světa."
+    cas: "48:12"
+  osoby:
+  - {osoba: donald-trump, vztah: rozporuplny, kontext: 'Pro USA podle Vrabela uspěl, na úkor zbytku světa'}
+  vazby:
+  - {na: vrabel-2026-12-09-10, typ: opakovani}
+- id: vrabel-2026-12-10-24
+  typ: tvrzeni
+  temata:
+  - valka-ukrajina-prubeh
+  - valka-nato-rusko
+  podtema: Mírová jednání
+  nadpis: "V mírových jednáních nejsou průlomy: Ukrajina chce do NATO; „bezpečnostní záruky“ jako článek 5 by mohly vést k operaci pod falešnou vlajkou (Vrabel, 10. 12. 2026)"
+  text: |
+    K Umerovovu oznámení o shodě na postupu mírových rozhovorů Vrabel nejdřív říká, že nemá rád nošení symbolů jako Z, protože si pod nimi každý představuje něco jiného, a totéž platí podle něj o slovech „bezpečnostní záruky“: Zelenský v nich vidí článek 5 a možnost operace pod falešnou vlajkou, která by vtáhla NATO do války, Rusové jen diplomatickou dohodu bez vojáků a Evropa vyslání vojáků. Tvrdí, že průlom v dohodách není, protože Ukrajina pořád chce do NATO a tlačí na Putina, zatímco Rusové NATO odmítají.
+  citace:
+  - text: "potom se udělá operace pod falešnou vlajkou a oni budou muset vstoupit do té války."
+    cas: "49:49"
+  - text: "tak tam nejsou žádný průlomy, protože Ukrajina pořád mluví o tom, že chce vstoupit do NATO."
+    cas: "50:14"
+  osoby:
+  - {osoba: volodymyr-zelenskyj, vztah: negativni, kontext: 'Podle Vrabela chce bezpečnostní záruky jako článek 5 a nechce se vzdát vstupu do NATO'}
+  - {osoba: mark-rutte, vztah: neutralni, kontext: 'Podle Vrabela také opakoval, že Ukrajina chce do NATO'}
+  vazby:
+  - {na: vrabel-2026-12-09-01, typ: posun}
+  - {na: vrabel-2026-12-08-29, typ: souhlas}
+- id: vrabel-2026-12-10-25
+  typ: predikce
+  temata:
+  - valka-ukrajina-prubeh
+  nadpis: "Vrabel — až se začnou sepisovat dohody, uvidíme, že jsme zase tam, kde jsme byli (10. 12. 2026)"
+  text: Vrabel nevěří, že by mírová jednání dospěla k reálnému pokroku; až se začnou sepisovat podmínky dohod, ukáže se prý, že se vracíme k původní situaci.
+  citace:
+  - text: "tak uvidíme, že jsme zase tam, kde jsme byli."
+    cas: "51:38"
+  predikce:
+    horizont: neurčeno
+    stav: ceka
+- id: vrabel-2026-12-10-26
+  typ: stoch-teror
+  temata:
+  - valka-ukrajina-prubeh
+  nadpis: Ukrajinci jako „nejhorší národ“ v západním světě, z nichž Vystrčil dělá „nadnárod“ (Vrabel, 10. 12.
+    2026)
+  text: |
+    V návaznosti na urážky Vystrčila za cestu do Kyjeva Vrabel říká, že z Ukrajinců dělá „nadlidi“
+    a „nadnárod“, přestože jde podle něj o „nejhorší národ“ v celém západním vyspělém světě. Odkazuje
+    na to, co Ukrajina „dělá vlastnímu obyvatelstvu“ („vyvražďování“), a na korupci. Míří na pojmenovanou
+    skupinu (národ) a je to degradující kolektivní soud, ale bez výzvy k násilí. Kontext připouští, že
+    míní spíš ukrajinský stát a režim, proto hraniční.
+  citace:
+  - text: Přitom je to nejhorší národ, který je prakticky teďkon, nemůžu říct úplně na světě, ale v celém,
+      řekněme, západním vyspělým světě. Stoprocentně.
+    cas: "22:34"
+  teror:
+    terc: Ukrajinci
+    hranicni: true
