@@ -81,6 +81,10 @@ vyroky:
     horizont: první dekáda prosince 2026 (do 10. 12.); okno do 18. 12.
     horizont_do: 2026-12-10
     stav: ceka
+    vyhodnoceni:
+    - datum: 2026-12-04
+      text: 'k 4. 12. večer (zitko-2026-12-04-41) stanné právo ani čistka nenastaly; Zítko jen spekuluje o „taškařici“ s aktivací stanného práva a tvrdí, že „jsme ve finální fázi“'
+      stav: ceka
 - id: zitko-2026-12-02-04
   typ: tvrzeni
   temata:

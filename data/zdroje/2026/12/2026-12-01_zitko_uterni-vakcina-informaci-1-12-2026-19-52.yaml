@@ -200,6 +200,10 @@ vyroky:
   predikce:
     horizont: neurčeno (EBS a QFS); MedBeds u nás „příští rok“ (2027)
     stav: ceka
+    vyhodnoceni:
+    - datum: 2026-12-04
+      text: 'k 4. 12. večer EBS nenastalo; Zítko opakuje, že musí „něco přijít“ (solární záblesk) a EBS poběží ve „třech osmihodinových smyčkách“, a QFS označuje za teprve „poslední odpočet“'
+      stav: ceka
 - id: zitko-2026-12-01-11
   typ: tvrzeni
   temata:

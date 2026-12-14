@@ -3177,3 +3177,37 @@ osoby:
   popis: Prokurátor z Göttingenu (podle Zítka), který se odvolal proti propuštění R. Fuellmicha; jméno v přepisech nejisté.
   sledovany: false
   vlastni_stranka: false
+- slug: kamala-harris
+  jmeno: Kamala Harris
+  aliasy:
+  - Harrisová
+  sledovany: false
+  vlastni_stranka: false
+- slug: nancy-pelosi
+  jmeno: Nancy Pelosi
+  sledovany: false
+  vlastni_stranka: false
+- slug: lebron-james
+  jmeno: LeBron James
+  aliasy:
+  - Lee Brown James
+  sledovany: false
+  vlastni_stranka: false
+- slug: chuck-schumer
+  jmeno: Chuck Schumer
+  aliasy:
+  - Šumer
+  sledovany: false
+  vlastni_stranka: false
+- slug: zdenka-pokorna
+  jmeno: Zdeňka Pokorná
+  aliasy:
+  - Zdíša Pokorná
+  popis: Investigativní novinářka (podle Zítka), která v bitcoinové kauze uváděla nižší částky.
+  sledovany: false
+  vlastni_stranka: false
+- slug: daniel-knights
+  jmeno: Daniel Knights
+  popis: Bývalý lékařský ředitel kliniky v Clevelandu, omluvil se očkovaným pacientům (podle Zítka).
+  sledovany: false
+  vlastni_stranka: false

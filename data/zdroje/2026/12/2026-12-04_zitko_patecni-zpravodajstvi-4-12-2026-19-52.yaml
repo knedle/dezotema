@@ -1,0 +1,461 @@
+zdroj:
+  id: 2026-12-04_zitko_patecni-zpravodajstvi-4-12-2026-19-52
+  mluvci: zitko
+  kanal: Československo TV2 (jana peterkova official 3)
+  titul: "Páteční zpravodajství 19:52 — J. D. Vance a firma Ambrosia, Bílá aliance USA–Rusko–Čína, Central Casting, atentát na Trumpa a Air Force One, Jiříkovský a bitcoiny, Trump: trest smrti pro vrahy dětí"
+  datum: 2026-12-04
+  cas: "19:52"
+  url: https://m.facebook.com/watch/?v=1656794231976127&_rdr
+  prepis: prepisy/done/2026-12-06_Československo-TV2_jana-peterkova-official-3-vysílala-živě-412-PÁTEČN.txt
+  delka: "00:47:19"
+  rezim: standard
+  poznamka: Večerní vysílání pátek 4. 12. 2026 v 19:52 (ověřeno z úvodu „Máme pátěček 4. prosince … dnes už po druhé“;
+    datum 6. 12. v názvu souboru = datum stažení). Zítko sám, střídá vlastní komentář s předčítanými zprávami. Zpracováno
+    všech 12 témat podkladů; většina se obsahově kryje s vysíláním 1. 12. 19:52 a ranním vysíláním 4. 12., proto četná
+    opakování. Vynechány přehrávané klipy (novorozeně, Kemr jako Hadák) a reklama Bewit (doprava zdarma do 7. 12., den
+    otevřených dveří 5. 12.). Zapsán stoch. teror (všechny hraniční) — Vance „popraven za zločiny proti lidskosti“,
+    vojenské tribunály pro „zrádce“ z CIA/FBI/ministerstva zahraničí, „jedinej trest“ pro politiky a lékaře, kteří se
+    nenechali očkovat. Nezapsány prosté urážky („ODS organizovaná zločinecká skupina“, „bílej koník“ Jiříkovský, „Don
+    Pablo Blažek“, „fifáci ze CIA“, „prasečkáči a mršiny“), cizí hláška „mrdat fízla, mrdat soudce“ ze Zlatého slavíka
+    (cituje ji bez schválení) a konstatování o zatýkání půl milionu členů deep state a „eliminaci“ odsouzených vrahů
+    dětí v rámci oficiálního trestu smrti. Citace a časy ověřeny v přepisu (přepis je autotitulky, místy zkomolený).
+vyroky:
+- id: zitko-2026-12-04-22
+  typ: tvrzeni
+  temata:
+  - konspirace-deep-state-qanon
+  - rodina-deti
+  podtema: J. D. Vance a Ambrosia
+  nadpis: Původní J. D. Vance vlastnil firmu Ambrosia obchodující s dětmi pro adrenochrom, byl popraven a hraje ho Paul Walker (Zítko, 4. 12. 2026)
+  text: |-
+    Zítko tvrdí, že původní Vance „nebyl příliš hodný chlapec“ a vlastnil firmu Ambrosia, v níž se obchodovalo s dětmi
+    a mučily se pro adrenochrom, proto byl „vytažen na světlo“ jako viceprezident Donalda Trumpa, „vrchního velitele
+    vojenské operace“. Adrenochrom prý stál v roce 2020 192 tisíc dolarů za 100 mg a jeho dostupnost klesá, protože
+    armáda čistí podzemní tunely, kde byly děti týrány (i na Ukrajině); lidé ožebračení Deep Statem prý byli nuceni děti
+    prodávat. Originál Vance byl podle něj popraven podle prezidentského dekretu č. 13 818 a Paul Walker, který ho hrál,
+    je naživu. Jako signál vykládá dítě s ovázanými prsty v záběru inaugurace 2025: nejdůležitější je záchrana týraných
+    dětí, kterých se prý ztrácí 8 milionů ročně.
+  citace:
+  - text: J.D. Vance, ten původní, byl nepříliš hodný chlapec a vlastnil společnost Ambrosia, kde byl předmět obchodování s dětmi.
+    cas: "03:21"
+  - text: Paul Walker, který hrál J.D. Vance, je naživu.
+    cas: "08:10"
+  osoby:
+  - {osoba: jd-vance, vztah: negativni, kontext: 'Původní Vance prý vlastnil Ambrosii, byl popraven a hraje ho Paul Walker'}
+  - {osoba: paul-walker, vztah: pozitivni, kontext: 'Herec, který prý hrál Vance, je naživu a „bude mít na Vánoce volno“'}
+  - {osoba: donald-trump, vztah: pozitivni, kontext: 'Vrchní velitel vojenské operace'}
+  vazby:
+  - {na: zitko-2026-12-01-11, typ: posun}
+  - {na: zitko-2026-11-29-19, typ: souhlas}
+- id: zitko-2026-12-04-23
+  typ: tvrzeni
+  temata:
+  - rodina-deti
+  - konspirace-deep-state-qanon
+  nadpis: Děti v porodnicích — USA na 25. místě v úmrtnosti, část dětí prý skončila na černém trhu (Zítko, 4. 12. 2026)
+  text: |-
+    Zítko opakuje, že část dětí prohlášených po porodu za mrtvé mohla skončit na černém trhu; nově uvádí, že USA jsou
+    údajně na 25. místě na světě v úmrtnosti v porodnicích (kolem 24 tisíc dětí). Podle něj jsou zdrojem unášených dětí
+    i Haiti, přírodní katastrofy a války.
+  citace:
+  - text: za novorozeněta a nemluvňata na černém trhu byla ta cena nejvyšší.
+    cas: "06:24"
+  vazby:
+  - {na: zitko-2026-11-30-01, typ: opakovani}
+- id: zitko-2026-12-04-24
+  typ: tvrzeni
+  temata:
+  - konspirace-deep-state-qanon
+  podtema: Symbolika a rituály
+  nadpis: Zlo se musí „nejdřív oznámit“ v symbolice; LeBron James v „rituálu ponížení“ (Zítko, 4. 12. 2026)
+  text: |-
+    Zítko tvrdí, že podle „zákona vesmíru“ musí pachatelé zla svůj plán nejprve sdělit — ve filmech (doporučuje
+    Sněhurku a Lovce), olympijských ceremoniálech, logách (Chrome prý tři šestky) i písních. Obrázek LeBrona Jamese
+    v „iluminátském“ outfitu s gestem vševidoucího oka vykládá jako „rituál ponížení“, který si armáda udělala
+    z „prčů“ a který se týká všech, kdo u nás podepsali smlouvu po Krajčovi v roce 2025; Trump podle něj dlouhodobě říká,
+    že symbolika bude za jejich koncem.
+  citace:
+  - text: vždycky v rámci zákona vesmíru, pokud se chystají spáchat zlo, musí vám to nejprve sdělit.
+    cas: "06:54"
+  - text: je to rituál ponížení.
+    cas: "43:40"
+  osoby:
+  - {osoba: lebron-james, vztah: rozporuplny, kontext: 'Vnímá ho spíš jako oběť „rituálu ponížení“ v iluminátském outfitu'}
+  - {osoba: donald-trump, vztah: pozitivni, kontext: 'Prý dlouhodobě říká, že symbolika bude za jejich koncem'}
+  vazby:
+  - {na: zitko-2026-12-04-11, typ: souhlas}
+- id: zitko-2026-12-04-25
+  typ: tvrzeni
+  temata:
+  - konspirace-deep-state-qanon
+  podtema: Central Casting
+  nadpis: Central Casting — „festival dvojníků“ (Harris, Biden, Pelosi) má uklidnit nižší úrovně Deep State (Zítko, 4. 12. 2026)
+  text: |-
+    Zítko opakuje, že „vše se děje v reprízách“ a lidé „už dávno popravení“ jsou dohráváni fejkovými herci; ukazuje
+    „originály“ a „fejkové“ dvojníky Kamaly Harris, Bidena („automatické pero“) a Pelosi. Show s dvojníky má podle
+    něj uklidnit „odsaslovy“ na středních a nižších úrovních, aby věřili, že se nic neděje a „páníčkové je ochrání“. Trump
+    prý říkal, že 80 % operace veřejnost neuvidí, ale nyní jsou ve finální fázi a zbylých 20 % uvidí „ať chcete, nebo nechcete“.
+  citace:
+  - text: i gejcovci, kteří byli už vyřešení a popravení dávno dopředu, tak jsou dohráváni fejkovými herci.
+    cas: "11:53"
+  - text: těch 20 % prostě ať chcete nebo nechcete, uvidíte.
+    cas: "13:44"
+  osoby:
+  - {osoba: kamala-harris, vztah: negativni, kontext: 'Prý existuje „originál“ a „fejková“ verze'}
+  - {osoba: joe-biden, vztah: negativni, kontext: '„Fejkový dědula alias automatické pero“, originál je „jestřáp modrooký“'}
+  - {osoba: nancy-pelosi, vztah: negativni, kontext: 'Prý existuje „fejková a originál“'}
+  - {osoba: donald-trump, vztah: pozitivni, kontext: 'Prý říkal, že 80 % operace veřejnost neuvidí'}
+  vazby:
+  - {na: zitko-2026-11-24-08, typ: opakovani}
+  - {na: zitko-2026-11-28-14, typ: opakovani}
+  - {na: zitko-2026-11-27-03, typ: opakovani}
+- id: zitko-2026-12-04-26
+  typ: tvrzeni
+  temata:
+  - konspirace-deep-state-qanon
+  podtema: Atentát na Trumpa
+  nadpis: Air Force One z Kataru měl být pastí na Trumpa — „kill switch“ a CIA; Trump z ní udělal past na zrádce (Zítko, 4. 12. 2026)
+  text: |-
+    Zítko převypráví zprávu, že Boeing darovaný Katarem (400 mil. USD, převzatý 4. 7. 2026) obsahoval zadní vrátka a „kill
+    switch“ nainstalované katarskou rozvědkou ve spolupráci s agenty CIA „stále nasazenými ve vládě“, takže by letoun
+    uprostřed letu zůstal bezbranný. Trump o plánu prý předem věděl (schůzka šéfa katarské rozvědky s CIA v Dauhá
+    18. 6. 2026 byla zachycena) a „proměnil jejich vražednou zbraň v past“; New York Times pak zveřejnil utajované
+    informace a administrativa si vyžádala telefonní výpisy novinářů, aby zjistila, kteří agenti je vynesli. Senátní
+    republikáni zablokovali Schumerovo uzemnění letadla a zrádci z CIA, FBI a ministerstva zahraničí jsou podle něj
+    odhalováni a čekají na vojenské tribunály. Za stejnou „pastičku“ označuje volby 3. listopadu, v nichž prý
+    hlasovaly miliony voličů nad počet obyvatel států.
+  citace:
+  - text: Trump proměnil jejich vražednou zbraň v past.
+    cas: "19:45"
+  - text: Spravedlnost se blíží, patrioti mají vše pod kontrolou.
+    cas: "20:15"
+  osoby:
+  - {osoba: donald-trump, vztah: pozitivni, kontext: 'Plán atentátu prý předem odhalil a obrátil proti útočníkům'}
+  - {osoba: chuck-schumer, vztah: negativni, kontext: 'Chtěl uzemnit Air Force One, republikáni to zablokovali'}
+  - {osoba: eva-decroix, vztah: negativni, kontext: 'Prý „zametala stopy“ u bitcoinů, stejně jako agenti CIA u Air Force One'}
+  vazby:
+  - {na: zitko-2026-11-14-06, typ: posun}
+  - {na: zitko-2026-11-15-05, typ: posun}
+- id: zitko-2026-12-04-27
+  typ: postoj
+  temata:
+  - konspirace-deep-state-qanon
+  nadpis: „Něco se stát musí“ — solární záblesk, EBS a vojenské soudy jako jediná cesta (Zítko, 4. 12. 2026)
+  text: |-
+    Zítko přejímá a čte text, že aby se lidstvo probudilo, „musí se něco stát“ (solární záblesk či podobná událost),
+    že pravdu je třeba lidem „ukázat“ prostřednictvím EBS ve třech osmihodinových smyčkách a že jde o předem
+    připravený vojenský scénář, jehož velká část už proběhla v zákulisí („koukáte na reprízu“). Zítkův závěr: systém
+    zkorumpovaný do základů nelze spravit politikou, jedinou cestou jsou vojenské stanné právo a vojenské soudy a řešení
+    „ptákovského charakteru“ kolegů z hnutí (naráží na Litoměřice) odmítá; „jsme ve finální fázi“.
+  citace:
+  - text: Vojenská cesta armády je jediná možnost.
+    cas: "27:16"
+  - text: jsme ve finální fázi.
+    cas: "27:43"
+  vazby:
+  - {na: zitko-2026-12-01-13, typ: opakovani}
+  - {na: zitko-2026-11-22-55, typ: souhlas}
+- id: zitko-2026-12-04-28
+  typ: tvrzeni
+  temata:
+  - covid-vakciny
+  nadpis: SÚKL i ŠÚKL „zatloukali“ nežádoucí účinky; omluva Daniela Knightse a krevní test politiků a lékařů (Zítko, 4. 12. 2026)
+  text: |-
+    Zítko podle Petra Kotlára tvrdí, že EMA musí vysvětlit, proč veřejnost nemá přístup k více než polovině hlášení
+    o nežádoucích účincích, a že SÚKL i slovenský ŠÚKL „selhali oba stejně“ — zatloukali výsledky, hlášení a úmrtí
+    v rámci „globálního scénáře utajování“. Omluvu rozplakaného bývalého lékařského ředitele Daniela Knightse
+    přirovnává k trapnému „nechali jsme se napálit“ Andreje Babiše. Požaduje nezávislý krevní test politiků a lékařů,
+    zda se sami nechali očkovat.
+  citace:
+  - text: zatloukali výsledky, nežádoucí účinky, hlášení, úmrtí, bagatelizovali všechno v rámci toho globálního scénáře utajování.
+    cas: "28:17"
+  osoby:
+  - {osoba: petr-kotlar, vztah: pozitivni, kontext: 'Přebírá jeho text o EMA'}
+  - {osoba: daniel-knights, vztah: rozporuplny, kontext: 'Omlouvá se očkovaným pacientům, Zítko to přirovnává k „sorry, nechali jsme se napálit“'}
+  - {osoba: andrej-babis, vztah: negativni, kontext: 'Podobně „trapně se vyvinit“ prý zkoušel i Babiš'}
+  vazby:
+  - {na: zitko-2026-11-22-47, typ: souhlas}
+  - {na: zitko-2026-11-28-10, typ: souhlas}
+- id: zitko-2026-12-04-29
+  typ: tvrzeni
+  temata:
+  - kauzy
+  podtema: Bitcoinová kauza
+  nadpis: Jiříkovský nabízí další miliardu; do bitcoinové kauzy jsou podle Zítka namočeni i soudci a policisté (Zítko, 4. 12. 2026)
+  text: |-
+    K zprávě o Jiříkovského nabídce další miliardy za dohodu o trestu Zítko opakuje, že ODS „s Brňáky“ ukradla přes
+    100 miliard v bitcoinech a zatím sedí jen Jiříkovský. Nově tvrdí, že jsou v tom „namočení až po uši“ i soudci
+    Nejvyššího soudu a krajského soudu v Brně, kteří vrátili Jiříkovskému techniku s bitcoiny, a policisté, kteří ji
+    vydali. Novinářce Zdeňce Pokorné prý od března vysvětloval, že nešlo o 3 či 12,5 mld., ale o více než 100 mld. ze
+    dvou tržišť (Nucleus Market a Sheep Marketplace, zbraně, drogy, dětská pornografie). Odbočuje k tvrzení, že každý
+    premiér měl „svého výběrčího šíbra“ (Babiš Faltýnka, Topolánek Dalíka).
+  citace:
+  - text: ODS jako organizovaná zločinecká skupina spolu s Brňáky ukradly přes 100 miliard v bitcoinech.
+    cas: "29:42"
+  - text: soudci i policisté jsou v tom namočený až po uši v tomhletom zločinu.
+    cas: "30:36"
+  osoby:
+  - {osoba: tomas-jirikovsky, vztah: negativni, kontext: 'Označen za „bílého koníka“, nabízí další miliardu'}
+  - {osoba: pavel-blazek, vztah: negativni, kontext: 'Odstoupil v květnu 2025, označen „Don Pablo Blažek“'}
+  - {osoba: martin-nejedly, vztah: neutralni, kontext: 'Hostitel narozenin, na nichž se prý Blažek schovával'}
+  - {osoba: zdenka-pokorna, vztah: negativni, kontext: 'Uváděla podle něj příliš nízké částky'}
+  - {osoba: andrej-babis, vztah: negativni, kontext: 'Prý měl „svého výběrčího“ Faltýnka'}
+  vazby:
+  - {na: zitko-2026-12-01-12, typ: posun}
+  - {na: zitko-2026-11-29-10, typ: posun}
+- id: zitko-2026-12-04-30
+  typ: tvrzeni
+  temata:
+  - konspirace-deep-state-qanon
+  podtema: QFS a finanční reset
+  nadpis: Úroveň Tier 4B / ISO 20022 — „poslední odpočet“, linky řady 800 a kvantové účty (Zítko, 4. 12. 2026)
+  text: |-
+    Zítko předčítá „bankovní informace“, že ISO 20022 je aktivní, začal „poslední odpočet“ a platební úředníci dostali
+    tajné pokyny počítat s 72hodinovou lhůtou bez varování; ministerstvo obrany a americké ministerstvo financí prý podepsaly
+    balíček zabezpečených linek řady 800 pro kvantový telefon a kvantový účet krytý zlatem a stříbrem, kam se mají vrátit
+    „nakradené peníze“. Oznámení úrovně 4B mají trvat do příštího víkendu, postupně od USA, Nizozemska, Indie, Japonska
+    a Brazílie, a jde o jednorázové spuštění bez návratu. Na rozdíl od 2. 12. (QFS „v ostrém provozu“) tak jde
+    o další posun termínu.
+  citace:
+  - text: Úroveň Tier 4B, ISO 20022 je aktivní a začal poslední odpočet.
+    cas: "32:36"
+  - text: vlak už opustil stanici a brzdy nefungují. Takže to jede.
+    cas: "33:22"
+  vazby:
+  - {na: zitko-2026-12-02-06, typ: posun}
+  - {na: zitko-2026-11-29-11, typ: opakovani}
+- id: zitko-2026-12-04-31
+  typ: tvrzeni
+  temata:
+  - konspirace-deep-state-qanon
+  podtema: Guantánamo a tribunály
+  nadpis: Armáda USA ve 360 městech čeká na Nejvyšší soud; evakuace Washingtonu a půl milionu zatčených (Zítko, 4. 12. 2026)
+  text: |-
+    Zítko tvrdí, že americká armáda je nasazena ve 360 městech a čeká na rozhodnutí Nejvyššího soudu o podvodu
+    z roku 2020 (případ „Branson“), které by vedlo k rozpuštění Kongresu a vlády a k vojenskému stannému právu.
+    Oplocení Bílého domu vykládá jako přípravu evakuace Washingtonu. „Globální vojenská aliance“ podle něj zatýká
+    a postavila před vojenské soudy více než půl milionu členů deep state a elit a tisíce dětí prý překračují hranice USA
+    na objednávku vysokých úředníků.
+  citace:
+  - text: Globální vojenská aliance zatýká a dopravuje před vojenské soudy více než půl milionu členů deep state, politických a globálních elit.
+    cas: "36:57"
+  vazby:
+  - {na: zitko-2026-11-21-17, typ: posun}
+  - {na: zitko-2026-12-04-07, typ: souhlas}
+- id: zitko-2026-12-04-32
+  typ: postoj
+  temata:
+  - konspirace-ceskoslovensko
+  - rodina-deti
+  nadpis: Trumpův dekret o trestu smrti pro vrahy dětí; české soudy jako „soukromé firmy v korporaci Česko“ a případ Čermák (Zítko, 4. 12. 2026)
+  text: |-
+    Zítko vykládá Trumpův dekret o trestu smrti pro vrahy dětí, znásilňovatele a obchodníky s lidmi jako signál, že
+    „bílí klobouci převzali kontrolu nad Bílým domem“ a že se zločinců zbavují přes stanné právo. Všechny české soudy
+    včetně Ústavního jsou podle něj „soukromé firmy v korporaci Česko, tudíž falešné“; za příklad „disproporce“ uvádí
+    podmínky pro pedofily proti 5,5 roku pro Tomáše Čermáka „za terorismus“ za kritiku „vakcinačního holokaustu“.
+    Spravedlnost má podle něj přijít přes stanné právo, nikoli ve věznicích.
+  citace:
+  - text: všechny soudy nejsou státní, … všechno jsou soukromé firmy v korporaci Česko, tudíž jsou falešné.
+    cas: "38:41"
+  - text: Jakmile jsou shledáni vinnými, jsou eliminováni. Tečka bez kompromisů.
+    cas: "40:26"
+  osoby:
+  - {osoba: donald-trump, vztah: pozitivni, kontext: 'Dekret o trestu smrti pro vrahy dětí a znásilňovatele'}
+  - {osoba: tomas-cermak, vztah: pozitivni, kontext: 'Hájí ho jako odsouzeného 5,5 roku „za terorismus“ za kritiku'}
+  vazby:
+  - {na: zitko-2026-11-22-43, typ: opakovani}
+  - {na: zitko-2026-11-22-50, typ: souhlas}
+- id: zitko-2026-12-04-33
+  typ: tvrzeni
+  temata:
+  - rodina-deti
+  nadpis: Záchrana dětí jako priorita číslo jedna — „boží děti nejsou na prodej“ (Zítko, 4. 12. 2026)
+  text: Zítko opakuje, že úkolem je především záchrana dětí a že film Sound of Freedom mohl vzniknout jen proto, že
+    se v něm neobjevil adrenochrom, „jenom pedofilie“. Děti jsou podle něj „napojeny nahoru“ a mimo vliv matrixu.
+  citace:
+  - text: číslo jedna je záchrana našich dětí, protože boží děti nejsou na prodej.
+    cas: "20:50"
+  vazby:
+  - {na: zitko-2026-12-01-13, typ: opakovani}
+- id: zitko-2026-12-04-34
+  typ: predikce
+  temata:
+  - konspirace-deep-state-qanon
+  nadpis: Zítko — oznámení Tier 4B/QFS potrvají do příštího víkendu, 72hodinová lhůta bez varování (4. 12. 2026)
+  text: Podle předčítané zprávy začnou oznámení úrovně 4B a spuštění kvantového finančního systému v nejbližších hodinách
+    a potrvají do příštího víkendu, postupně od USA, Nizozemska, Indie, Japonska a Brazílie; platební úředníci prý mají
+    počítat s 72hodinovou lhůtou bez varování a bez návratu.
+  citace:
+  - text: vlak už opustil stanici a brzdy nefungují.
+    cas: "33:22"
+  - text: budou mít 72 hodinovou lhůtu bez předchozího varování.
+    cas: "33:13"
+  vazby:
+  - {na: zitko-2026-11-29-12, typ: posun}
+  - {na: zitko-2026-12-02-06, typ: posun}
+  predikce:
+    horizont: do příštího víkendu (12.–13. 12. 2026)
+    horizont_do: 2026-12-13
+    stav: ceka
+- id: zitko-2026-12-04-35
+  typ: predikce
+  temata:
+  - konspirace-deep-state-qanon
+  nadpis: Zítko — „finální fáze“ — zbylých 20 % operace bude viditelných (4. 12. 2026)
+  text: Tvrdí, že jsou ve finální fázi vojenské operace, v níž zbylých 20 %, které veřejnost dosud neviděla, uvidí
+    „ať chce, nebo nechce“.
+  citace:
+  - text: teď jsme v té fázi finální, že těch 20 % prostě ať chcete nebo nechcete, uvidíte.
+    cas: "13:41"
+  vazby:
+  - {na: zitko-2026-11-27-03, typ: opakovani}
+  predikce:
+    horizont: neurčeno („finální fáze“)
+    stav: ceka
+- id: zitko-2026-12-04-36
+  typ: predikce
+  temata:
+  - konspirace-deep-state-qanon
+  nadpis: Zítko — „něco se stát musí“ (solární záblesk) a EBS ve třech osmihodinových smyčkách (4. 12. 2026)
+  text: Přejímá text, že se musí stát událost (solární záblesk či podobná), aby se svět probudil, a že lidem bude pravda
+    ukázána prostřednictvím EBS ve třech osmihodinových smyčkách.
+  citace:
+  - text: musí se něco stát, ať už to budou jmenovat solární záblesk nebo něco podobného, aby se svět probudil.
+    cas: "24:05"
+  vazby:
+  - {na: zitko-2026-12-01-13, typ: opakovani}
+  predikce:
+    horizont: neurčeno
+    stav: ceka
+- id: zitko-2026-12-04-37
+  typ: predikce
+  temata:
+  - konspirace-deep-state-qanon
+  nadpis: Zítko — rozhodnutí Nejvyššího soudu USA povede k rozpuštění Kongresu a vlády a stannému právu (4. 12. 2026)
+  text: Armáda čeká na rozhodnutí Nejvyššího soudu v případu „Branson“, které by vedlo k rozpuštění Kongresu a vlády
+    a nastolení vojenského stanného práva; Washington se prý připravuje na evakuaci.
+  citace:
+  - text: spouštěč je v případu Branson, který by vedlo k rozpuštění kongresu a vlády … k nastolení vojenského stanného práva
+    cas: "36:05"
+  vazby:
+  - {na: zitko-2026-11-22-55, typ: opakovani}
+  predikce:
+    horizont: neurčeno
+    stav: ceka
+- id: zitko-2026-12-04-38
+  typ: predikce
+  temata:
+  - konspirace-deep-state-qanon
+  podtema: Guantánamo a tribunály
+  nadpis: Zítko — vojenské tribunály pro zrádce z CIA, FBI a ministerstva zahraničí se připravují (4. 12. 2026)
+  text: Tvrdí, že pro zrádce z CIA, FBI a ministerstva zahraničí spolupracující s Katarem i „všechny gaunery“ se
+    připravují vojenské tribunály a důkazy jsou „neprůstřelné“.
+  citace:
+  - text: Připravují se nejenom pro ně, ale pro všechny gaunery vojenské tribunály.
+    cas: "19:32"
+  vazby:
+  - {na: zitko-2026-12-04-07, typ: souhlas}
+  predikce:
+    horizont: neurčeno
+    stav: ceka
+- id: zitko-2026-12-04-39
+  typ: predikce
+  temata:
+  - kauzy
+  nadpis: Zítko — bitcoinová kauza se u nás vyřeší „v rámci speciální vojenské operace“ a „nebude to tak dlouho trvat“ (4. 12. 2026)
+  text: Předpovídá, že i u nás se bitcoinová kauza a podobné věci budou řešit v rámci vojenské operace a že to nebude
+    dlouho trvat.
+  citace:
+  - text: i u nás se určitě budou tyhle ty věci v rámci speciální vojenské operace řešit a nebude to tak dlouho trvat.
+    cas: "32:18"
+  predikce:
+    horizont: neurčeno („nebude to tak dlouho trvat“)
+    stav: ceka
+- id: zitko-2026-12-04-40
+  typ: predikce
+  temata:
+  - konspirace-deep-state-qanon
+  nadpis: Zítko — Paul Walker a další „dubleři“ budou mít na Vánoce volno a objeví se v pořádku (4. 12. 2026)
+  text: Očekává, že Paul Walker bude mít „na Vánoce volno“ a on i mnozí další se objeví v pořádku po ochraně svědků.
+  citace:
+  - text: takže ten evidentně bude mít na Vánoce volno.
+    cas: "02:52"
+  vazby:
+  - {na: zitko-2026-12-02-01, typ: opakovani}
+  - {na: zitko-2026-12-01-11, typ: opakovani}
+  predikce:
+    horizont: Vánoce 2026
+    horizont_do: 2026-12-25
+    stav: ceka
+- id: zitko-2026-12-04-41
+  typ: predikce
+  temata:
+  - konspirace-deep-state-qanon
+  podtema: Atentát na Trumpa
+  nadpis: Zítko — možná „taškařice“ s aktivací stanného práva, i atentát na Trumpa (4. 12. 2026)
+  text: Hypoteticky uvažuje, že se chystá aktivace stanného práva a možná i (inscenovaný) atentát na Trumpa, aby lidem
+    „ukázali“, že se to může stát; čtený text dodává, že Trumpa bude možná nutné „opticky odstranit ze scény“.
+  citace:
+  - text: možná se chystá událost i atentát na Donalda Trumpa tak, aby … se něco takového může udát a stát a je to jedna z možných variant dalšího vývoje.
+    cas: "09:11"
+  - text: V určitém okamžiku bude zřejmě nutné možná Trumpa na určitou dobu opticky odstranit ze scény.
+    cas: "26:33"
+  vazby:
+  - {na: zitko-2026-11-15-05, typ: posun}
+  predikce:
+    horizont: neurčeno („jedna z možných variant“)
+    stav: ceka
+- id: zitko-2026-12-04-42
+  typ: stoch-teror
+  temata:
+  - konspirace-deep-state-qanon
+  podtema: Guantánamo a tribunály
+  nadpis: J. D. Vance „už byl popraven za zločiny proti lidskosti“ (Zítko, 4. 12. 2026)
+  text: Zítko souhlasně líčí, že originál Vance byl popraven za zločiny proti lidskosti podle prezidentského dekretu,
+    a že ti, kdo spáchali zločiny na dětech a vyráběli adrenochrom, „dostávají role, které jim nejsou příjemné“.
+    Jde o souhlasné líčení popravy pojmenované osoby, proto hraniční.
+  citace:
+  - text: J.D. Vance, originál, … už byl popraven za zločiny proti lidskosti a podle prezidentského dekretu číslo 13.818.
+    cas: "07:40"
+  teror:
+    terc: J. D. Vance
+    hranicni: true
+  osoby:
+  - {osoba: jd-vance, vztah: negativni, kontext: 'Souhlasné líčení jeho údajné popravy'}
+  vazby:
+  - {na: zitko-2026-12-01-15, typ: opakovani}
+- id: zitko-2026-12-04-43
+  typ: stoch-teror
+  temata:
+  - konspirace-deep-state-qanon
+  podtema: Guantánamo a tribunály
+  nadpis: Vojenské tribunály pro „zrádce“ z CIA, FBI a ministerstva zahraničí i „všechny gaunery“ (Zítko, 4. 12. 2026)
+  text: Zítko v souvislosti s Air Force One a Katarem souhlasně předčítá, že se pro „zrádce“ z CIA, FBI a ministerstva
+    zahraničí i pro „všechny gaunery“ připravují vojenské tribunály. Terč je vymezen institucionálně a trest není
+    konkretizován, proto hraniční.
+  citace:
+  - text: Zrádci … CIA, FBI a ministerstva zahraničí, kteří spolupracovali s Katarem, jsou odhalováni. Připravují se nejenom pro ně, ale pro všechny gaunery vojenské tribunály.
+    cas: "19:23"
+  teror:
+    terc: Zrádci z CIA, FBI a ministerstva zahraničí
+    hranicni: true
+  vazby:
+  - {na: zitko-2026-12-04-21, typ: opakovani}
+- id: zitko-2026-12-04-44
+  typ: stoch-teror
+  temata:
+  - covid-vakciny
+  podtema: Guantánamo a tribunály
+  nadpis: Politici a lékaři, kteří se nenechali očkovat a „vojebali lidi“ — „jedinej trest“ ve stanném právu (Zítko, 4. 12. 2026)
+  text: Zítko požaduje krevní test politiků a lékařů a o těch, kdo očkování propagovali, ale sami se nenechali píchnout,
+    říká, že je pro ně „v rámci vojenského stanného práva jedinej trest“. Terč je vymezen jako široká skupina a trest
+    jen naznačen, proto hraniční.
+  citace:
+  - text: pokud se píchnout nedali a vojebali lidi, je tam v rámci vojenského stanného práva jedinej trest.
+    cas: "41:39"
+  teror:
+    terc: Politici a lékaři propagující očkování
+    hranicni: true
+  vazby:
+  - {na: zitko-2026-11-22-59, typ: opakovani}
+  - {na: zitko-2026-11-21-23, typ: opakovani}
