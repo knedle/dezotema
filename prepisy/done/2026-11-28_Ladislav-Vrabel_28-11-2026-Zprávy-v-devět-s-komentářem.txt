@@ -1,0 +1,2283 @@
+================================================================================
+METADATA
+================================================================================
+Titul:        28. 11. 2026 - Zprávy v devět s komentářem
+Kanál:        Ladislav Vrabel
+URL:          https://www.facebook.com/100087923704145/videos/1674537447452322
+Datum videa:  2026-11-28
+Zpracováno:   2026-12-04 19:19:46
+Jazyk:        cs
+Délka:        01:17:25
+Zhlédnutí:    2 719
+Popis:        28. 11. 2026 - Zprávy v devět s komentářem
+================================================================================
+VÝKON
+================================================================================
+Zařízení:     gpu (CUDA)
+Stahování:    0s
+Přepis:       4m 36s
+Rychlost:     16.8x realtime
+Celkem:       4m 36s
+================================================================================
+PŘEPIS
+================================================================================
+
+[00:07] Teď vás ani neslyším, pustili jste to? Vážení přátelé, koukám, že tu máme maličký problém, co se týče jednoho vokinka, tak doufám, že nám ho odejde svojí to vokinko. Přeju vám hezký večer, dneska máme, Zuzko, kolikátýho máme asi tak zhruba?
+[03:15] Zhruba 28. sobotu.
+[03:18] 27. 11.
+[03:23] 28.
+[03:25] 28.
+[03:28] Tak 28.
+[03:29] pardon 28.
+[03:31] listopadu roku 2026, 1. hodin, sobota a vítám vás u Večerních zpráv. Omlouvám se, jestli budu mít špatný internet.
+[03:39] Maličko, maličko jsem na benzínce, kde je trošku špatný zvuk, špatný internet, ale snad to zvládneme. Tak, Zuzko, pojďme na zprávy.
+[03:49] Snad to bude dobrý. Od 29. listopadu se začnou uplatňovat požadavky emisní normy Euro 7 pro nově schválované typy osobních automobilů a dodávek. Norma zavádí palubní monitorování emisí,
+[04:04] které může při dlouhodobém neodstranění závady omezit výkon vozidla či znemožnit jeho nastartování. Reguluje také emise částic a zbrst a později i odtěr pneumatik. Pro všechna nově registrovaná osobní auta a dodávky začne norma platit od zítřka pro nákladní autobubli postupně od roku 2028.
+[04:29] Nové požadavky mohou zvýšit ceny vozidel až o 10 000 Kč. Stávajících vozidel se prý zpětně táto norma nedotkná.
+[04:39] Výborně, skvělý, tak zpráva myslím, že netřeba by měla komentář. Pojďme na další zprávu.
+[04:46] Ach jo.
+[04:49] Dnes informoval britský deník The Telegraph s odvolaním na vojenské zdroje, že Volodymyr Zelenský vydal rozkaz k úplnému zničení Krymského mostu.
+[05:02] Ukrajinského zbrojené síly mají připravovat teda další útoky na zbývající časti ještě nepoškozeného mostu.
+[05:09] Při předchozím útoku 18.11. se zřítila část čtyřproudové vozovky, včetně nostré konstrukce a zřítila se do kertského průlivu.
+[05:20] K útoku měly být tenkrát využity bezpilotní prostředky a řízené střely, včetně ukrajinských střel Neptun, které měly zasáhnout zesilenou část železničního mostu.
+[05:33] Tak už víme, jak to tam vlastně bylo. Toho 18.11.
+[05:40] Tak je těžko říct, co k tomu říct. Válka pokračuje, Volodymyr Zelenský eskaluje a chce zničit celý kertský most.
+[05:50] Tenhle příběh je tady od doby, kdy Friedrich Merz ještě nebyl kancléřem Německa.
+[05:56] Ten přišel s tím, že to by byla jeho hlavní strategie, rozbít tenhle most, aby rusové nemohli přes Krym zásobovat svoji armádu.
+[06:05] Takže evidentně Volodymyr Zelenský ve spolupráci s Friedrichem Mercem a ve spolupráci s Evropany ví, jak eskalovat tuhletu válku ještě dál.
+[06:16] To je asi celý, co k tomu můžu říct.
+[06:18] Ukrajina využívá izraelský systém Hisky kvůli omezením Star Shield s odvoláním Ned Wall Street, že některé ukrajinské dronové jednotky využívají tenhle izraelský systém jako alternativu k Star Shieldu společnosti Space X kvůli údajnému rychlostnímu omezení.
+[06:43] Tenhle systém měl by využít také při útoku na Krymský most.
+[06:49] Tak ono nejde o údajné omezení rychlosti.
+[06:53] Elon Musk to komentoval a řekl, že ty jeho systémy nikdy nebyly používané, nikdy nebyly určené k tomu, aby byly používané k vojenským účelům.
+[07:07] Takže ukrajinci můžou používat Starlink, mohou používat i Star Shield, ale když ho používají k navádění raket, tak se v určitý rychlosti kilometrů za hodinu, myslím, rakety sníží rychlost přenosu tak, aby nebylo možné používat tyhle systémy americké k navádění raket k útokům na ruský území.
+[07:32] Takže ukrajinci používají teď kon izraelský a je to zajímavé, protože my můžeme vidět, že celá tato válka, že se nám tady sjednocují bývalé mocnosti, které byly spojené s hitlerovským Německem proti, řekněme, ruské federaci, ale je pravda, že tam přibylo pár zajímavých kousků, který prostě s Hitlerem nestály.
+[07:57] No tak samozřejmě jednu z těch prvních rolí tam hraje Německo, Ukrajina, to je jasný, ale najednou se nám tam přidali i spojený státy, který to vlastně vyprovokovali, který byli na straně vítězů v druhý světový válce, najednou tam máme Francii, Británii a máme tam zajímavě i Izrael.
+[08:16] A to je zajímavé, protože v roce 2018 americký kongres zakázal vyzbrojovat ukrajinskou armádu a to kvůli tomu, že prohlásil Azov za neonacistický pluk a Azov byl součástí ukrajinské armády a je samozřejmě.
+[08:34] Takže americký kongresmeni teď řekli, ne, ne, ne, Azov je, to jsou neonacistický, my je nebudeme vyzbrojovat a to vyzbrojování převzala především Kanada a Izrael.
+[08:45] A Izrael dodával ukrajinské armádě třeba pistole, takže to je zajímavé, jak si hezky rozumí, jak se hezky zapomnělo na to, co bylo ve druhé světové válce a přestože to na Ukrajině pokračuje dál,
+[08:57] tak i ty mocnosti, které byly na té druhé straně ve druhé světové válce a měly by si pamatovat ty problematiky spojené se svastikami, zákovými křížemi, pardon, ne se svastikami, ale zákovými kříži,
+[09:13] s Adolfem Hitlerem nebo se Štěpánem Banderou, měly by si to pamatovat, jak si to zjevně nepamatují a dokonce i Izrael, který vzniknul jako následek holokaustu v podstatě,
+[09:24] kdy se celý svět dohodl, že vytvoří pro židy, kteří byli pro následování a vyvražďování druhé světové válce, že vytvoří samostatný stát,
+[09:34] tak i Izrael na straně Ukrajiny vlastně v tom, co by se dalo nazvat nějakým nacistickým nebo pokračováním toho nacismus druhé světové války,
+[09:50] minimálně z určité části, ano. Takže to je zajímavá věc, že teďko Izrael takhle silně vyzbrojuje Ukrajinu.
+[09:59] Včera proběhl telefonický rozhovor mezi italskou premiérkou Giorgio Meloniou a Volodymirem Zelenským.
+[10:06] Meloniou mu podle vyjadření italské strany vytkla provedení útoku v libyské Bengázi bez předchozí koordinace s partnery.
+[10:15] Podle denníku Folio a Fat Quadratio nějaký se Zelenský omluvil za neinformování října o plánováné operaci
+[10:26] a objasnil své předchozí výroky, které vyvojaly pochopnosti na italské straně.
+[10:38] Včera ve správě, že Volodymyr Zelenský byl právě ze strany Meloniou,
+[10:44] že na něj ukázala prstem na tom samitu Evropské unie a že si stěžovala na to,
+[10:49] že Volodymyr Zelenský rozšiřuje válku mimo území na další teritoria, konkrétně na Líby.
+[10:54] Volodymyr Zelenský na to odpověděl tak, že ukrajinská armáda by si v žádném případě nikdy nedovolila
+[11:01] podniknout nějakou vojenskou operaci na území cizího státu,
+[11:07] aniž by to předem měla schválené od vlády toho státu.
+[11:11] Podle toho, co jsem slyšel dneska od ministra zahraničních věcí italského,
+[11:17] tak to vypadá, že Volodymyr Zelenský lže, že Ukrajina nebyla dohodnutá s žádnou částí Libie,
+[11:23] protože libyjská vláda to taky popřela.
+[11:27] A uvidíme, jak to bude pokračovat dál, jestli to někam vyšumí do prázdna
+[11:33] a Ukrajina dál bude podnikat svoji obranu na území dalších států,
+[11:40] nebo kam se to bude vyvíjet.
+[11:41] Podle mojho názoru, prostě Ukrajina má právo se bránit,
+[11:45] ale má právo se bránit na území svojeho státu,
+[11:48] ale nerozumím tomu, jak se může bránit na území Libie,
+[11:52] když tam není napadaná.
+[11:53] To mi prostě úplně není jasné.
+[12:04] Tak dneska proběhalo zase rozsáhlé zájemné vzdušné útoky
+[12:10] mezi Ukrajinou a Ruskou federací.
+[12:14] A ministr zahraničí Ukrajiny Andrii Sibyha uvedl,
+[12:19] že Kiev teď čeká na reakci Moskvy a na reakci na jejich návrh
+[12:24] příměří v Černém moři.
+[12:27] Zastavení útoku na ruskou ropnou infrastrukturu
+[12:31] podmiňuje příměřím v energetickém sektoru.
+[12:35] No, tak určitě po tom, co teďkon veřejně řekl,
+[12:40] že chce změnčit kerycký most,
+[12:42] na cimpr-campr ho rozbít,
+[12:43] tak určitě rusové budou hledat teďkon možnosti,
+[12:46] jak uzavírat nějaká příměří.
+[12:47] To jsem si úplně mohl udělat.
+[12:52] Moc to nemyslím.
+[12:53] Teď jsem poslouchal zrovna poslední vyjádření
+[12:55] Sergeja Lavrova, kde mluvil o Evropanech
+[12:58] a před chvíl jsem to poslouchal
+[13:00] a Sergej Lavrov řekl, že Evropaní chtějí jenom,
+[13:04] aby Rusko udělalo příměří,
+[13:06] aby mohli potom hned vyzbrojit Ukrajinu
+[13:09] a rozmístit tam svoje vojenské jednotky,
+[13:13] udělat tam vojenské základny
+[13:14] a že už se těm ani netají.
+[13:16] Tak myslím si, že prostě,
+[13:19] tak jak slyším Sergeja Lavrova,
+[13:20] ten už si vůbec nebere servítky úplně otevřeně,
+[13:23] říká ty věci, jak jsou
+[13:25] a už tam neslyším ani takové to,
+[13:27] co bylo ještě v těch amerických předvolbách
+[13:29] v té předvolebním období,
+[13:31] nějaká taková, že Donald Trump je mírotvůrce
+[13:33] a tak dále, už to neslyším.
+[13:34] Myslím si, že Rusové už úplně na otevřeně
+[13:36] a na tvrdo říkají, jak věci jsou
+[13:38] a mně připadá, že to znamená,
+[13:40] že jsou blíž ke konfliktu,
+[13:42] k otevřenému konfliktu.
+[13:43] A nemyslím si, že budou chtít teďko udělat...
+[13:46] Rusové vždycky chtějí udělat příměří,
+[13:49] vždycky chtějí udělat diplomatický příměří,
+[13:51] ale stejně jsme to viděli
+[13:53] i v tom Šenzenu,
+[13:56] kde Rusové řekli,
+[13:57] kde Vladimír Pukin řekl,
+[13:58] ano, my jsme byli připravení s Ukrajinou
+[14:00] udělat příměří nějaké,
+[14:02] ale jako po tom, co tady zautočili na...
+[14:04] Tak nevím, jestli to byl Karický most,
+[14:06] nebo co udělali za útoky na ruskou ropnou infrastrukturu,
+[14:09] nebo to, co udělali ve volbách,
+[14:11] že útočili na volební místnosti,
+[14:13] tak to prostě skončilo.
+[14:14] A Rusové taky prostě nebudou
+[14:16] neustále v té pozici,
+[14:18] že budou čekat, jestli milost...
+[14:21] ...
+[14:21] ...
+[14:22] ...
+[14:22] Přijde z nějakého příměří.
+[14:26] Možná se o tom bude jednat,
+[14:28] možná se o tom ani jednat nebude,
+[14:29] ale jestli Volodymyr Zelenský
+[14:31] bude utočit na civilní cíle,
+[14:33] což je třeba Karický most,
+[14:35] tak jako nevěřím tomu,
+[14:36] že by nějaký příměří se udělalo.
+[14:39] Samozřejmě rozumím tomu,
+[14:40] že Ukrajinci chtějí vyvážet obilí
+[14:41] a že potřebují vyvážet přes Černý moře,
+[14:45] protože po železnici vyvezou
+[14:47] desetinu toho, co vyvezou přes Černý moře,
+[14:49] nemají kšeft, nemají biznis,
+[14:52] to obilí jim tam se kazí a hněje,
+[14:56] oni ho potřebují vyvážet přes Černý moře,
+[14:57] ale nemyslím si,
+[14:59] že to bude fungovat tak,
+[15:00] že Ukrajinci budou teď potápět
+[15:03] ruský lodě v Libii, ve Finsku
+[15:05] a pak řeknou,
+[15:05] hele, ale udělejte nám tady koridor
+[15:07] v Černém moře,
+[15:07] jak můžeme vyvážet obilí,
+[15:09] jak máme co prodávat,
+[15:10] jak máme víc peněz.
+[15:11] To si myslím, že úplně nedopadne.
+[15:14] Taky se obávám.
+[15:16] Maďarský denník,
+[15:17] Maďar Hang informoval
+[15:19] o zrušení tříletého zákazu
+[15:22] vstupu a pobytu
+[15:24] v řengenském prostoru
+[15:25] pro Roberta Maďara Brovdyho,
+[15:28] velitele ukrajinských bezpilotních systémů.
+[15:32] Zákaz byl zaveden v srpnu 2025
+[15:35] v reakci na ukrajinské útoky
+[15:37] na ropovod družba,
+[15:39] s nimiž maďarské úřady Brovdyho spojovali.
+[15:42] Ke zrušení opatření
+[15:43] došlo teď po změně
+[15:46] v cele vlády,
+[15:48] protože Petr Maďar
+[15:50] zastává vůči Ukrajině
+[15:52] vstřícnější postoj
+[15:53] než jeho předchůdce.
+[15:57] Super.
+[15:58] Taky jsem vám říkal,
+[15:59] že Petr Maďar
+[16:02] a náš poslanec,
+[16:05] který ho nebudu jmenovat,
+[16:06] který ho opravdu zbožňují,
+[16:08] že nevím, který z nich dvou je horší.
+[16:10] A že teprve uvidíme,
+[16:12] až půjde Evropa do války,
+[16:13] jak se vyrobí Petr Maďar.
+[16:14] Ale Petra Maďara už jsme maličko viděli.
+[16:17] Dostal funkci premiéra,
+[16:18] vyhrál volby,
+[16:20] okamžikě odstřelil prezidenta
+[16:23] výhruškou,
+[16:23] že si neodstoupí do desetí dnů,
+[16:25] takže ho nechají odvolat,
+[16:27] což je dost netradiční,
+[16:29] aby si vzali kompletně celou moc.
+[16:31] Nechal zavřít,
+[16:33] myslím, že bratra Viktora Orbána,
+[16:35] nebo koho nechal zavřít,
+[16:36] a jeho přítelkyni.
+[16:37] Ano.
+[16:38] Mluví se o tom,
+[16:40] že se snaží dostat do vězení
+[16:42] Viktora Orbána,
+[16:44] o jakým způsobem podved Maďary,
+[16:47] že hned šel do Evropské unie,
+[16:49] aby získal z Evropské unie fondy,
+[16:52] tak podepsal Evropské unie,
+[16:55] co potřebovala ohledně Ukrajiny,
+[16:58] ohledně vstupu do Evropské unie,
+[16:59] což Viktor Orbán bránil,
+[17:02] zuby nechty.
+[17:03] No a teď se podívejte
+[17:04] na jednou dronář,
+[17:06] nejznámější,
+[17:08] který mu v České republice
+[17:09] dělají samozřejmě
+[17:10] velkou reklamu,
+[17:11] seznam zprávy a novinky
+[17:12] a podobné nesmysly,
+[17:14] tak na jednou je to taková
+[17:16] velevážená osoba,
+[17:17] že o něm musí všechny média psát,
+[17:19] že mu umožnili vstup
+[17:21] do šengenského prostoru.
+[17:22] Tak se máme na co těšit
+[17:23] v šengenském prostoru,
+[17:25] protože to vypadá,
+[17:26] že teď konky vysloužilí,
+[17:29] na Ukrajině a vysloužili si tam jméno,
+[17:31] tak teď kon budou chodit
+[17:33] do Evropské unie
+[17:34] a budou si tady žít
+[17:35] jako králové médii
+[17:36] a o nich budou psát
+[17:36] jako o nějakých hrdinech
+[17:38] a vidíme, jak budou fungovat
+[17:40] v Evropské unii,
+[17:41] jak budou fungovat
+[17:42] třeba v České republice.
+[17:47] Ruská společnost Gazprom
+[17:49] a turecká státní společnost Botaz
+[17:52] podle dostupných informací
+[17:56] prodloužily o tři roky smlouvu
+[17:59] na dodávky zemního plynu
+[18:01] do Turecka
+[18:01] při zachování stávajících objemu
+[18:04] a smlouvných podmínek.
+[18:06] Strany se rovněž dohodly
+[18:07] na dodávka z kapelněného zemního plynu
+[18:09] od ruské společnosti Novatek.
+[18:12] Podle ruského vicepremiéra
+[18:14] Aleksandra Novaka,
+[18:15] který dohodu oznámil,
+[18:18] v Istambulu
+[18:19] budou dodávky LGN
+[18:21] zahájeny 1.1.2027
+[18:25] z možností postupného navišování
+[18:27] jejich objemu.
+[18:31] Ale ten Erdogan,
+[18:33] ten bruslí jako Dominik Hašek.
+[18:35] Chvilku v Rusku, chvilku proti Rusku,
+[18:37] chvilku v Rusku, chvilku proti Rusku.
+[18:39] A docela mu to jde.
+[18:41] Podívejte, země, která je v NATO,
+[18:43] druhá největší armáda v NATO,
+[18:44] a najednou od Ruska dostává levný plyn.
+[18:48] Dlouhodobé kontrakty.
+[18:49] A jak to jde najednou?
+[18:51] To je zajímavý.
+[18:51] Takovýhle spojenec.
+[18:53] A my tady,
+[18:55] no tak včera jsme to měli ve zprávách,
+[18:58] jak jsme my tady, že jo.
+[18:59] Nám hrozí, že nám dojde plyn,
+[19:01] lidi netopí,
+[19:02] protože si to nemůžou dovolit.
+[19:04] Jsme jako v nějakém středověku.
+[19:06] Lidi mrznou doma,
+[19:07] ale politicky je to správný.
+[19:10] Ale ten špatný Erdogan,
+[19:12] ten teďka bude dostávat od Ruska plyn.
+[19:14] Stejně tak jako ten strašný vůčič,
+[19:16] který si vyjednal pro srbsko levný plyn.
+[19:18] Tak to my ne.
+[19:19] My to víme totiž už od roku 2015
+[19:22] z knižky Tomia Okamory
+[19:24] umění vládnout,
+[19:26] že se musíme ruského plynu zbavit.
+[19:28] A dneska jsem nad tím přemýšlel
+[19:30] takový ten příběh,
+[19:33] že Rusko vlastně udělalo
+[19:35] tu plnohodnotnou invazy na Ukrajinu.
+[19:38] A my na základě toho
+[19:40] teďka nenávidíme Rusko.
+[19:41] Protože u nás ta nenáviz vůči Rusko
+[19:43] je úplně šílená.
+[19:44] A představte si, kdyby celý svět
+[19:46] takhle nenáviděl,
+[19:46] nebo celý okolí takhle nenávidělo
+[19:48] Českou republiku
+[19:49] a všichni chtěli s Českou republikou válčit.
+[19:52] Tak to byste se taky báli, že jo?
+[19:53] To bychom se taky báli.
+[19:54] A takhle to má Rusko.
+[19:56] A Sergej Lavrov o tom mluvil,
+[19:57] že to je úplně šílený.
+[19:59] Ta nenávist proti Rusku
+[20:00] teďka nepustili do Kanady
+[20:01] paraolympičky, že jo?
+[20:02] O tom taky mluvil.
+[20:04] A že ta protiruská nenávist,
+[20:05] že je naprosto šílená.
+[20:07] Japonci, kteří teďkon zbrojí
+[20:09] na hranicích východních s Ruskem, že jo?
+[20:13] Tak jsem nad tím přemýšlel
+[20:16] a ono se to tváří v těch médiích
+[20:18] a ty politici to předávají jako
+[20:21] Rusové přišli na Ukrajinu
+[20:23] a proto mi je nenávidíme.
+[20:25] Tak jsem si říkal,
+[20:26] jak to bylo vlastně u nás v České republice.
+[20:28] A pak jsem si vzpomněl
+[20:29] na ty vrběkice,
+[20:31] na tu kauzu vrběkice.
+[20:32] A vzpomněl jsem si na ten parlament,
+[20:33] jak celý den parlament jednal o tom,
+[20:36] jak to Rusko, Rusko, Rusko
+[20:38] a tedy jeden projev protiruskej za druhým,
+[20:40] si to pamatuju jak dneska,
+[20:41] to bylo v době covidu,
+[20:42] to bylo samozřejmě před tím,
+[20:43] než Rusové přišli na Ukrajinu.
+[20:45] Když jsme s manželkou byli v Praze,
+[20:46] byli jsme tenkrát zrovna s kůkama
+[20:48] a holkama ze chcípl pés.
+[20:50] A poslouchali jsme to a říkal jsem,
+[20:52] to byla dokonce snad nějaká demonstrace,
+[20:54] ten den, mám takový pocit.
+[20:56] A říkal jsem, to je to nyní možný,
+[20:58] slyšíš to taky,
+[20:59] jako tolik nenávistky v tom parlamentu,
+[21:02] takovýhle proslově,
+[21:03] jak nějaký, jak 50. léta za Bolševika,
+[21:05] akorát, že na druhou stranu.
+[21:07] Takže ono to není úplně tak,
+[21:09] že ta protiruská nenávist
+[21:11] začala potom,
+[21:12] co Rusové přišli na Ukrajinu.
+[21:14] Čista jasná.
+[21:15] Ne, he, ta protiruská nenávist
+[21:17] se tady budovala pěkně roky.
+[21:19] Roky, roky před tím.
+[21:20] A to, že Rusové přišli na Ukrajinu,
+[21:23] to je prostě následek toho,
+[21:24] že viděli, že tady všechny země
+[21:27] okolo nich mluví o nenávistky
+[21:28] a v zbrojí
+[21:30] a v těch zbrojních materiálech
+[21:32] se píše o tom,
+[21:33] že Rusko je nepřítel
+[21:34] a samozřejmě jejich tajný služby věděli,
+[21:36] že se něco takového chystá.
+[21:39] Takže jenom prostě,
+[21:40] aby člověk viděl trošičku souvislosti.
+[21:42] OK, pojďme dál od Dominika Haška.
+[21:46] Od Dominika Haška.
+[21:49] Dominik Hašek,
+[21:50] ten to zjistil samozřejmě až pozdějící,
+[21:52] protože ten tou dobou,
+[21:53] kdy už Tomio Okamura věděl,
+[21:55] že je potřeba zbavit se ruského plynu
+[21:57] a předal o tom ve svojí knížce,
+[21:59] tak Dominik Hašek ještě sbíral rublie
+[22:01] v Dynamu.
+[22:03] V Dynamu nebo v čem to hrál,
+[22:05] nebo v hrudý vězdě,
+[22:06] nebo nevím, kde to hrál.
+[22:07] Tam korčukoval za sovětský svaz,
+[22:10] teda za Rusko, pardon.
+[22:15] Pak dostal pukem,
+[22:16] pak dostal pukem do hlavy,
+[22:18] to už všichni víme,
+[22:19] a pak se z něj stalo to,
+[22:20] co se z něj stalo teďko.
+[22:21] Předpokládám,
+[22:22] že bude kandidovat na prezidenta taky,
+[22:24] ale neohlásil to jako první.
+[22:25] Jako první to ohlásil Miroslav Sládek
+[22:28] a myslím, že to má velký ohlas
+[22:30] v České republice,
+[22:31] protože média o tom píšou docela zajímavě.
+[22:33] Dneska jsme byli pracovně
+[22:35] tady na severu Srbska
+[22:37] s nějakými Čechy,
+[22:39] kteří chtějí kupovat domek
+[22:40] v Srbsku
+[22:41] a ty taky říkali,
+[22:42] že budou volit Miroslava Sládka jednoznačně,
+[22:45] takže začíná to vypadat,
+[22:47] že má hezký nástup.
+[22:48] To se prostě Dominiku Haškovi
+[22:50] nepovedlo, tenhle nástup,
+[22:51] ale to je jasný, protože Miroslav Stárek je útočník
+[22:53] a Dominik Hašek je prostě brankář.
+[22:58] No jo, ze začátku se nemusily
+[23:00] ty helmy dát, počkej.
+[23:03] Dnes se v těch...
+[23:04] To byla strašná rána,
+[23:06] to dostal od nějakého američana přes helmu.
+[23:11] Dnes se v tiráně uskutečnila
+[23:13] rozsáhla protivládní demonstrance
+[23:15] za účastí 10 000 osob,
+[23:17] zvolaná studentskými
+[23:19] organizacemi a opozičními
+[23:21] stranami.
+[23:22] Část demonstrantů
+[23:25] napadala vládní budovy
+[23:26] a zautočila na policisty kameny,
+[23:29] pyrotechnikou a zápalnými lahvémi.
+[23:31] Policie reagovala
+[23:33] nasazením vodních děl
+[23:34] a slznýho plynu.
+[23:36] Podle balkanského
+[23:37] ministerstva zdravotníctví
+[23:38] bylo zraněno celcem 8 osob,
+[23:41] včetně jednoho policisty
+[23:42] a dvou novinářů.
+[23:44] Demonstranti požadují hlavně
+[23:45] rezignaci premiéra
+[23:46] Edyho Ramy,
+[23:48] zlepšení podmínek ve školství,
+[23:49] zdravotnictví
+[23:50] a řešení korupce,
+[23:53] protestní hnučí se podle
+[23:54] místních médií
+[23:55] rozšířilo v říjnu
+[23:57] a pokračuje do teď.
+[24:00] A ty to tam vedou
+[24:01] trošku ostrěji než v Srbsku.
+[24:02] V Srbsku byli
+[24:03] vytrvalí studenti,
+[24:05] vydrželi to až do vítězství
+[24:07] ve volbách,
+[24:08] ale žádný velký násilí
+[24:09] na ulicích jsme nevěděli.
+[24:10] Občas, když jsme jeli
+[24:11] přes Bělé hra,
+[24:12] tak pár popelněc
+[24:13] bylo rozházených po cestě.
+[24:14] V Albánii tam do toho
+[24:15] jdou docela ostře,
+[24:18] jak to tak vypadá.
+[24:19] Tam je moří půlka Albánie.
+[24:21] No, taková pěkná země.
+[24:22] A Ivanka Trump,
+[24:23] když to tam viděla,
+[24:24] ten ostrov, že jo,
+[24:25] to celý takhle začalo, že jo.
+[24:27] Ivanka Trump,
+[24:28] mě se prostě furt zaslyším,
+[24:29] jak přijeli s kým,
+[24:30] jak přijeli s kým
+[24:31] Rothschildem,
+[24:32] tou jeho jachtou,
+[24:33] viděli ten ostrov,
+[24:34] ona a Jared,
+[24:35] ona vyběhla
+[24:36] nahoru bossa
+[24:38] na ten kopec tam
+[24:39] a viděla,
+[24:40] že takhle by měl žít každý.
+[24:43] A už tam začali plánovat,
+[24:45] jak si ten ostrov vezmou,
+[24:46] udělají si tam
+[24:47] super luxusní rezort
+[24:49] pro bohatý lidi,
+[24:50] pro miliardáře.
+[24:51] No, takhle by měl žít každý.
+[24:54] A ty Albánci hlouků
+[24:55] to nepochopili,
+[24:56] že takhle by měl žít každý.
+[24:57] Že jim to mají dát ten ostrov.
+[24:59] Takhle by měl žít každý, jo.
+[25:02] Na Český, v Český republice
+[25:03] jsou lidi,
+[25:04] v Český republice
+[25:05] jsou lidi chápaví
+[25:07] a úplně jasně pochopili,
+[25:09] že mají odevzdat
+[25:10] celou Českou republiku
+[25:11] těm miliardářům ze západu.
+[25:13] No, ty to pochopili
+[25:14] a v Český republice
+[25:15] je pětně klid.
+[25:16] Sice nemáme čím topit v podstatě,
+[25:19] nemáme ani na to,
+[25:20] aby jsme si zatopili pořádně,
+[25:21] posílají nám místo jídla odpadky,
+[25:23] i když stejně pětně zabolený,
+[25:25] jako mají třeba Němci
+[25:26] nebo Nakušáci,
+[25:27] ale posílají nám odpadky
+[25:28] za vyšší ceny.
+[25:30] Elektriku nám prodávají Němci,
+[25:31] Francouzi nám prodávají vodu,
+[25:33] pivo jsme prodali nevím komu,
+[25:35] všechny pivovaly,
+[25:35] banky nám dělají Němci,
+[25:37] jídlo nám dováží
+[25:38] Angličani a Němci.
+[25:41] Prostě už jsme se zbavili
+[25:42] celý republiky,
+[25:44] ne jako ty hloupí Albánci,
+[25:47] který bojují ho
+[25:47] jako za nějakou svoji zemi.
+[25:49] Nám už ta země nepatří prakticky,
+[25:52] ale máme doma klid,
+[25:53] pěkně teploučko
+[25:54] a zahníváme.
+[25:54] Tak pojďme dál.
+[25:56] Teploučko bude,
+[25:57] až bude válka, ne?
+[25:58] A tak to bude teplo,
+[26:01] protože Mark Rutes líbil,
+[26:02] že byty zůstanou zateplený,
+[26:04] nebo vytopený, vytopený.
+[26:06] Takže konečně si říkám,
+[26:07] konečně některým mluví kamarádi,
+[26:08] kteří už od roku 22 mrznou doma,
+[26:11] tak konečně budou mít doma teplo.
+[26:13] Evropská komise připravuje návrh
+[26:15] takzvaný Kids Act.
+[26:17] Jehož cílem je ochrannet děti
+[26:19] na internetu,
+[26:20] počítat z věkovou hranici 15 let
+[26:23] pro samostatné využívání
+[26:26] rizikových sociálních sítí
+[26:28] a regulaci návykových funkcí platformem.
+[26:33] Některé opatření by se mohla dotknout
+[26:35] i dospělých uživatelů.
+[26:37] Bývalá evrokomisařka Viera Jourová
+[26:40] návrh zcela podporuje
+[26:41] a upozorňuje na nedostatečné vymáhaní
+[26:45] dosávadných pravidel VSA.
+[26:47] Během svého působení v Evropské komisi
+[26:50] se zabývala regulací sociálních sítí
+[26:53] a vedla veřejné spory
+[26:54] s Elonem Muskem,
+[26:57] teda myslím si spíš,
+[26:58] že s Cukenberkem.
+[27:01] Jo, jo, s Cukenberkem, no.
+[27:03] Co se týče paní Jourové,
+[27:06] tak samozřejmě velký díky
+[27:07] Andreji Babišovi,
+[27:08] že nám ji poslal do Evropské unie,
+[27:10] protože neznám horšího člověka
+[27:13] v Evropské unii,
+[27:14] než je Viera Jourová.
+[27:16] A možná by jí mohla konkurovat
+[27:18] Kaja Kalas a Uršula von der Leyen.
+[27:20] Ale to si nejsem úplně jistý.
+[27:21] Věra Jourová,
+[27:22] to je prostě prim.
+[27:23] Ta by chtěla zavírat lidi za to,
+[27:25] že dělají nějaké svoje pořady
+[27:28] na internetu
+[27:29] a podávají tam dezinformace.
+[27:30] Protože podle ní by to mělo být trestní,
+[27:32] protože to je podvod na lidi.
+[27:34] Takže my bychom měli být
+[27:35] podle ní ve vězení,
+[27:36] podle Věry Jourový.
+[27:36] Ale co se týče té regulace internetu,
+[27:41] která zavádí plnou kontrolu internetu
+[27:44] pod dohledem umělé inteligence,
+[27:47] to znamená tak,
+[27:48] jak se to hezky vysvětluje
+[27:49] v té písničce.
+[27:51] Jak se to jmenuje,
+[27:52] ta písnička?
+[27:53] No, taková pěkná písnička.
+[27:57] No, to nevadí.
+[27:58] O umělé inteligenci dexicky,
+[28:03] že každý náš koncept
+[28:05] bude zdokonalený,
+[28:07] přepsaný a upravený.
+[28:10] Takže umělá inteligence
+[28:12] není o tom,
+[28:14] že nám jenom pomáhá.
+[28:16] Umělá inteligence je tady od toho,
+[28:17] aby znala všechno,
+[28:19] co my děláme,
+[28:21] všechno, co víme,
+[28:23] komu to říkáme,
+[28:24] s kým jak mluvíme,
+[28:27] co nás zajímá.
+[28:29] A pozor,
+[28:29] umělá inteligence dokáže,
+[28:32] vědci dělali takový testy.
+[28:34] testy,
+[28:35] myslím, že to byla univerzita,
+[28:38] doky, co pomož mi,
+[28:39] jak dělali ty testy na mozek,
+[28:40] jak četli knížku,
+[28:41] pamatují si,
+[28:41] která to byla univerzita,
+[28:42] Berklys nebo Boston,
+[28:44] Boston,
+[28:44] Boston univerzita,
+[28:46] dělali testy
+[28:48] a ty testy dělali tak,
+[28:50] že nechali lidi
+[28:51] jim připojit
+[28:52] magnetický sondy na mozek
+[28:55] a dali jim přečíst knížku.
+[28:57] A ty lidi četli knížku
+[28:58] a ta umělá inteligence
+[29:01] vyhodnocovala
+[29:02] ty magnetické změny
+[29:03] v propojeních neuronů v mozku,
+[29:06] ty mapy mozku
+[29:07] a porovnávala je ze slovama
+[29:09] a potom,
+[29:10] když tohle to zmapovala,
+[29:12] tak ten člověk
+[29:13] potom se poslouchal
+[29:15] ve sluchátkách
+[29:16] nějaký příběh
+[29:17] a ta umělá inteligence
+[29:19] podle té mapy mozku,
+[29:21] toho, co se dělo
+[29:21] v těma magnetama,
+[29:23] přepisovala ten příběh,
+[29:24] aniž by ho slyšela.
+[29:26] Takže to je,
+[29:28] když je samozřejmě mozek napojený
+[29:30] a mají skenování mozku,
+[29:32] ale podle měho názoru
+[29:33] brzo budou dokázat rozpoznávat
+[29:35] i podle jiných věcí,
+[29:36] na co myslíme,
+[29:38] jak možná dokonce i slova.
+[29:40] Ale v každém případě
+[29:42] už nás mají přečtení docela dost,
+[29:44] ale nemyslím si,
+[29:45] že cílem je mít nás přečtení
+[29:48] a kontrolovat naší komunikaci.
+[29:50] Jsem přesvědčený o tom,
+[29:51] že cílem je
+[29:52] vytvořit jakýsi příběh,
+[29:56] který si lidi mají myslet,
+[29:57] čemu mají věřit
+[29:58] a tadyhle to pomalu
+[30:00] implementovat lidem do hlavy.
+[30:02] Asi tak, jako když
+[30:03] rodič vychovává svoje dítě,
+[30:05] tak mu taky neříká,
+[30:06] boješ si myslet tohle,
+[30:07] boješ si myslet tohle,
+[30:08] boješ si myslet támhle to,
+[30:09] ale pomalu ho vede
+[30:10] k tomu, co chce,
+[30:12] aby to dítě dělalo
+[30:13] a jakým způsobem přemýšlela.
+[30:15] A protože ten rodič je inteligentnější,
+[30:16] tak to díky si toho nevšimne.
+[30:18] A stejně tak je to s tou umělou inteligencí,
+[30:20] která má mnohem schopnější
+[30:22] výpočetní kapacity
+[30:23] vytvořit ty příběhy
+[30:25] a přepisovat ty lidský příběhy
+[30:28] v jejich hlavách.
+[30:28] Takže to, co je největší nebezpečí
+[30:32] pro nás, je ovlivňování myšlení
+[30:34] pomocí umělý inteligence
+[30:36] a možná si o tom popovídáme víc
+[30:38] zítra v nedělním živém vysílání,
+[30:39] protože dneska tady máme zprávy
+[30:41] a tohle je poměrně komplikovaná
+[30:43] komplikovaná úvaha.
+[30:45] Takže možná spíš zítra se o tom popovídáme.
+[30:47] Pojďme dál.
+[30:48] Aště tu máme důležitý věci
+[30:50] o hledně záložáků v České republice.
+[30:53] Já jenom ještě přibližím
+[30:54] kariérní růst, paní Rouvrové.
+[30:57] Když odešla
+[30:57] z Evropského parlamentu,
+[31:00] tak zastávala funkci
+[31:02] pro rektorky
+[31:03] Univerzity Karlovy pro rozvoj
+[31:05] lidských zdrojů a nové technologie.
+[31:08] A momentálně
+[31:10] působí jako
+[31:11] poradkyně prezidenta
+[31:14] v zahraničně politických konzultantům.
+[31:18] Tak ona nebyla
+[31:19] v Evropském parlamentu, ona byla
+[31:21] Evropská komisařka, pokud si pamatuju.
+[31:25] Ona měla velmi vysokou funkci.
+[31:27] V tom Evropském parlamentu
+[31:28] to jsou takový košťata,
+[31:30] který prostě nemají, tam jich je 600
+[31:32] nebo kolik, který nemají žádný,
+[31:34] ty mají velký peníze, ale nemají žádný vliv.
+[31:37] Ale komisaři, to je něco jiného.
+[31:38] To jsou ty lidi, který v podstatě řídí Evropskou unii.
+[31:41] Okej, ale děkujeme za připomenutí
+[31:43] toho, že paní Orová
+[31:44] pracovala nedávno na Karlově univerzitě
+[31:47] jako prorektorka
+[31:48] a teď už je poradkyně prezidenta
+[31:51] Pavla.
+[31:52] Poradkyně prezidenta Pavla, no vidíš, to je kariéra.
+[31:56] Okej, pojďme
+[31:57] na další zprávu.
+[31:58] Generální štáb armády České republiky připravuje
+[32:02] legislativní změny, umožňující povolávat vojaky v záloze k výcviku a plnění úkolů
+[32:08] i v době míru bez vyhlášení krizového stavu.
+[32:12] Opatření by se mohlo dotknout desítěch tisíc záložníků mladších 60 let.
+[32:17] podle zástupce generálního, načinníka generálního štábu
+[32:21] Mirosláva Lavka je změna nezbytná pro posílení obrany schopností České republiky,
+[32:28] plnění aliančních závazků, ale zejména odstrašení Ruské federace.
+[32:33] Profesionální armáda z přibližně 25 tisící vojáky by bez zapojení záloh
+[32:39] neměla dostatečné kapacity ke zvládnutí rozsáhlé bezpečnosti krize.
+[32:44] No, tak podívejte, už slyším ty komentáře, jo, my budeme odstrašovat
+[32:51] Ruskou armádu a tak dále. Samozřejmě, že žádnou Ruskou armádu neodstrašíme,
+[32:55] ale to není to důležité v tomhle příběhu. To důležité v tomhle příběhu je,
+[33:00] že pokud tady je válka a tady je začátek někde v míru,
+[33:09] tak mezi tím tou dobou, řekněme v roce 2016 a mezi tou dobou v roce
+[33:14] 2022, tak existuje nějaká cesta. A my na té cestě jsme.
+[33:20] A když bychom se podívali dopředu, jak by měla vypadat ta cesta,
+[33:23] abychom se dostali do války, no tak jedna z těch věcí je,
+[33:27] že máme málo vojáků a je potřeba mít víc vojáků.
+[33:31] A to, co jsem říkal, co jsem říkal, v okamžiku, kdy bude potřeba český vojáky,
+[33:36] první budou zálohy. Hned potom budou vojáci, kteří mají splněnou
+[33:41] vojenskou základní službu, protože ty už mají nacvičeno,
+[33:47] ví, jak se rozebírá čistký samopál, umí s tím stříle trošku,
+[33:52] ví, jak se zavazujou Kanady, ví, jak se čistký záchody,
+[33:55] ví, co je mazlák, jak se vypíná bečko a tak dále,
+[33:58] kdo z vás jste byli na vojně, víte, o čem mluvím,
+[34:01] jak se běhá v plný polní, jak se dělají nástupy,
+[34:05] jak se mašíruje a takový ty věci. A to ty nový, který na vojně nebyli,
+[34:10] neví, takže předpokládám, že ty budou jako další,
+[34:12] ale co se týče té dnešní zprávy, to je naprosto zásadní zpráva.
+[34:16] Včera jsme mluvili o tom, včera nebo předevčírem,
+[34:19] že v Británii 100 tisíc lidí v záloze vojáků
+[34:22] dostalo dopis, že se mají hlásit
+[34:24] nějakým těm odvodovým centrum, aby si o nich zjistili,
+[34:28] co a jak a co se u nich zlepšilo, zhoršilo, změnilo
+[34:31] a nějakých 60 tisíc ještě se jim nepodařilo obeslat.
+[34:35] To bylo včera nebo předevčírem, ne, Zuzko?
+[34:37] Dokonce snad, máš vyplý mikrofon, myslím, že snad včera dokonce.
+[34:41] Včera, včera. A co jsem říkal?
+[34:43] Ono to nějakou dobu bude trvat, z Anglie do Německa,
+[34:47] ale pak to přijde do České republiky.
+[34:49] Podívejte se, jak jsem se trefil a vůbec jsem se netrefil v čase.
+[34:53] Nějakou dobu. Ono to přišlo druhej den.
+[34:57] Druhej den hned přišli z našeho štábu,
+[35:01] že je potřeba změnit zákon,
+[35:02] protože teď, když obešlou ty záložáky,
+[35:06] tak oni můžou přijít jenom dobrovolně na výcvik.
+[35:09] Na ten povinnej výcvik je můžou zavolat jenom,
+[35:12] když bude stav ohrožení země nebo válečný stav.
+[35:16] No a protože se nechystá vyhlásit stav ohrožení země
+[35:20] a válečný stav, proč by se taky chystalo,
+[35:23] ten se vyhlásí, až nás rusové napadnou, že jo?
+[35:27] To je jasný.
+[35:28] No tak je potřeba ale už tu armádu mít připravenou.
+[35:31] No tak se musí změnit zákon.
+[35:33] A zákon se změní jak?
+[35:35] No samozřejmě to navrhne ESPD,
+[35:37] protože to má pod svou ministerstvo obrany,
+[35:39] nebo možná ani ne.
+[35:41] Možná to navrhne někdo jiný,
+[35:43] aby to nevypadalo blbě,
+[35:44] že ta SPD dělá na jednu takový věcí.
+[35:46] Možná to navrhnou motoristy za SPD,
+[35:49] protože samozřejmě to je v gesci SPD,
+[35:51] protože oni mají ministerstvo obrany,
+[35:53] a samozřejmě tohle přichází z SPD.
+[35:56] Takže SPD nám bude tady měnit zákon.
+[35:59] Samozřejmě,
+[36:00] vepni to pení,
+[36:01] samozřejmě nejenom SPD.
+[36:04] SPD má jenom ministerstvo obrany,
+[36:06] ale tohle to dělá Evropská unia na to
+[36:08] a všichni ty lidi v té vládě jim jenom slouží.
+[36:11] Takže to je vlastně úplně fuk.
+[36:13] Ale SPD nám tady hraje nějakou hru,
+[36:15] že žádný naši vojáci
+[36:17] v žádném případě nebudou na Ukrajinu,
+[36:19] ale už nám tady říkají
+[36:21] z generálního štábu
+[36:22] pod vedením ministerstva obrany,
+[36:24] že kdyby měnit zákon.
+[36:26] A zákon se mění v parlamentu.
+[36:28] A budou nám tady měnit zákon na to,
+[36:30] aby mohli povolat záložáky
+[36:31] v době míru,
+[36:34] protože musíme odstrašovat Rusko.
+[36:37] Kdo jim to má prostě bašky,
+[36:38] tyhle chtivý mysli?
+[36:40] Že to je kvůli odstrašování Ruska.
+[36:44] Takže záložáci,
+[36:45] připravte se.
+[36:47] I v době míru se připravte.
+[36:50] Jdete prostě sloužit vlastky.
+[36:52] A hned další se připraví
+[36:53] a hned další se připraví každý,
+[36:55] kdo má odpozenou vojenskou základní službu.
+[36:58] A to ještě vám řeknu jednu věc.
+[37:02] A ministerstva zahraničních věcí.
+[37:06] A ministerstva zahraničních věcí.
+[37:10] Pardon, neskuze moha.
+[37:12] Měla koupa.
+[37:13] Tak mluvila o některých zásadních větech.
+[37:16] Mimo jiné řekla,
+[37:19] že civilní zaměstnanci,
+[37:22] firem,
+[37:24] které vyrábí
+[37:25] zbraně,
+[37:28] nebo produkty, které jsou používané
+[37:30] potom armádou,
+[37:32] proti Ruské federaci,
+[37:34] i když nejsou na Ukrajině
+[37:37] a jsou v civilních továrnách
+[37:39] v jiných zemích,
+[37:41] tak jsou pro Ruskou federaci
+[37:43] legitimními cíly,
+[37:45] legitimními vojenskými cíly k útoku.
+[37:48] A taky řekla,
+[37:49] že podle nějakého zákona
+[37:51] z roku 1907,
+[37:53] myslím,
+[37:53] nebo tak nějak,
+[37:54] nebo 1907,
+[37:57] i kdyby ty země byly neutrální
+[38:00] v tom konfliktu,
+[38:01] tak v okamžiku,
+[38:03] kdy se zapojí do výroby zbraní,
+[38:06] které jsou potom použité
+[38:08] v konfliktu proti Ruské federaci,
+[38:12] tak pozbývají ten status
+[38:14] člena neutrální země,
+[38:17] pozbývají ochranu
+[38:19] a budou čelit konsekvencím
+[38:26] na úrovni politické,
+[38:29] vojenské i kriminální.
+[38:32] Takže jenom,
+[38:33] abych to přeložil ještě jednoduše.
+[38:35] Kdo pracuje v továrnách
+[38:38] a vyrábí zbraně,
+[38:39] které jsou následně použité
+[38:41] proti Rusku,
+[38:43] ať už sedí v České republice,
+[38:44] v Polsku, v Německu,
+[38:45] nebo kdekoliv,
+[38:47] tak je pro Ruskou federaci
+[38:48] ten civilní zaměstnanec,
+[38:50] nebavíme se o vojácích,
+[38:52] bavíme se o civilních zaměstnancích,
+[38:54] tak jsou pro Ruskou federaci
+[38:56] legitimní vojenské cíle.
+[38:58] A i kdyby nebyly vojenské cíle,
+[39:02] tak jsou pro ně potom
+[39:03] objekty, které budou
+[39:06] čelit
+[39:08] trestně právnímu
+[39:09] stěhání.
+[39:15] A ještě jednou
+[39:16] a ještě zjednodušení to řeknu.
+[39:18] Potom, co řeklo
+[39:19] Ruské ministerstvo zahraničních věcí,
+[39:22] tak ten, kdo v Písku sedí
+[39:23] v továrně a vyrábí drony,
+[39:25] který se potom používají proti Rusku,
+[39:27] tak bude pro Rusko
+[39:30] někým,
+[39:31] a jedná se o civilní zaměstnance
+[39:33] k těch továrem.
+[39:34] To neznamená, že
+[39:35] tamhle Věra Popoušková
+[39:37] prostě chodí jenom tamhle do nějaké továrny,
+[39:39] tam něco dělat a že jí to nezajímá
+[39:41] nějaká válka.
+[39:42] Tak bude pro Rusko objektem
+[39:44] pro kriminální stíhání,
+[39:46] pro kriminální vyšetřování
+[39:48] a pro souzení
+[39:49] v oblasti kriminálních činů.
+[39:52] Pakli, že k tomu Rusko bude mít
+[39:54] potom, až dobyde Evropu,
+[39:56] nějakou možnost,
+[39:58] ale už teď je pro Ruskou federaci
+[40:00] legitimním vojenským cílem
+[40:02] a nemá právo
+[40:04] podle zákona
+[40:05] využívat výhod
+[40:07] toho, že je v neutrálním státu,
+[40:09] který není zapojený do toho konfliktu.
+[40:12] Doufám, že jste mi všichni rozuměli,
+[40:14] protože mně to připadá
+[40:15] poměrně tvrdý tadyhle z toho.
+[40:17] Je to přesně tak, jak jsem říkal,
+[40:19] že bych nedoporučoval lidem,
+[40:21] aby šli do takovýchto továren pracovat,
+[40:23] protože přesně takhle jsme to viděli
+[40:25] v Británii na začátku druhý světový války,
+[40:28] nebo ne na začátku druhý světový války,
+[40:29] ale v prvním útoku na Británii
+[40:31] to bylo přesně takhle v Birminghamu,
+[40:33] jak tam spadla bomba,
+[40:36] zabilo to tam všechny ty holky,
+[40:37] co tam pracovali v té továrně,
+[40:38] který si jenom potřebali vydělat peníze
+[40:40] a vůbec to neřešili.
+[40:42] Prostě v okamžiku, kdy vyrábí zbraně
+[40:44] pro protistranu,
+[40:45] tak ta protistrana z hlediska
+[40:47] mezinárodního práva,
+[40:48] považuje tyhle civilisty
+[40:49] za legitimní vojenské cíle.
+[40:51] Už vypně toto peníze,
+[40:52] tak pojďme dál.
+[40:54] Jo, kandidát na prezidenta francouzského,
+[41:02] francouzský levicový politik
+[41:04] Jean-Luc Méchel-Hon,
+[41:05] se vyjádřil v souvislosti
+[41:09] s prohlubováním kulturní rozmanitosti
+[41:12] francouzské společnosti,
+[41:14] podpořil koncept krealizace,
+[41:17] tedy vzájemného prolinaní kultúr
+[41:19] a vyjádřil naději,
+[41:21] že budoucí generace
+[41:22] budou kulturně rozmanitější.
+[41:24] Za svůj dlouhodobý ideál
+[41:26] označil vznik
+[41:27] univerzální lidské kultury.
+[41:30] Výrok zazněl včera v Berlině
+[41:32] při představování jeho knihy.
+[41:38] O, jeho knihy.
+[41:42] Jeho knihy.
+[41:43] Super, ty to nám již v francouzské přečíst.
+[41:45] Jsi jsi to nenatrénovala tady
+[41:46] toho Krelio-Schona,
+[41:48] nebo jak se jméne.
+[41:49] No ne, tak to je velký vítězství pro Francii.
+[41:52] To už dlouho nebylo,
+[41:53] aby Francii řídil někdo,
+[41:54] kdo by chtěl vytvořit novou kulturu,
+[41:55] multikulturní,
+[41:56] jako nový základ nového světa.
+[41:59] A říkám to celou dobu,
+[42:01] že prostě Evropská unie
+[42:02] stojí na základech Kelergio Evropy,
+[42:05] že stojí na základech té myšlenky,
+[42:08] že je potřeba zlikvidovat národy
+[42:10] a promění původního obyvatel
+[42:14] s těmi migranty,
+[42:15] aby se vytvořil nový evropský člověk.
+[42:18] A to je přesně to,
+[42:19] co tady říká nový kandidát
+[42:20] na prezidenta ve Francii.
+[42:22] Takže jestli tenhle člověk
+[42:23] ve Francii vyhraje,
+[42:24] tak víte,
+[42:26] Francii je krásná zimě.
+[42:27] Když jsem si myslel,
+[42:28] že bych tam chtěl žít.
+[42:29] Především miluji Bretaň,
+[42:30] miluji Avignon.
+[42:31] Jsem tam jezdil každý rok do Avignonu,
+[42:33] tam je skvělý,
+[42:34] nebo býval tam,
+[42:34] skvělý divadelní festival.
+[42:36] Každý červenec někdy od pátého
+[42:38] do pětadvacátého.
+[42:39] Prostě fantastický lidi z celého světa.
+[42:42] Miluji takový ty malý městečka
+[42:44] na pobřeží,
+[42:45] jak už je to Kahn,
+[42:45] nebo Sed,
+[42:46] nebo San Tropea,
+[42:50] nebo ty pláže,
+[42:52] co jsou takhle tam,
+[42:53] ta modrá pláž,
+[42:55] co tam je pod Monte Carlo,
+[42:56] Monte Carlo krásný.
+[42:58] Miluji Atlantik,
+[43:00] prostě ve Francii úplně nejvíc.
+[43:01] Lacanů, Biscar,
+[43:02] prostě tyhle věci.
+[43:04] Miluji Francii,
+[43:05] opravdu miluji krásná,
+[43:06] krásná země.
+[43:07] Nejkrásnější země snad,
+[43:09] co existuje.
+[43:09] Francouzi mají na to talent.
+[43:10] Itálie je taky krásná,
+[43:12] Česká republika je krásná,
+[43:13] ale Francii je opravdu krásná,
+[43:15] nejenom jako budovy,
+[43:16] ale všechno.
+[43:17] Jitky pěkně ostří,
+[43:18] janí trávníky,
+[43:19] hezký města,
+[43:20] obchody,
+[43:22] kdyby udělané.
+[43:24] Co naplad,
+[43:25] když z toho udělali
+[43:26] prostě muslimskou zemi
+[43:27] a oni si ji přetváří
+[43:29] k obrazu svýmu.
+[43:31] A teďkon tady přichází
+[43:33] na řadu další politik,
+[43:34] který prostě říká,
+[43:35] že chce přesně tadyhlet sto,
+[43:38] že chce přesně jako
+[43:39] v podstatě zničit
+[43:41] francouzskou národní kulturu,
+[43:43] aby vytvořil nějakou
+[43:44] multikulturní společnost kompletně.
+[43:46] A to už tam bych řekl,
+[43:47] že multikulturní společnost docela je.
+[43:49] Dneska ve Francii,
+[43:51] ve většině měst,
+[43:52] už máte islámský komunity,
+[43:53] kam se budete bát jít,
+[43:55] tam se bojí často i policie chodit,
+[43:57] máte tam no-go zóny,
+[43:59] kamionáci si stěžují,
+[44:01] že nemůžou projet z Francí,
+[44:02] protože vykrádají kamiony
+[44:04] nejenom, že když stojí,
+[44:05] ale i když pomalu jedou.
+[44:06] Nám vykrádali auto za bílýho dne,
+[44:08] když jsme seděli v autě a snídali.
+[44:11] Takže Francii prostě bohužel
+[44:13] na velmi špatný cestě
+[44:15] a do toho ještě jako ekonomicky,
+[44:16] myslím, že Francii je první země
+[44:18] v evropské unii,
+[44:19] hrozí kolaps ekonomicky.
+[44:21] Takže Francii je to opravdu zvládá
+[44:23] nejméně ze všech zemí,
+[44:25] myslím, že v Evropské unii teď.
+[44:29] Americký prezident Donald Trump
+[44:31] označil rozsáhle škody
+[44:33] způsobené bouří na ostrově
+[44:36] v řece Potomak za boží zásah
+[44:38] a vyzval soudkyni Anu Rejsovou,
+[44:41] aby umožnila pokračování
+[44:43] projektu golfového hřiště.
+[44:45] Podle Trumpa bouře poškodila
+[44:47] protipovodňové bariéry,
+[44:49] komunikace a značnou časť areálu,
+[44:51] který americké ministerstvo vnitra
+[44:54] následně uzavřelo
+[44:56] z bezpečnostních důvodů.
+[44:57] Prezident současně požaduje
+[44:59] zvýšení protipovodňových zdí
+[45:01] a pokračování o projektu
+[45:03] golfového hřiště
+[45:04] bez dalších soudních průtáhu.
+[45:07] Srandista.
+[45:10] Ale jestli Donald Trump to vidí takhle
+[45:13] a takhle hodně jde na boží zásah,
+[45:17] tak se ani nedivím moc tomu,
+[45:19] jakým způsobem je vlastně
+[45:22] ta americká politika dneska
+[45:24] propojená s tím křesťanským
+[45:26] a židovským sionismem.
+[45:28] Protože takový ty skupiny
+[45:31] jako Chabat
+[45:32] nebo i další křesťanský sionisté,
+[45:35] oni prakticky věří
+[45:36] v příchod Mesiáše
+[45:37] a ten příchod Mesiáše
+[45:39] má přijít po velký válce
+[45:41] se vznikem velkého Izraele.
+[45:45] Lidí prostě mluví o tom,
+[45:46] že ta válka ze strany Izraela
+[45:48] a Ameriky na Blízkém východě
+[45:49] je udělaná nejenom kvůli tomu,
+[45:52] že Donald Trump chce zastavit
+[45:53] energie a ropu a zemní plyn
+[45:56] z Blízkého východu,
+[45:58] ale taky kvůli tomu,
+[46:00] aby pomohl vlastně
+[46:02] těm lidským sionistům,
+[46:03] kteří ho platí
+[46:04] z velké částky
+[46:05] v naplňování tady toho
+[46:09] jejich v podstatě proroctví
+[46:11] o příchodu nového Mesiáše,
+[46:12] protože oni tomu věří
+[46:13] poměrně silně
+[46:14] a pro nás to může být koncept,
+[46:17] který si můžeme říct,
+[46:18] to přece není možný,
+[46:19] to americký prezident
+[46:20] nebude věřit takovému nesmyslu,
+[46:22] ale jestli prodává to,
+[46:24] že bouře zničila ostrov
+[46:26] a že to je boží poselství,
+[46:28] aby on mohl postavit
+[46:28] golfový řiště,
+[46:30] tak jako musím říct,
+[46:32] jako realitní makléř,
+[46:33] musím říct,
+[46:34] že to je jako mistr,
+[46:35] Donald Trump je mistr.
+[46:37] Teďka víte,
+[46:38] že zelemského režim,
+[46:41] to myslím,
+[46:42] že ve zprávách asi nemáme,
+[46:43] ale zelemského režim
+[46:44] dneska oznámil,
+[46:45] že požadujou stánutí
+[46:46] Jareda Kushnera
+[46:47] a Stevea Vitkova
+[46:48] z vědnávání míru,
+[46:52] protože Jared Kushner
+[46:53] v tom rozhovoru,
+[46:54] o kterém jsme tady mluvili
+[46:55] minulé dva dny
+[46:56] ve zprávách,
+[46:58] tak začal vysvětlovat důvody
+[46:59] pro ruskou speciální
+[47:01] vojenskou invazii
+[47:02] a další věci.
+[47:04] A zelemskýho režim
+[47:05] teďkon vyní
+[47:06] Jareda Kushnera
+[47:07] z toho,
+[47:08] že šíří ruskou propagandu.
+[47:11] Když se podívám
+[47:13] na Jareda Kushnera
+[47:14] a Stevea Vitkova,
+[47:15] tak musím říct,
+[47:15] že to jsou výborný
+[47:16] realitní makléři,
+[47:17] ty to prostě jedou
+[47:18] ve velkým,
+[47:18] tadyhle jako Albánie
+[47:20] a v Rusku dělat
+[47:22] šefty na Ukrajině
+[47:23] a tak dále,
+[47:24] ty jedou prostě ve velkým,
+[47:25] ale Donald Trump
+[47:26] tento prostě povyšuje,
+[47:27] to je prostě král
+[47:28] realitních makléřů,
+[47:30] protože ten,
+[47:30] když chce postavit
+[47:31] golfový hřiště,
+[47:32] tak mechá boha
+[47:34] z hora,
+[47:35] aby sundal
+[47:36] bouří ostrov.
+[47:37] To je prostě
+[47:37] jako fakt vyšší úroveň,
+[47:38] to ještě neumím,
+[47:39] tohle se musím naučit.
+[47:44] Ne?
+[47:44] Jako je to legrace,
+[47:45] někdo by mohl začít dělat
+[47:47] jako cartoon,
+[47:48] jak se to jmenuje,
+[47:48] cartoon comics,
+[47:49] takový ty kreslený pohádky
+[47:50] pro děky,
+[47:52] mohlo by se to jmenovat
+[47:56] a stavěl golfové hřiště.
+[48:00] S pomoci boží.
+[48:05] S pomoci boží.
+[48:06] Boží byč.
+[48:07] Byč boží.
+[48:08] V rámci vládní kampaně
+[48:08] Be Ready
+[48:09] doporučil britský
+[48:10] minister pro bezpečnost
+[48:12] Dan Jervis
+[48:13] domácnostem
+[48:14] zajistit si zasuby potravin
+[48:16] a pitné vody
+[48:17] na tři dny,
+[48:18] hotovost rádio
+[48:19] s nezávislým zdrojem
+[48:21] energie pro případ
+[48:22] kibernetických útoků,
+[48:24] výpadku infrastruktury
+[48:26] či extrémního počasí.
+[48:28] Podle mediálních odhadů
+[48:29] si Britové během posledních
+[48:30] pěti týdnů vytvořili
+[48:32] hotovostní rezervy
+[48:33] ve výši 700 milionů liber.
+[48:36] Objem peněz
+[48:37] v oběhu od 22. desaky
+[48:41] vzrostl o 1,5 miliardy liber.
+[48:44] To je velmi nezvyklý,
+[48:49] že vlády chtějí,
+[48:49] aby lidé měli doma hotovost.
+[48:51] Obvykle tlačí naopak.
+[48:53] Takže se dá očekávat,
+[48:54] že se něco chystá
+[48:55] a že ty vlády prostě nechtějí,
+[48:57] aby jim hromadně umírali lidi
+[48:58] a aby byli na ulicích zmatený,
+[49:01] tak prostě chtějí,
+[49:02] aby byli zásobený,
+[49:02] protože se něco chystá.
+[49:03] Pro mě to je jednoduchá věc,
+[49:05] prostě nakupte si na tři dny
+[49:07] nebo na díl, jídlo, pití,
+[49:09] rádio,
+[49:10] protože může vypadnout
+[49:11] internet s baterkama.
+[49:12] My jsme taky,
+[49:13] podívejte nedávno,
+[49:14] víte, že o tom mluvím často,
+[49:16] nedávno jsme taky jeli někde
+[49:17] a říkáme,
+[49:17] pojď koupíme nějakou vodu,
+[49:18] máme doma málo vody.
+[49:20] Tak jsme nakoupili nějakou vodu,
+[49:21] hodil jsem to na balkon,
+[49:23] předevčírem nebyla voda,
+[49:24] bojána se ráno,
+[49:26] když mě zbudila,
+[49:27] říká, hele, neteče voda.
+[49:28] Asi něco opravovali,
+[49:29] myslím, že zrovna,
+[49:31] no to je fuk,
+[49:32] prostě něco opravovali,
+[49:34] tak byla zavřená voda.
+[49:35] Žádná panika,
+[49:36] no tak si vezme člověk flašku,
+[49:38] vyčiskí si zuby s flaškou,
+[49:40] uvaří si kafečaj s flaškou,
+[49:42] tak jsme nevařili,
+[49:43] no a neměli nádobí,
+[49:44] jedno, jeho pár hodin,
+[49:46] ale dá se to v pohodě přežít,
+[49:48] když člověk tu vodu má,
+[49:49] tak ji má,
+[49:50] ale představte si,
+[49:51] když vám nepoteče voda
+[49:52] dva dny nebo tři dny
+[49:54] a vy nebudete mít doma žádnou vodu,
+[49:55] tak už je to blbý,
+[49:56] budete někde ťukat na sousedy
+[49:57] a ona dneska flaška vody
+[49:59] stojí 20 korun,
+[50:00] tak co vám udělá,
+[50:01] když budete mít
+[50:01] prostě pár desítek litrů vody někde
+[50:04] a ta voda je důležitá,
+[50:05] takže to doporučuji,
+[50:06] protože všechny vlády to hlásí,
+[50:08] CNN to hlásí,
+[50:10] BBC to hlásí,
+[50:12] jo dokonce i BBC se zazásobila tak,
+[50:17] aby měla dostatek toho sama,
+[50:19] jako BBC,
+[50:19] aby mohly vysílat.
+[50:21] Americká armáda má teď nový plán,
+[50:23] že musí být zásobená
+[50:24] dokonce na 90 dnů
+[50:26] a to včetně energie generátorů,
+[50:28] aby mohla fungovat,
+[50:29] takže evidentně tady hrozí,
+[50:32] že něco se stane,
+[50:33] nějaká takováhle věc,
+[50:34] nepanikař,
+[50:35] když se něco stane,
+[50:36] otevřete šuplíček,
+[50:38] tak vidíte,
+[50:38] že tam máte špagety,
+[50:40] máte plynovou bombu,
+[50:41] abyste si něco otevřil,
+[50:42] abyste si něco uklohnili,
+[50:44] jo,
+[50:44] máte nějakou mouku,
+[50:46] tak máte nějakej volej,
+[50:47] tak si rozděláte vodu,
+[50:49] mouku, volej,
+[50:49] něco si usmažíte,
+[50:51] nebo něco takového,
+[50:52] pár dní přežijete,
+[50:53] hlavně,
+[50:53] abyste měli dost vody,
+[50:55] nějaký rádio,
+[50:55] protože vám nepůjde telefon,
+[50:57] tak budete samozřejmě úplně v panice,
+[50:59] kde je vrábel,
+[51:00] kde je vrábel,
+[51:00] tak nevíme,
+[51:01] co se děje,
+[51:01] ne,
+[51:02] to si dělám samozřejmě legraci,
+[51:03] budete hledat seznam zprávy,
+[51:04] jo,
+[51:05] jídne se českou televizi,
+[51:06] abyste věděli,
+[51:07] co se děje,
+[51:07] tak když nepůjde internet,
+[51:08] tak to víte,
+[51:09] nejde internet,
+[51:10] jo,
+[51:10] žádné,
+[51:11] žádný plašení,
+[51:12] prostě nejde internet,
+[51:13] vrábel ho dneska vysílat nebude,
+[51:14] tak to jeden den vydržíme,
+[51:15] no,
+[51:16] hlavně,
+[51:17] aby jsme měli vodu,
+[51:17] trošku jídla,
+[51:18] nějaký léky,
+[51:19] jestli potřebujeme,
+[51:20] nějaký peníze,
+[51:21] aby jsme mohli zajít za sousedem
+[51:22] a říct mu,
+[51:24] hele,
+[51:24] třeba došel mi olej,
+[51:26] tady máš dvě kilo,
+[51:26] dej mi nějaký olej nebo něco,
+[51:28] na pohodu,
+[51:29] až prostě spadne ten internet,
+[51:31] až nepůjde elektřina,
+[51:33] nebude voda,
+[51:34] tak prostě v klidu,
+[51:35] jo,
+[51:35] a jestli máte takový ty možnosti,
+[51:38] jako vám to říkám,
+[51:38] od roku 21,
+[51:40] tak my,
+[51:40] když spadne voda na jeden den,
+[51:42] tak to neřešíme,
+[51:43] jo,
+[51:44] ale kdyby voda nebyla už dva dny,
+[51:46] no,
+[51:46] tak prostě už si pomalu
+[51:47] asi nadáme věci do auta
+[51:48] a jedeme na chalupu,
+[51:49] protože tam máme vodu pramenitou,
+[51:51] která teče z kopce,
+[51:52] teče neustále pořád,
+[51:54] takže to neřešíme
+[51:55] a jsme v klidu,
+[51:56] jsme bez paniky,
+[51:57] takže taky přemýšlet
+[51:58] nad těma dleckýma věcma,
+[52:00] aby byl člověk připravený
+[52:02] na výpadky proudu,
+[52:03] protože po dvou,
+[52:04] po třech dnech
+[52:05] už to může být velmi nepříjemný
+[52:06] a je potřeba na to mentálně
+[52:08] být připravený,
+[52:08] takže žádná panika,
+[52:10] ale štěstí přije připraveným,
+[52:12] takže doporučuji tady
+[52:13] nebrat to na lehkou váhu,
+[52:15] jakože jsou to nějaký blbý zprávy,
+[52:17] ale prostě si něco koupit,
+[52:18] ono se to vypije,
+[52:20] ono se to ují,
+[52:21] jo,
+[52:23] a baterky použijete na něco
+[52:24] jinýho,
+[52:25] když tak potom,
+[52:26] jo,
+[52:27] nevím,
+[52:27] třeba z uskotu,
+[52:28] na co používáš baterky,
+[52:29] no,
+[52:30] to je fuk,
+[52:36] a rádia už dneska dělají
+[52:37] normálně na nabíječku,
+[52:38] jako na Cčkovou,
+[52:39] jo,
+[52:39] aha,
+[52:39] to nepůjde,
+[52:40] tak vy potřebujete baterku,
+[52:41] tak baterku,
+[52:42] my jsme si taky když si koupili
+[52:43] nabíječku na solár,
+[52:44] to je taky docela dobrá věc,
+[52:46] tak je,
+[52:47] teď bude Cyber Monday
+[52:48] a Black Friday,
+[52:49] tak mají za 50% nalze
+[52:51] tyhle nabíječky
+[52:52] se solárem,
+[52:54] tak si třeba objednejte tohle,
+[52:55] stojí to pár kaček
+[52:56] a potom můžete chytat
+[52:58] takhle sluníčko
+[52:59] a nabíjet telefonie,
+[53:00] nebo nabíjet rádia,
+[53:01] nebo nabíjet světla,
+[53:02] baterky,
+[53:03] který mají ty
+[53:04] litiový batery a tak dále.
+[53:06] Ok,
+[53:06] pojďme dál.
+[53:07] Tak jsme zahnali paniku
+[53:08] a myslím si,
+[53:09] že takováhle věc
+[53:10] lidem,
+[53:11] který sledují naše zprávy,
+[53:12] může potom hodně pomoct,
+[53:13] protože moje manželka
+[53:15] mě to naučila,
+[53:15] ona říkala,
+[53:16] že my jsme všechno tohle měli,
+[53:17] bez elektriky,
+[53:18] bez vody,
+[53:19] bez jídla,
+[53:20] když jsme byli ve válce
+[53:21] po sankcí,
+[53:22] všechno jsme tohle měli,
+[53:23] nejdůležitější je
+[53:24] nepanikařit,
+[53:25] prostě v klidu.
+[53:27] V Srbsku to bylo tak,
+[53:28] že lidi neměli co jíst,
+[53:29] nebyla elektřina,
+[53:30] no tak vzali mrazáky,
+[53:32] ona zrovna bydlela
+[53:33] v nějakém paneláku,
+[53:34] lidi byli na dovolených,
+[53:35] no tak vyní dali mrazáky
+[53:36] prostě a udělali si
+[53:38] grilovačku
+[53:38] a grilovali všechno,
+[53:39] to snědli,
+[53:40] to maso,
+[53:40] co bylo v těch mrazákách,
+[53:41] protože to všechno,
+[53:42] že bylo rozmražený,
+[53:43] no tak to všechno
+[53:44] snědli, co mohli,
+[53:45] udělali si nějakou party,
+[53:47] lidi si jídlo rozdávali,
+[53:49] jak mohli,
+[53:49] když nebylo jídlo,
+[53:51] no takže prostě na pohodu,
+[53:53] hlavně v klidu,
+[53:54] hlavně v klidu,
+[53:54] žádný paniky.
+[53:56] Žádnou paniku.
+[53:59] Pesně tak.
+[54:00] Nevyvolávejte klid
+[54:01] zachovat paniku.
+[54:08] Pomoc.
+[54:13] Volodymyr Zelenský
+[54:14] omezil medialní informování
+[54:17] o objektech,
+[54:18] kritické infrastruktury
+[54:20] zasažených ruskými útoky.
+[54:23] Dnes podepsal dekret,
+[54:25] prezidentský dekret,
+[54:26] který ukládá vládě
+[54:27] přímo opatření
+[54:28] zakazující médiím
+[54:30] informovat,
+[54:32] zveřejenovat informace
+[54:33] o následcích poškození
+[54:35] kritické infrastruktury
+[54:37] v termínech její obnovy
+[54:39] a průběhu výstavby
+[54:40] ochranných konstrukcí
+[54:42] energetických
+[54:43] a vodohospodářských objektů.
+[54:45] Dekret současně stanovuje
+[54:46] posilení protivzdušné obrany,
+[54:48] a ochranný
+[54:49] energetické infrastruktury
+[54:51] podle ukrajinských úřadů
+[54:52] je cílem opatření
+[54:53] zvýšit bezpečnost
+[54:54] strategických objektů
+[54:56] během zimního období.
+[54:58] A tady si ještě dovolím
+[54:59] poznámku,
+[55:01] že o výměně
+[55:02] Džereda Kušnera
+[55:03] a Stíva Vitkofa
+[55:04] v jednáních o míru
+[55:06] mluvil předseda
+[55:07] zahraničního výboru
+[55:08] ukrajinského parlamentu
+[55:09] Oleksandr Mereško,
+[55:12] který kritizoval
+[55:13] po Kušnerově rozhovoru,
+[55:14] kde mimo jiné
+[55:15] mluvil o válce
+[55:16] jako o zástupné válce
+[55:18] a pochválně
+[55:18] o Vladimíru Putinovi.
+[55:20] No, no, no, jim se
+[55:24] jemu se strašně nelíbilo,
+[55:25] že mluvil o
+[55:26] že o tý válci na Ukrajině,
+[55:27] že to je proxy válka
+[55:29] a že to je proxy válka,
+[55:30] kde Evropaně nazborujou
+[55:32] Ukrajinu
+[55:32] a Ukrajina vede proxy
+[55:33] a další věci tam citoval,
+[55:35] které se mu nelíbily.
+[55:36] Ale, OK,
+[55:37] co Volodymyr Zelenský
+[55:39] zakazuje psát
+[55:40] o útocích
+[55:40] na energetickou infrastrukturu
+[55:43] a podle mě to není kvůli tomu,
+[55:45] co říká,
+[55:45] že to je kvůli bezpečnosti.
+[55:46] Podle mě to je kvůli tomu,
+[55:47] že se bojí,
+[55:48] že mu zdrnou Ukrajinci
+[55:49] a nebude mít koho lovit na ulicích,
+[55:52] aby doplňoval armádu.
+[55:54] A jako to je takovej krok,
+[55:57] no nevím,
+[55:57] jestli mu to pomůže,
+[55:58] protože včera jsem četl v novinách,
+[56:00] že Polsko očekává příchod
+[56:02] 2,2 milionů Ukrajinců teďko
+[56:05] na zimu.
+[56:06] No takže Česká republika,
+[56:07] která už podle mě 2 miliony má
+[56:09] Ukrajinců,
+[56:11] no tak může čekat další.
+[56:14] Ale proč by ne,
+[56:15] pro boha, prosím vás,
+[56:16] lidi neblázněte,
+[56:17] lidi nás 10 milionů,
+[56:18] no tak se u nás
+[56:19] 5 milionů Ukrajinců ztratí,
+[56:22] jako ne,
+[56:26] v těch politických stranách
+[56:27] a že založí
+[56:28] a budou mít
+[56:29] ministerstvo průmysluho
+[56:31] a ministerstvo vnitra,
+[56:32] protože ministerstvo vnitra
+[56:33] bych docela typnul,
+[56:34] že by klidně mohli mít
+[56:35] potom Ukrajinci,
+[56:36] protože oni mají takovou skvělou,
+[56:37] jako oni mají skvělý,
+[56:39] jako ozburený složky.
+[56:40] No takže ty naši měkký
+[56:42] policajky,
+[56:42] jako je major Kolář,
+[56:43] sice jo zatýkají
+[56:45] ty naše lidi za to,
+[56:45] že mají písměno ZD,
+[56:46] ale v záseke jsou měkký,
+[56:47] jako ještě jsem nedostal
+[56:48] obuškem přes ksich
+[56:49] ani jednu od majora Koláře,
+[56:51] jenom mě zatkli,
+[56:52] jo,
+[56:53] nedostal jsem ani jednu.
+[56:54] Takže tam je potřeba
+[56:55] do budoucna,
+[56:56] aby přišli nějaký,
+[56:57] jako zkušenější lidi
+[56:58] a tam by se hodili
+[56:59] ty ukrajinský,
+[57:00] co ty ukrajinský jednotky
+[57:02] TCK,
+[57:03] jako co ty jsou zkušený,
+[57:04] jak nabírají lidi do války,
+[57:06] jak je prostě mlátí,
+[57:08] občas vytáhnou
+[57:09] nějakou tu pistoli,
+[57:11] vykopnou dveře do baráku,
+[57:12] vykopnou rozběhou kladiven
+[57:14] dveře do auta,
+[57:15] střiknou tam lidem
+[57:15] slznej plyn,
+[57:17] aby museli utézt.
+[57:17] Ty jsou strašně vynalizavý,
+[57:19] takže když potom bude
+[57:20] u nás víc Ukrajinců,
+[57:21] budou mít svou politickou stranu
+[57:22] a dostanou ministerstvo vnitra,
+[57:28] mají policajky jako takový,
+[57:30] ty budou jako velmi zkušený,
+[57:31] když přijdou z Ukrajiny.
+[57:33] No tak konečně bude nějaký
+[57:34] klid a pořádek v České republice,
+[57:36] nějaká morálka
+[57:37] pod vedením Soudru a Pavla.
+[57:41] Vy si z toho děláte legraci,
+[57:43] vy si z toho děláte legraci lidi,
+[57:45] ale jestli teď půjde do Polska
+[57:47] 2,5 nebo 2,2 milionů,
+[57:48] tak kolik my si teď přijde
+[57:49] do České republiky?
+[57:52] Protože k námi chodí
+[57:53] náhlavu nejvíc.
+[57:54] Poláků je 40 milionů,
+[57:56] nás je 10,
+[58:00] čtyřma a vyjde vám kolik?
+[58:02] 520 tisíc.
+[58:04] No.
+[58:05] Na Českou republiku.
+[58:08] A co s těma Ukrajincema
+[58:09] budou asi do budoucna,
+[58:10] co s nimi asi budou dělat?
+[58:11] Myslíte, že nepůjdou
+[58:12] k policejním službám,
+[58:13] když je nedostatek policajtů
+[58:15] a dávají jim tam nástupní poplatek
+[58:17] 80 tisíc za to,
+[58:18] aby šlo když dělat policajta?
+[58:20] Myslíte, že tam nepůjdou?
+[58:21] Jen co se naučí trošku česky?
+[58:23] A jak myslíte, že se budou chovat,
+[58:24] takový ukrajinský policajt
+[58:26] i k Čechům?
+[58:28] No.
+[58:29] OK.
+[58:29] Pojďme dál, přátelé.
+[58:30] Nebudu tady malovat
+[58:31] ukrajinský čerty na zeď.
+[58:33] Rakouský soud rozhodl
+[58:35] o opětovném zeďi do vazby
+[58:37] dvou ukrajinských občanů,
+[58:39] podezřelých ze špionáře,
+[58:42] kteří mají vazby
+[58:43] na ukrajinskou vojenskou
+[58:44] spravodajskou službu GRU.
+[58:47] Důvodem byly nové poznatky
+[58:49] získane analýzou
+[58:50] zabavených mobilných telefonů
+[58:51] a počítačů.
+[58:53] Podle rakouské veřejnoprávně
+[58:54] televize ORF
+[58:57] vyšetřovatele údajně
+[58:58] odhalili plány
+[58:59] nezákonných spravodajských operací
+[59:01] mimo jiné na území
+[59:03] Velké Británie
+[59:04] zaměřených na osoby
+[59:06] podezřelé z majetkové
+[59:07] kresné činnosti na Ukrajině.
+[59:10] Ale to je zajímavé,
+[59:13] že ukrajinská tajná služba
+[59:15] jako takhle tvrdě
+[59:17] pro k ním jdou ty rakušáci.
+[59:19] To se fakt jako divím.
+[59:21] Dik to jsou spojenci.
+[59:22] Když třeba,
+[59:24] když soudili Ivana Kratochvíle,
+[59:25] nevím, jestli si vzpomínáte,
+[59:27] a možná i v jiných případech,
+[59:28] tak tam přece používali
+[59:30] jako důkazy
+[59:32] v tom soudním řízení
+[59:34] nějaký informace
+[59:36] z ukrajinských tajných služeb.
+[59:39] Z ukrajinských tajných služeb.
+[59:43] Ty lidi byli souzený
+[59:44] na základě informací
+[59:46] z ukrajinských tajných služeb.
+[59:48] To znamená,
+[59:48] že česká tajná služba
+[59:50] a ukrajinská tajná služba
+[59:51] jsou ve velmi úzký spolupráci.
+[59:54] A nahrnou v Rakousku
+[59:55] vadí jako jo,
+[59:56] agenti ukrajinských tajných služeb.
+[59:58] To se fakt divím.
+[59:59] To se fakt divím.
+[01:00:00] To je potřeba něco
+[01:00:00] v dělat s tím Rakouskem,
+[01:00:02] protože v České republice
+[01:00:04] ukrajinských tajných služby,
+[01:00:05] bych řekl,
+[01:00:06] že mají docela silný slovo.
+[01:00:10] No jo, Rakousani, to víš.
+[01:00:14] Rakousani, ty neví,
+[01:00:15] jak se to má dělat sakra.
+[01:00:17] Když přijedu ukrajinský tajný služby,
+[01:00:19] tak prostě postavím se do pozoru,
+[01:00:22] koudelkážo,
+[01:00:23] pozdravím a poslouchám sakra,
+[01:00:25] jak i dostávám rozkazy, ne?
+[01:00:27] A ne tady jako skíhat,
+[01:00:28] chytat někdy nějaký ukrajinský agenty.
+[01:00:32] Hodíte se, jak se to dělá
+[01:00:33] v České republice.
+[01:00:33] Pěkně sklopím paty,
+[01:00:35] našponuju se,
+[01:00:37] a jak něco řekne prostě
+[01:00:38] ukrajinský velicí důstojník,
+[01:00:40] tak plním rozkazy.
+[01:00:42] Tak Rakousani to vidí jinak,
+[01:00:43] nebo se s níme promluvit.
+[01:00:46] To se nechápu,
+[01:00:48] to se musí vyřešit.
+[01:00:49] To nebude trvat dlouho, nebojte se.
+[01:00:51] Ono i s tou neutralitou
+[01:00:53] už v těch jejich politických rozhodnutích
+[01:00:55] už to není zas tak slavný.
+[01:00:57] Oni moc dlouho asi
+[01:00:57] vojensky neutrální nezůstanou.
+[01:01:00] Turecký prezident Erdogan
+[01:01:02] schválil Mexskou dohodu
+[01:01:04] o společné obraně,
+[01:01:05] čímž dokončil její ratifikaci
+[01:01:08] Tureckém dohoda stanoví,
+[01:01:09] že ozbrojený útok
+[01:01:10] proti kterémukoliv ze tří členských států
+[01:01:13] bude považovat
+[01:01:14] za útok proti všem.
+[01:01:17] Pak zahrnuje vzájemnou
+[01:01:18] vojenskou a logistickou pomoc.
+[01:01:20] Sdílený z pravodajských informací,
+[01:01:23] společná vojenská cvičení
+[01:01:24] a spolupráci v obraném průmyslu.
+[01:01:27] Počítá rovněž z možnosti
+[01:01:28] přijetí dalších členů.
+[01:01:33] Tady Erdogan, říkám,
+[01:01:34] ten je lepší než Dominik Hašek.
+[01:01:36] Jo, protože Dominik Hašek
+[01:01:38] ten je chvilku s Ruskem,
+[01:01:39] chvilku proti Rusku.
+[01:01:40] Erdogan taky chvilku s Ruskem,
+[01:01:41] chvilku proti Rusku.
+[01:01:43] Ale teď si tady rozjel
+[01:01:44] ještě třetí takovou vlnu
+[01:01:46] a šel vytvořit s Pakistánem
+[01:01:49] a s Saudskou Arábí.
+[01:01:52] A říká se tomu teďko,
+[01:01:53] nech se tomu říká,
+[01:01:54] islámské nuklární NATO,
+[01:01:56] nebo jak tomu říkají?
+[01:01:58] Islámské nuklární NATO,
+[01:01:59] nebo tak nějak tomu říkají.
+[01:02:01] Jo, no tak je tady islámská,
+[01:02:04] taková jako krásná nám tady vzniká,
+[01:02:06] vojenská aliance,
+[01:02:07] poměrně silná.
+[01:02:08] Turecko je druhá nejsilnější armáda
+[01:02:09] NATO, pokud vím,
+[01:02:13] teda nevím, jestli ještě pořád.
+[01:02:16] Pákistán, ozburený jadernou zemí,
+[01:02:18] Saudská Arábě,
+[01:02:19] ty neví, kam nadspad peníze,
+[01:02:21] že tady několik desítek let
+[01:02:23] prodávali naftu celému světu.
+[01:02:25] Tak to je docela silná aliance,
+[01:02:27] která se zrodila.
+[01:02:28] Nuklární a jednou mají společný.
+[01:02:31] Takže jsou to všichni,
+[01:02:33] že jsou to všichni,
+[01:02:34] jak se jim říká,
+[01:02:37] že jsou to všechno muslimové.
+[01:02:42] Jak se tomu říká?
+[01:02:43] Ano, nějak se tomu říká ještě jinak,
+[01:02:45] ale muslimové, muslimové.
+[01:02:47] Tak, pojďme na další zprávu.
+[01:02:49] To je jako velmi nebezpečný,
+[01:02:50] tohle chto uvidíme,
+[01:02:51] jak bude korčulovat Erdogan dál,
+[01:02:55] protože Dominik Ašek,
+[01:02:56] ten je celkem průhlednej,
+[01:02:58] ten prostě nejdostal pukem do hlavy,
+[01:03:00] tak jezdí za Rusko,
+[01:03:01] od té doby, co dostal pukem do hlavy,
+[01:03:03] tak jezdí proti Rusku,
+[01:03:04] ale u Erdogana člověk nikdy neví.
+[01:03:07] Tam se to bude týbat.
+[01:03:08] Prostě Saudská Arábie je v podstatě v konfliktu.
+[01:03:14] Pakistán teda teďko je trošičku,
+[01:03:16] bych řekl, v kvědu z Indii,
+[01:03:17] ale tam to taky může přijít kdykoliv.
+[01:03:19] Turecko má docela problémy,
+[01:03:21] co se týče Řecka,
+[01:03:23] co se týče Kypru,
+[01:03:24] tak je to tam taky takový všelijaký napjatý.
+[01:03:27] Co se týče na Oru Kurdu,
+[01:03:29] tam je to taky takový napjatý,
+[01:03:30] takže to je takovej trošičku pytel s dynamitem.
+[01:03:34] Takováhle malá vojenská aliance,
+[01:03:36] nukleární, islamská.
+[01:03:39] Jenom tady píše,
+[01:03:41] že toho Haška kvepl po hlavě
+[01:03:45] ruský hokejista Pavel Bure,
+[01:03:48] kterým se říkalo ruská raketa,
+[01:03:51] takže nejchudák a mík řadnej,
+[01:03:53] to je Rus hokejista.
+[01:03:55] Jo, dostal hokejku po hlavě
+[01:03:58] od ruskýho nějakého hokejisty.
+[01:04:00] Chudák neměl ho líto,
+[01:04:01] toho Dominika Haška,
+[01:04:02] protože víte, jak všichni křičeli Hašek,
+[01:04:05] Hašek jako všichni milovali
+[01:04:06] a teď on prostě taková ostuda
+[01:04:07] jako českého národa,
+[01:04:09] ale prostě u něj je prostě blbý to,
+[01:04:11] on je třeba jako upřímný,
+[01:04:12] ale u něj je blbý to,
+[01:04:14] že je vidět,
+[01:04:14] že je opravdu dostal do té hlavy něčím,
+[01:04:16] jako, že to je fakt jako na první pohled vidět.
+[01:04:19] To je jako je blbý
+[01:04:19] a mě je ho líto,
+[01:04:20] jako mě je líto,
+[01:04:22] i když si někdo narodí jako hloupej
+[01:04:23] a je mi líto,
+[01:04:24] i když někdo prostě jako,
+[01:04:26] se mu to stane při sportu,
+[01:04:28] ale zase dostal dost peněz
+[01:04:30] jako za ten sport,
+[01:04:30] tak on si to vynáhradí někde,
+[01:04:32] ale je mi ho líto.
+[01:04:35] Tak jo,
+[01:04:36] tak tady si dáme ještě jeden
+[01:04:37] takový smutnej příspěch.
+[01:04:39] Při izraelském dronovém útoku
+[01:04:41] na kliniku v Gaze
+[01:04:42] zahynuli dva pracovníci
+[01:04:45] organizace lékaři
+[01:04:47] bez hranic.
+[01:04:48] Podle organizace šlo o neozbrojené členy
+[01:04:50] Ostrahy,
+[01:04:51] izraelská armáda tvrdí,
+[01:04:53] že oba můži byli členy Hamásu.
+[01:04:57] Tak.
+[01:04:59] No, tak ono,
+[01:05:00] lékaři bez hranic zní hezky.
+[01:05:02] Ono to zní jako nějakej doktor
+[01:05:04] v bílým plášky,
+[01:05:04] doktor Haus nebo něco takového,
+[01:05:06] který jede někam
+[01:05:08] do nějaký válečný zóny
+[01:05:10] a léčí tam pacienty,
+[01:05:11] ale ono,
+[01:05:12] lékaři bez hranic
+[01:05:13] úplně neznamená,
+[01:05:15] že když je někdo součástí
+[01:05:16] té organizace lékaři bez hranic
+[01:05:18] takže jsou to lékaři.
+[01:05:21] Jo, to je asi tak jako doktor vajíčko.
+[01:05:23] To, že je plešatý a má velkou hlavu,
+[01:05:25] neznamená, že je lékař.
+[01:05:27] On byl saniták v Českém Krumlově,
+[01:05:29] jezdil se sanitkou.
+[01:05:30] Vím to, protože mi prodával
+[01:05:31] v roce 2020
+[01:05:33] tu, jak se tomu říká,
+[01:05:36] dezinfekci, pokud co, jak to bylo.
+[01:05:39] My jsme to našli na Inzerád nebo kde?
+[01:05:41] Na Inzerád.
+[01:05:41] Mám manželka kejvá hlavou,
+[01:05:43] ona nechce mluvit o vysílání.
+[01:05:44] Na Inzerád, protože my jsme měli restauraci,
+[01:05:46] potřebovat jsme dezinfekci, tenkrát nebyla.
+[01:05:48] A v Inzerátu hlásil někdo,
+[01:05:50] že prodá dezinfekci,
+[01:05:52] tak jsme tam jeli na ten Inzerád do Krumlova
+[01:05:54] a bylo to proti mojí babice.
+[01:05:55] On je prostě jako soused naproti babice.
+[01:05:58] My jsme se neznali,
+[01:05:59] protože on je mladší, že jo?
+[01:06:01] Teď on otevřel tu dodávku
+[01:06:03] a tam měl prostě z tí nemocnice
+[01:06:04] tu dezinfekci,
+[01:06:06] tak nám odlil dvě flašky,
+[01:06:08] litra půlky od magnézie.
+[01:06:09] Ne, to bylo? Nebo co to bylo?
+[01:06:11] Od magnézie, taková ta tmavě modrá, ne?
+[01:06:12] Myslím, že to bylo.
+[01:06:14] Jo, my jsme mu dali nějaký kačky
+[01:06:15] a pak nám ještě dal asi čtyři roušky
+[01:06:18] jako ručně šitý od někoho
+[01:06:19] hadrový jako dárek,
+[01:06:21] když jsem dal po tom babice,
+[01:06:22] tak jsem byl rád.
+[01:06:22] Byl jsem rád.
+[01:06:23] My jsme se takhle s Vojtou vlastně seznámili,
+[01:06:26] že jo?
+[01:06:27] A od té doby se známe
+[01:06:28] a byl jsem rád,
+[01:06:29] že prostě mi prodal nějakou kradenou
+[01:06:31] dezinfekci z nemocnice,
+[01:06:34] protože my jsme žádnou neměli, jo?
+[01:06:36] Takže on jako rozhodně se umí postarat,
+[01:06:39] on jako ví, kde prostě
+[01:06:41] nějaký peníze narychle někde něco jako udělat,
+[01:06:44] to on ví, kde ty peníze tečou,
+[01:06:45] on tam vždycky přifaří,
+[01:06:47] ale není to doktor, jo?
+[01:06:48] Není to doktor.
+[01:06:49] A stejně to je s těma lékařem a bez ranic,
+[01:06:51] to nejsou z velký částky doktoři,
+[01:06:53] to jsou různý lidi,
+[01:06:55] kteří jsou placený z těch peněz,
+[01:06:57] z těch neziskových organizací,
+[01:06:59] tam se dobře platí a pojď,
+[01:07:00] půjdeme převáget migranty
+[01:07:02] nebo půjdeme dělat nějaký
+[01:07:03] jiný takovýhle aktivity.
+[01:07:05] To je prostě taková neziskovka,
+[01:07:07] něco jako člověk v plísni,
+[01:07:08] která dostává stovky milionů korun,
+[01:07:12] aby pomáhala lidem,
+[01:07:13] ale ve skutečnosti dělá spoustu takových aktivit,
+[01:07:16] jako pomoc migrantům támhle,
+[01:07:18] pomoc migrantům támhle,
+[01:07:19] ještě támhle tu zemi trošičku rozložíme,
+[01:07:22] tady tu zemi trošičku rozložíme
+[01:07:23] a podobně to je s těma lékařem a bez ranic.
+[01:07:27] Takže mě to jelí to,
+[01:07:28] že dva zabili,
+[01:07:29] ale nemůžu prostě jako souhlasit s tím,
+[01:07:32] že lékaři bez ranic by znamenalo,
+[01:07:34] že tam je prostě kaidejzní doktor Hausa
+[01:07:36] a nebo nějaká,
+[01:07:38] ale ono i s tou matkou Terezou,
+[01:07:40] ona dělala strašný věci,
+[01:07:41] takže to bych neříkal matka Tereza,
+[01:07:43] ale prostě nejsou to všechno jenom takový ty,
+[01:07:45] jo, vzpomínáte si Dirty Dancing,
+[01:07:47] Říšní ten, Říšňák,
+[01:07:49] Jo, Říšňák,
+[01:07:50] Patrik Svazý, Říšňák,
+[01:07:51] jo, víte,
+[01:07:52] jak tam byla baby,
+[01:07:53] jo, baby,
+[01:07:54] jak prostě chtěla pomáhat,
+[01:07:55] zabalte mi to,
+[01:07:56] pošlete to do Afriky,
+[01:07:57] tam těky mají hlad a tak dále.
+[01:07:59] Není každej,
+[01:08:00] kdo je v organizaci lékaři bez ranic,
+[01:08:02] není každej baby,
+[01:08:03] jo, nebo doktor Hausa.
+[01:08:04] Prostě tam je hromada lidí,
+[01:08:06] kteří berou hromadu peněz za to,
+[01:08:07] že cestujou po světě
+[01:08:08] a dělají různý agendy politický
+[01:08:11] v rámci těch agent,
+[01:08:13] těch 2030, 2050,
+[01:08:17] rozměstňování migrantů všude a tak dále.
+[01:08:20] Takže, že to je občas nebezpečná práce
+[01:08:22] a že to je určitě prolezlý agenty,
+[01:08:24] to jsem si jistý a jestli prostě někdo zabil,
+[01:08:26] mě to je líto,
+[01:08:27] samozřejmě mi líto každého lidského života,
+[01:08:30] jenom aby prostě,
+[01:08:31] ono to tak potom hezky zní,
+[01:08:33] lékaři bez ranic,
+[01:08:34] tamhle někdo zabil lékaře bez ranic.
+[01:08:36] No to nejsou lékaři.
+[01:08:37] Stejně tak jako doktor Vajíčko
+[01:08:38] není žádný doktor, jo.
+[01:08:40] On má vůbec žádný právo říkat si doktor.
+[01:08:42] Jo, on samozřejmě,
+[01:08:43] on má nějaký titul jako britský,
+[01:08:46] který jako, který by ho opravňoval k tomu,
+[01:08:50] aby mu říkali doktor v Británii,
+[01:08:53] protože tam je to úplně jinak
+[01:08:54] s tím vzděláním, jo,
+[01:08:55] to on to jednou vysvětloval.
+[01:08:56] Ale není to žádný doktor,
+[01:08:58] je to prostě jako jinak,
+[01:09:00] než my to myslíme jako doktor, jo.
+[01:09:01] Nesou to tyhle cty doktorzy.
+[01:09:03] No není to tak,
+[01:09:04] že by vám řekl,
+[01:09:05] vyplázněte jazyk,
+[01:09:06] tady vás bolí,
+[01:09:07] to jsou mandle,
+[01:09:07] tady máte antibiotika,
+[01:09:09] byste si na dva týdne lehnout.
+[01:09:10] Ne tenhle doktor,
+[01:09:11] a ne tyhle lékaři bez ranic.
+[01:09:12] Vysvětl jsem to dopodrobnám, myslím.
+[01:09:23] Každý člen lékařů bez ranic
+[01:09:26] je členem Hamasu,
+[01:09:27] tak s tomu můžeme ho točit.
+[01:09:32] Ne, to určitě,
+[01:09:33] každý člen Hamasu
+[01:09:34] taky nemusí být terorista,
+[01:09:36] že jo,
+[01:09:36] protože Hamas je politická organizace,
+[01:09:39] i když třeba z mýho pohledu
+[01:09:41] asi jako možná bych řekl,
+[01:09:44] že možná skoro každý bude
+[01:09:45] jako terorista,
+[01:09:47] ale to je těžko říct,
+[01:09:48] no víte, jak to říkal Miloš Zeman,
+[01:09:49] ne každý muslim je terorista,
+[01:09:52] ale každý terorista je muslim.
+[01:09:53] Ono to taky není úplně pravda,
+[01:09:54] ale prostě je to tak jako,
+[01:09:56] prostě je to tak jako trošičku,
+[01:09:58] nejenom.
+[01:09:59] Nemusí být každý člen lékařů
+[01:10:01] bez ranic členem Hamasu.
+[01:10:03] To ne, ale to neznamená,
+[01:10:04] že tyhle dva nemohly být
+[01:10:05] zrovna členy Hamasu.
+[01:10:07] A ono, tady prostě,
+[01:10:09] poslední dobou lidi si myslí,
+[01:10:10] že jsem nějakej protiizraelskej,
+[01:10:12] protože jsem hodně mluvil
+[01:10:13] o Gaze a o Libanonu
+[01:10:15] a o tom, co dělá ten izraelský režim
+[01:10:17] a o Šabat,
+[01:10:18] o Šabat Chabad Lubavíč
+[01:10:21] a o Sionismu,
+[01:10:22] o takových věcech.
+[01:10:23] Nejsem proti Izraeli.
+[01:10:25] Vždycky jsem měl Izrael rád
+[01:10:26] a vůbec ty lidi,
+[01:10:28] který žijou v Izraeli,
+[01:10:29] mám rád,
+[01:10:29] mám rád tu kulturu izraelskou,
+[01:10:31] mám rád jejich chalvy,
+[01:10:32] mám rád tu jejich muziku,
+[01:10:34] mám rád prostě ten jejich bordel,
+[01:10:35] mám rád, jak mají ty trubky
+[01:10:37] po barákách zvenku,
+[01:10:40] odpadní, vodovodní,
+[01:10:41] ty miliardy kabelů,
+[01:10:42] který se tam všude válí.
+[01:10:44] Mně se je sympatický,
+[01:10:45] že tam mají ty krásný,
+[01:10:46] drahý auta,
+[01:10:47] všechny rozmlácený napadr,
+[01:10:49] jak jezdí.
+[01:10:50] Mně se prostě Izrael líbí.
+[01:10:52] Dokonce mně se líbí
+[01:10:53] i ten Jeruzalém,
+[01:10:54] takový ten spirit,
+[01:10:56] co je ve vzduchu,
+[01:10:57] takový to,
+[01:10:58] že tam cítíte ty modlitby ve vzduchu,
+[01:11:00] jak je to protkaný těma modlitba.
+[01:11:02] Mně se to líbí.
+[01:11:03] Nemám rád prostě
+[01:11:04] takový ty pejzatý,
+[01:11:05] nafoukaný,
+[01:11:06] tyhle ty šílený,
+[01:11:08] jak se jim říká Bokeco,
+[01:11:09] tyhle ty žigy ortodoxní,
+[01:11:12] jak žijou v těch komunitách.
+[01:11:14] Nespomínáš si?
+[01:11:15] Ne.
+[01:11:16] No to nevadí.
+[01:11:17] Jsme dneska oba dva nevyspali.
+[01:11:20] Takže nemám rád
+[01:11:21] tyhle ty šílený fundamentalisty,
+[01:11:24] který prostě žijou mimo společnost
+[01:11:26] a nemájí mobily
+[01:11:27] a žijou jenom ženy,
+[01:11:29] žijou aby plodili
+[01:11:30] a mají 600 pravidel,
+[01:11:32] jak musí jít.
+[01:11:32] To to úplně nemám rád.
+[01:11:33] Ale ty obyčejní lidi vyzrali,
+[01:11:35] mám rád.
+[01:11:36] Izrael je krásný.
+[01:11:38] A i fěmně vystřelili,
+[01:11:39] tak jdu takový ty koule nahoru do vzduchu,
+[01:11:41] tam jsme byli s kamarádem
+[01:11:42] na pláži s kolotočem
+[01:11:43] a v Tel Avivu krásná pláž,
+[01:11:45] o ním tam lítají ty helikoptery pořád.
+[01:11:48] Prostě má to nějakou,
+[01:11:49] má to nějakou,
+[01:11:51] má to nějaký spirit.
+[01:11:53] Izrael.
+[01:11:54] Mně se to líbí.
+[01:11:55] Takže nejsem rozhodně proti Izraeli.
+[01:11:57] Nejsem ani proti lidem v Palestini,
+[01:12:00] ani proti lidem v Libanonu.
+[01:12:01] Prostě mě vadí ty společenský,
+[01:12:03] politický systémy,
+[01:12:04] který tam pořád válčí
+[01:12:06] a produkují války
+[01:12:07] a ty různý teroristický skupiny,
+[01:12:09] který tam jsou.
+[01:12:10] A zrovna jako na té straně
+[01:12:11] tam toho Hamásu a tak dávky,
+[01:12:14] v Palestini,
+[01:12:14] jich je prostě hodně.
+[01:12:17] Tak jo,
+[01:12:18] tak to byla moje poslední zpráva.
+[01:12:20] Už si dáme jenom
+[01:12:21] zprávu takovou,
+[01:12:23] takovou milou,
+[01:12:25] teda pro mě moc ne.
+[01:12:26] v České republice
+[01:12:27] začíná předvánoční období,
+[01:12:29] města a obce se postupně
+[01:12:31] zahalují do svateční výzdoby,
+[01:12:33] rozsvěcují si vánoční stromky,
+[01:12:36] otevírají se tradiční vánoční treji,
+[01:12:38] první adventní neděle,
+[01:12:40] letos případá na 29. listopadu.
+[01:12:43] Na městí se zaplňují stánkama,
+[01:12:46] občerstvení tradičními výrobky
+[01:12:48] s vánočními dekoracemi
+[01:12:49] a pustíme si,
+[01:12:51] jak se rozsvícel vánoční stromek,
+[01:12:54] teda jestli to chceš ještě předtím
+[01:12:55] nějak komentovat na staromáku.
+[01:13:00] No, jestli to bude z hudbou
+[01:13:02] nebo bez hudby, nevím,
+[01:13:03] ale to je skvělá zpráva, Zuzko.
+[01:13:05] Vím, že ty třeba jako říkáš,
+[01:13:06] že pro tebe to není dobrá zpráva,
+[01:13:08] protože třeba nemáš ráda.
+[01:13:12] No, jasně, říkáš,
+[01:13:12] že to je funk, ty Vánoce,
+[01:13:13] ale to je skvělá zpráva,
+[01:13:15] protože předvánoční doba, přátelé,
+[01:13:18] to je doba,
+[01:13:23] kde je takový to uklidnění společnosti.
+[01:13:27] Taková ta doba,
+[01:13:28] kdy si všímáme toho,
+[01:13:29] jak se máme rádi.
+[01:13:31] A v této době je prostě zakázaný
+[01:13:34] dělat politiku na veřejnosti,
+[01:13:37] něco kritizovat.
+[01:13:38] A to je ta nejlepší doba pro to,
+[01:13:40] aby se schválil dar 45 miliard pro Ukrajinu,
+[01:13:45] aby se otevřely hranice
+[01:13:46] pro další 100 tisíce Ukrajinců
+[01:13:48] do České republiky,
+[01:13:50] aby se přijal rychle zákon,
+[01:13:52] který umožní armádě povolávat zálohy
+[01:13:55] i bez toho,
+[01:13:56] aniž by byla válka a tak dál.
+[01:13:57] To je skvělá příležitost
+[01:13:59] pro globalistický politiky,
+[01:14:01] aby ještě víc dostali Ukrajinců
+[01:14:03] do České republiky,
+[01:14:04] aby nás ještě víc vyjíždímali o peníze,
+[01:14:06] aby ještě víc podpořili Ukrajinu.
+[01:14:08] Chápete, aby nám změnili zákony,
+[01:14:11] aby potom, až se probereme po Vánocí,
+[01:14:13] aby jsme si řekli,
+[01:14:14] Kristovon, o jestli ty Vánoce za to stály.
+[01:14:16] Ale jinak je to krásný období,
+[01:14:18] přátelé, krásný období.
+[01:14:28] Spousta příležitostí pro naše politiky,
+[01:14:31] ten stromek nebude zůstkout.
+[01:14:32] To jsme slibovali zbytěčně.
+[01:14:34] Tonda už usnul,
+[01:14:35] Tondu jsme uspali,
+[01:14:37] Tonda spí,
+[01:14:37] Tonda má dneska poslední den,
+[01:14:39] ten už to zapíchnul,
+[01:14:40] šel spát, řekl,
+[01:14:41] hele, už jsou Vánoce,
+[01:14:42] už jsou tu Vánoce.
+[01:14:44] Jo, píše, nepustíme.
+[01:14:45] A šel domů.
+[01:14:46] Šel pryč prostě.
+[01:14:48] Nepustíme,
+[01:14:49] Tonda řekl,
+[01:14:49] nepustíme.
+[01:14:50] Tondo, díky ti moc
+[01:14:51] za celý týden,
+[01:14:53] který jsi byl v práci,
+[01:14:55] že jsi pro nás dělal zprávy.
+[01:14:57] Tonda je prostě skvělej.
+[01:14:58] Akorát nevím,
+[01:14:59] proč není Vánoční stromek,
+[01:15:00] ale tak si ho představte,
+[01:15:01] ten stromek, jo,
+[01:15:02] na tom staromáku.
+[01:15:03] Prostě tam nasadili ten stromek,
+[01:15:05] že jo, tak to tam,
+[01:15:06] tohle s to svítí lidi,
+[01:15:07] punče, že jo,
+[01:15:08] krásný je.
+[01:15:09] To je krásný Vánoce zase.
+[01:15:11] Budeme nakupovat dárky,
+[01:15:13] super.
+[01:15:13] A za zády politici.
+[01:15:15] Ale paráda,
+[01:15:15] teď si nedívaj,
+[01:15:16] to nikdo nebude sledovat teďko,
+[01:15:19] jako 18. jdeme,
+[01:15:21] dáme Ukrajině 45 miliard prostě,
+[01:15:23] že nemají prachy,
+[01:15:24] to nevadí.
+[01:15:24] Takže já ještě vám řeknu
+[01:15:25] k tomu jednu věc, jo.
+[01:15:27] Musíte pochopit,
+[01:15:27] jak to funguje.
+[01:15:29] My máme rozpočet.
+[01:15:30] A teď tam jsou nějaké priority.
+[01:15:32] A teď ty lidi křičí,
+[01:15:33] že jo, ale tady není na školství,
+[01:15:35] tak nemůžete dávat Ukrajině
+[01:15:36] tolik peněz,
+[01:15:37] když není na školství.
+[01:15:38] Tady není na zemědělství,
+[01:15:39] my vám tam pojedeme traktorama
+[01:15:40] do té Prahy,
+[01:15:41] jestli budete dávat Ukrajinicům,
+[01:15:42] mám nám ne.
+[01:15:43] No tak se vymyslí to,
+[01:15:44] udělá se to jinak.
+[01:15:46] Chápete?
+[01:15:47] Udělá se dluh.
+[01:15:49] Udělá se dluh.
+[01:15:50] Prostě Ukrajině se dá
+[01:15:51] půjčka z půjčky.
+[01:15:53] Evropská unie si půjčí,
+[01:15:55] půjčí,
+[01:15:55] vytvoří se dluh.
+[01:15:57] Oni tomu taky říkají.
+[01:15:58] Zdílený dluh.
+[01:15:59] No a potom v tom rozpočtu
+[01:16:00] to už není tak,
+[01:16:02] aby se někdo bavil o tom,
+[01:16:03] teď nebude na zemědělství,
+[01:16:05] protože chtějí dát Ukrajincům,
+[01:16:07] tak Ukrajincům dát nemůžou.
+[01:16:08] Ne.
+[01:16:09] V rozpočtu se nejdřív
+[01:16:10] musí zaplatit dluhy.
+[01:16:12] A z toho, co zbyde,
+[01:16:14] se teprve rozdělujou peníze.
+[01:16:16] Takže tohle je chytrá metoda,
+[01:16:18] jak se vyhnout k tomu,
+[01:16:19] že by se někdo bavil o tom,
+[01:16:20] jestli Ukrajincům dáme tolik nebo tolik
+[01:16:22] oproti zemědělství,
+[01:16:24] oproti školství,
+[01:16:25] oproti důchodům.
+[01:16:26] Prostě se vytvoří dluh.
+[01:16:27] A pak už nad tím nikdo nespekuluje.
+[01:16:30] Takže pěkně před Vánocty 18.
+[01:16:32] v Evropské unii
+[01:16:33] 45 miliard zadluží všechny země.
+[01:16:36] A už potom nikdo nebude spekulovat nad tím,
+[01:16:39] jestli peníze na Ukrajinu máme nebo nemáme,
+[01:16:41] protože budou v dluhový položce.
+[01:16:43] A nejdřív se musí zaplatit dluhy.
+[01:16:44] A až z toho, co zbyde,
+[01:16:46] z toho se teprve dělá rozpočet.
+[01:16:47] Mějte se krásně, přátelé.
+[01:16:49] Hezký večer.
+[01:16:50] Uvidíme se zítra.
+[01:16:51] A vidíte, Tonda našel stromek.
+[01:16:52] Paráda. Uvidíme se zítra v 9.
+[01:16:54] U pravidelného nedělního živého vysílání.
+[01:16:56] Zuzko, to bude moc díky za celý týden zpráv.
+[01:16:58] Máme vás rádi.
+[01:17:00] A v ponděli zase u zpráv od 9.00.
