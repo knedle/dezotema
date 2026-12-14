@@ -3039,3 +3039,21 @@ osoby:
   popis: Jihoafrická právnička, bývalá vysoká komisařka OSN pro lidská práva
   sledovany: false
   vlastni_stranka: false
+- slug: lubomir-metnar
+  jmeno: Lubomír Metnar
+  aliasy: [Metnar]
+  popis: Ministr vnitra
+  sledovany: false
+  vlastni_stranka: false
+- slug: miguel-diaz-canel
+  jmeno: Miguel Díaz-Canel
+  aliasy: [Diaz de Canel, Díaz de Canela]
+  popis: Prezident Kuby
+  sledovany: false
+  vlastni_stranka: false
+- slug: raul-castro
+  jmeno: Raúl Castro
+  aliasy: [Ravl Kastro, Kastro]
+  popis: Bývalý prezident Kuby
+  sledovany: false
+  vlastni_stranka: false
