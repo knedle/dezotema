@@ -3057,3 +3057,84 @@ osoby:
   popis: Bývalý prezident Kuby
   sledovany: false
   vlastni_stranka: false
+- slug: andreas-noack
+  jmeno: Andreas Noack
+  aliasy: [Noak]
+  sledovany: false
+  vlastni_stranka: false
+- slug: jan-paces
+  jmeno: Jan Pačes
+  sledovany: false
+  vlastni_stranka: false
+- slug: roman-chlibek
+  jmeno: Roman Chlíbek
+  aliasy: [Chlípek]
+  sledovany: false
+  vlastni_stranka: false
+- slug: paul-walker
+  jmeno: Paul Walker
+  sledovany: false
+  vlastni_stranka: false
+- slug: jeffrey-epstein
+  jmeno: Jeffrey Epstein
+  sledovany: false
+  vlastni_stranka: false
+- slug: ghislaine-maxwell
+  jmeno: Ghislaine Maxwell
+  sledovany: false
+  vlastni_stranka: false
+- slug: bill-clinton
+  jmeno: Bill Clinton
+  aliasy: [Clintonovi]
+  sledovany: false
+  vlastni_stranka: false
+- slug: george-h-w-bush
+  jmeno: George H. W. Bush
+  aliasy: [Bush starší]
+  sledovany: false
+  vlastni_stranka: false
+- slug: john-podesta
+  jmeno: John Podesta
+  sledovany: false
+  vlastni_stranka: false
+- slug: brigitte-macronova
+  jmeno: Brigitte Macronová
+  aliasy: [Bridget]
+  sledovany: false
+  vlastni_stranka: false
+- slug: miroslav-kalousek
+  jmeno: Miroslav Kalousek
+  sledovany: false
+  vlastni_stranka: false
+- slug: marcel-de-graaff
+  jmeno: Marcel de Graaff
+  sledovany: false
+  vlastni_stranka: false
+- slug: karl-lauterbach
+  jmeno: Karl Lauterbach
+  sledovany: false
+  vlastni_stranka: false
+- slug: jens-spahn
+  jmeno: Jens Spahn
+  sledovany: false
+  vlastni_stranka: false
+- slug: smejkal
+  jmeno: Smejkal
+  sledovany: false
+  vlastni_stranka: false
+- slug: roman-kraus
+  jmeno: Roman Kraus
+  sledovany: false
+  vlastni_stranka: false
+- slug: naomi-wolf
+  jmeno: Naomi Wolf
+  sledovany: false
+  vlastni_stranka: false
+- slug: francis-boyle
+  jmeno: Francis Boyle
+  sledovany: false
+  vlastni_stranka: false
+- slug: nicholas-hulscher
+  jmeno: Nicholas Hulscher
+  sledovany: false
+  vlastni_stranka: false
