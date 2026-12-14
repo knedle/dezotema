@@ -1,0 +1,48 @@
+zdroj:
+  id: 2026-12-08_rajchl_valecni-stvaci-jdete-na-ukrajinu-8-12-2026
+  mluvci: rajchl
+  kanal: Jindřich Rajchl
+  titul: Válečným štváčům – seberte se a jděte na Ukrajinu (8. 12. 2026)
+  datum: 2026-12-08
+  url: https://www.facebook.com/100063460865205/videos/1145086451623000
+  prepis: prepisy/done/2026-12-08_Jindřich-Rajchl_287K-views-30K-reactions-V-posledních-dnech-se-roztrh.txt
+  delka: "00:02:28"
+  rezim: standard
+  poznamka: 2,5 min; zpracována všechna témata (automaticky, bez výběru). Výzva „válečným štváčům“, ať jdou
+    bojovat na Ukrajinu, je posměšná a míří na neurčitou skupinu bez dehumanizace a bez výzvy k násilí vůči
+    nim, proto ji nevedu jako stochastický teror.
+vyroky:
+- id: rajchl-2026-12-08-01
+  typ: postoj
+  temata:
+  - valka-nato-rusko
+  - media-propaganda
+  nadpis: Strašení válkou – politici nemají připravovat občany na válku, ale zajistit mír (Rajchl, 8. 12. 2026)
+  text: |
+    Rajchl tvrdí, že se v posledních dnech „roztrhl pytel“ se zprávami, jejichž společným cílem je vyděsit
+    občany, že válka je za rohem a brzy budou dopadat ruské rakety. Jako příklady uvádí Pavlův výrok, že je
+    to „jen otázka času“, zprávu Seznamu o SMS službě s upozorněním na kryty od února a návrhy na společné
+    zasedání bezpečnostního a obranného výboru. Za úkol politiků považuje zajistit občanům bezpečnou
+    budoucnost v míru. Kdo to nedokáže, má podle něj z politiky odejít. Za své osobní selhání by považoval,
+    kdyby se ČR za jeho působení v politice dostala do války.
+  citace:
+  - text: Politici tady nejsou od toho, aby připravovali občany na válku. Politici tady jsou od toho, aby
+      zajistili pro naše občany bezpečnou budoucnost míru.
+    cas: "01:25"
+  osoby:
+  - {osoba: petr-pavel, vztah: negativni, kontext: 'Jeho výrok, že dopad raket je „jen otázka času“, řadí mezi strašení válkou'}
+- id: rajchl-2026-12-08-02
+  typ: postoj
+  temata:
+  - valka-ukrajina-prubeh
+  - valka-nato-rusko
+  nadpis: „Válečníci, seberte se a jděte na Ukrajinu“ – i s razítkem NSZ (Rajchl, 8. 12. 2026)
+  text: |
+    Těm, kdo vyzývají k přípravě na válku, Rajchl vzkazuje, ať jdou bojovat na Ukrajinu, „tam si můžete
+    válčit až do Aleluja“. Připomíná čerstvé rozhodnutí Nejvyššího státního zastupitelství, že služba
+    v ukrajinské armádě není trestným činem. S tímto rozhodnutím sice zásadně nesouhlasí, ale „válečným
+    štváčům“ podle něj dává „štempl“, aby se mohli hned vydat na frontu.
+  citace:
+  - text: My tady válku nechceme. Pokud vy ano, seberte se a běžte na Ukrajinu. To je to nejlepší, co můžete
+      udělat.
+    cas: "02:18"
