@@ -334,14 +334,13 @@ vyroky:
   temata:
   - politicky-system
   podtema: Program PRO
-  nadpis: Program deregulace – proti rušení nemocnic (Šluknov), zákazu alkoholu po 22 h i prodeje živých kaprů
+  nadpis: Program deregulace – proti rušení nemocnic (Šluknov) i zákazu alkoholu po 22 h
     (Rajchl, 13. 12. 2026)
   text: |
     Rajchl odmítá zavírání porodnic a nemocnic. Zastane se spolku ze Šluknovského výběžku, kde má být
     zrušena nemocnice pro spádovou oblast 54 tisíc lidí, a chce zachovat aspoň pohotovost. Nebude hlasovat
     pro návrh ministra Vojtěcha omezit prodej alkoholu po 22. hodině. Pokud by ho Vojtěch prosadil
-    s opozicí, šlo by podle Rajchla o podraz na koalici. Odmítá i nápad pana Pospíšila zakázat prodej
-    živých kaprů. Chce se chlubit „počtem zrušených zákonů“, nařízení a směrnic EU. Stát má podle něj
+    s opozicí, šlo by podle Rajchla o podraz na koalici. Chce se chlubit „počtem zrušených zákonů“, nařízení a směrnic EU. Stát má podle něj
     zajistit bezpečnost, zdravotnictví, školství a sociální služby a jinak se „nemá plést lidem do
     života“.
   citace:
@@ -349,7 +348,6 @@ vyroky:
     cas: "53:00"
   osoby:
   - {osoba: adam-vojtech, vztah: negativni, kontext: 'Odmítá jeho návrh omezit prodej alkoholu po 22. hodině'}
-  - {osoba: jiri-pospisil, vztah: negativni, kontext: 'Odmítá jeho nápad zakázat prodej živých kaprů'}
 - id: rajchl-2026-12-13-17
   typ: postoj
   temata:
