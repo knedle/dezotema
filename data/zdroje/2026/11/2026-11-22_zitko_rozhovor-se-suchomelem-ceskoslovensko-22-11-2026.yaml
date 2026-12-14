@@ -242,6 +242,8 @@ vyroky:
     horizont: do Vánoc 2026 (45 dní od 4. 11.)
     horizont_do: 2026-12-24
     stav: ceka
+    vyhodnoceni:
+    - {datum: 2026-12-12, text: '12. 12. Zítko (Večerníček) říká, že Trump má pověření od FBI (Patel) a „nic nebrání“ vyhlášení vojenského stanného práva; zatím nevyhlášeno — viz [Večerníček 12. 12.](/zdroje/2026-12.md#2026-12-12_zitko_vecernicek-12-12-2026-21-21).', stav: ceka}
 - id: zitko-2026-11-22-56
   typ: predikce
   temata: [valka-ukrajina-prubeh, konspirace-ceskoslovensko]

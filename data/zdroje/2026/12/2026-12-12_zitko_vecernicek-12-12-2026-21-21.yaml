@@ -1,0 +1,545 @@
+zdroj:
+  id: 2026-12-12_zitko_vecernicek-12-12-2026-21-21
+  mluvci: zitko
+  kanal: Československo TV2 (jana peterkova official 3)
+  titul: Večerníček 12/12 21:21 — obnova ČSR, G20 v Miami, Operation Blackout, Central Casting, past na Obamu, experiment „vstávání na pípnutí“
+  datum: 2026-12-12
+  cas: "21:21"
+  url: https://m.facebook.com/watch/?v=3090846714588168&_rdr
+  prepis: prepisy/done/2026-12-13_Československo-TV2_25-reactions-6-comments-jana-peterkova-official-3-.txt
+  delka: "01:42:29"
+  rezim: standard
+  poznamka: "Druhé vysílání soboty 12. 12. 2026 (po poledním Sobotním portálu; titulek „12/12 VEČERNÍČEK 21:21“, konec cca 23:03; datum v názvu přepisu 13. 12. je datum stažení). Zítko mluví sám. Přehrávaný večerníček Křemílek a Vochomůrka (jen jeho úvodní historka o Srdcem pro vlast, Trčkovi, Šlaichovi, Cemprovi a Kořenářovi) a cizí video se sociálním experimentem „vstávání na pípnutí“ (cizí řeč, 01:04–01:25) nejsou zpracovány, jen Zítkův komentář. Zpracováno všech 17 témat podkladů, sloučena okrajová (29 výroků, z toho 8 predikcí a 4 hraniční stoch. teror). Stoch. teror jako hraniční: „lov představitelů deep state“ (Trump/Patel, souhlasně), veřejné vojenské tribunály a „z lovců se stávají lovení“ (Obama), volební podvodníci „zaslouženě potrestáni“ za velezradu, souhlasné líčení poprav Clintonové, Obamy, Bushe a Cheneyho. Jako teror NEzapsáno (rozhodnutí uživatele a urážky bez výzvy): očkovaní jako „zombíci/NPC“; komiks o „superhrdinovi Péťovi“, který „kosí zaočkované“ (humorná nadsázka bez reálného terče, zmíněno jen v textu výroku); urážky senátorů („banda idiotů“, „cirkusoví umělci“) a „kokoti“ (virologové, politici, Rakušan), „zrůda“ (Cempr), „tchoř“ (Trčka). Nezpracováno: reklamy Bewit, osobní historky, nabídka dárku, pozvánky. Přepis je zkomolený (rozsekaný po slovech), citace jsou přejaty bez úprav, časy z přepisu."
+vyroky:
+- id: zitko-2026-12-12-50
+  typ: tvrzeni
+  temata: [konspirace-ceskoslovensko, suverenita-eu]
+  nadpis: "Jedinou reálnou cestou z EU a NATO je obnova Československa bez politických stran; po válkách rozhodnou vítězné mocnosti (Zítko, 12. 12. 2026)"
+  text: |
+    Zítko opakuje svůj banner, že jedinou reálnou cestou z EU a NATO je „obnova a zpětvzetí Československa bez politických stran“,
+    a vyzývá, ať přijde kdokoli s lepším nápadem; zatím prý žádný reálnější neslyšel. Obnova má proběhnout v rámci ukončení válek
+    (Írán, Ukrajina) včetně nových definic hranic a odlišení státu Čechoslováků od „podvodem vzniklých korporací Čechia a Slovakia“.
+    Tvrdí, že stejně jako po obou světových válkách rozhodnou o hranicích vítězné mocnosti, a že rozdělení z roku 1993 nelze
+    obhajovat tím, že „jsme si zvykli“, tak jako se nedal obhajovat protektorát.
+  citace:
+  - text: tak zatím jsem žádnou jinou reálnou možnost neslyšel.
+    cas: "17:50"
+  - text: tak i po druhé světové válce budou rozhodovat vítězné mocnosti o tom, jaká bude podoba hranic nejenom v Evropě, ale i ve světě
+    cas: "21:16"
+  osoby:
+  - {osoba: donald-trump, vztah: pozitivni, kontext: "Cituje jeho tvrzení, že 80 % věcí je lidem skryto"}
+  vazby:
+  - {na: zitko-2026-12-12-13, typ: opakovani}
+- id: zitko-2026-12-12-51
+  typ: predikce
+  temata: [valka-ukrajina-prubeh, konspirace-deep-state-qanon]
+  nadpis: Zítko — na G20 v Miami (14.–15. 12.) už „žluto-modří“ nebudou mít prostor a Zelenský nebude (12. 12. 2026)
+  text: |
+    Zítko předpovídá, že na summitu G20 v Miami 14.–15. 12. už „žluto-modří“ (Ukrajina) nebudou mít prostor pro „kradení a praní
+    peněz přes válečnou zatáčku“ a že se nepočítá s účastí Zelenského. Jako indicii pouští judistické video o rozložení sil
+    a tvrdí, že EU tahá za „čím dál kratší konec“.
+  citace:
+  - text: na té G20 v Miami 14. a 15. prosince, že tam prostě žluto-modří už nebudou mít nějaký prostor pro další kradení, praní peněz
+    cas: "19:19"
+  - text: určitě se nepočítá, že by tam byl Zelenský.
+    cas: "35:29"
+  osoby:
+  - {osoba: volodymyr-zelenskyj, vztah: negativni, kontext: "Podle Zítka nebude na G20 v Miami"}
+  vazby:
+  - {na: zitko-2026-12-12-15, typ: opakovani}
+  predikce:
+    horizont: 14.–15. 12. 2026 (G20 v Miami)
+    horizont_do: 2026-12-15
+    stav: ceka
+- id: zitko-2026-12-12-52
+  typ: tvrzeni
+  temata: [konspirace-deep-state-qanon, rodina-deti]
+  nadpis: "Veřejné vojenské tribunály za zločiny na dětech a adrenochrom; aktivován Military Commissions Act a Insurrection Act (Zítko, 12. 12. 2026)"
+  text: |
+    Zítko tvrdí, že celosvětově sílí „vojenské právo“ a že za zločiny na dětech včetně výroby a konzumace adrenochromu budou
+    organizovány veřejné vojenské tribunály. Podle něj je aktivován zákon o vojenských komisích i zákon o povstání (výkonné příkazy
+    od roku 2017) a „musí se to vyčistit pořádně a všude“.
+  citace:
+  - text: budou organizovány veřejné vojenské tribunály, aby se zachránili republiky.
+    cas: "23:01"
+  vazby:
+  - {na: zitko-2026-12-12-24, typ: opakovani}
+  - {na: zitko-2026-11-22-55, typ: opakovani}
+- id: zitko-2026-12-12-53
+  typ: tvrzeni
+  temata: [konspirace-deep-state-qanon]
+  nadpis: "Past na Obamu: dvojník před velkou porotou, ztráta imunity, Flynn (Zítko, 12. 12. 2026)"
+  text: |
+    Zítko tvrdí, že na demokraty a Obamu „sklapla past“: Obama může být předvolán před velkou porotu a nemůže se odvolat na pátý
+    dodatek (jako Fauci, který podle Zítka 111× zopakoval svou mantru), protože by jako soukromá osoba přišel o imunitu, pokud by
+    lhal. Zopakuje i tvrzení, že se Obama narodil v Keni, a že „z lovců se stávají lovení“: stejnou taktiku, jakou proti gen. Flynnovi
+    (zatčen FBI po schůzce v Bílém domě), prý nyní použijí na Obamova dvojníka. Real Raw News podle něj uvedly, že Obamův klon byl
+    popraven, ale pro „spáče“ je potřeba to veřejnosti předložit v repríze. Flynna zmiňuje také jako signatáře deklarace obnovení
+    republiky z května 2021 a „údajného syna Marilyn Monroe“.
+  citace:
+  - text: Obama může být nyní předvolán před velkou porotu, ale nemůže se odvolat na pátý dodatek, právo nevypovídat
+    cas: "24:37"
+  - text: z lovců se stávají lovení a z lovených se stávají lovci.
+    cas: "26:35"
+  osoby:
+  - {osoba: barack-obama, vztah: negativni, kontext: "Podle Zítka (resp. jeho dvojník) chycen v pasti před velkou porotou"}
+  - {osoba: mike-flynn, vztah: pozitivni, kontext: "Generál zatčený za Obamy, později signatář deklarace obnovení republiky"}
+  - {osoba: anthony-fauci, vztah: negativni, kontext: "Uveden jako příklad odvolávání se na pátý dodatek"}
+  vazby:
+  - {na: zitko-2026-12-01-15, typ: posun}
+  - {na: zitko-2026-11-25-03, typ: opakovani}
+- id: zitko-2026-12-12-54
+  typ: predikce
+  temata: [konspirace-deep-state-qanon]
+  nadpis: Zítko — Obama (resp. jeho dvojník) před velkou porotou a „show“ veřejnosti (12. 12. 2026)
+  text: |
+    Zítko předpovídá, že stejná taktika jako proti Flynnovi bude použita na Obamova dvojníka v rámci „show“, která bude
+    na základě vojenské operace prezentována lidem; horizont neurčuje.
+  citace:
+  - text: Takže stejná taktika a strategie je teď použitá na dvojníka obamy v rámci té show, která teď bude na základě vojenské operace prezentována lidem.
+    cas: "26:42"
+  osoby:
+  - {osoba: barack-obama, vztah: negativni, kontext: "Podle Zítka bude jeho dvojník předvolán před velkou porotu"}
+  vazby:
+  - {na: zitko-2026-12-12-53, typ: opakovani}
+  predikce:
+    horizont: neurčeno
+    stav: ceka
+- id: zitko-2026-12-12-55
+  typ: stoch-teror
+  temata: [konspirace-deep-state-qanon]
+  nadpis: Trump „se bude věnovat lovu představitelů deep statu“ (Zítko podává souhlasně, 12. 12. 2026)
+  text: |
+    Zítko přebírá a souhlasně komentuje výrok, který přisuzuje Trumpovi při předání vyznamenání Kashi Patelovi: Trump prý po odchodu
+    z úřadu bude věnovat „lovu představitelů deep statu“. Terč je kolektivní a konspirační, násilí není popsáno; hraniční.
+  citace:
+  - text: Opustím prezidentský úřad a budu se věnovat tomuto. To znamená lovu těch představitelů deep stateu. Tahle práce se mi líbí víc
+    cas: "32:03"
+  osoby:
+  - {osoba: donald-trump, vztah: pozitivni, kontext: "Podle Zítka chce lovit představitele deep statu"}
+  - {osoba: kash-patel, vztah: pozitivni, kontext: "Ředitel FBI, údajně předal Trumpovi vyznamenání a plánuje cestu do Moskvy"}
+  vazby:
+  - {na: zitko-2026-12-12-37, typ: opakovani}
+  teror:
+    terc: představitelé deep statu
+    hranicni: true
+- id: zitko-2026-12-12-56
+  typ: stoch-teror
+  temata: [konspirace-deep-state-qanon]
+  nadpis: Veřejné vojenské tribunály, „vyčistit pořádně a všude“ a „z lovců se stávají lovení“ (Obama, Zítko, 12. 12. 2026)
+  text: |
+    Zítko souhlasně líčí, že pachatelé zločinů na dětech budou souzeni před veřejnými vojenskými tribunály a „musí se to vyčistit
+    pořádně a všude“, a že Obamův dvojník bude „loven“. Terč je nepřesně vymezený (pachatelé, v případě Obamy konkrétní osoba),
+    výzva k násilí nezazní, jde o líčení očekávaného trestního stíhání; hraniční.
+  citace:
+  - text: musí se to vyčistit pořádně a všude
+    cas: "23:10"
+  - text: z lovců se stávají lovení a z lovených se stávají lovci.
+    cas: "26:35"
+  osoby:
+  - {osoba: barack-obama, vztah: negativni, kontext: "Podle Zítka bude jeho dvojník stíhán a „lovený“"}
+  vazby:
+  - {na: zitko-2026-12-12-45, typ: opakovani}
+  - {na: zitko-2026-12-12-46, typ: opakovani}
+  teror:
+    terc: pachatelé zločinů na dětech a Obama (dvojník)
+    hranicni: true
+- id: zitko-2026-12-12-57
+  typ: predikce
+  temata: [konspirace-deep-state-qanon]
+  nadpis: Zítko — „nic nebrání“ vyhlášení vojenského stanného práva (12. 12. 2026)
+  text: |
+    Zítko tvrdí, že Trump jako vrchní velitel má pověření od FBI (Patel) a že nic nebrání vyhlášení vojenského stanného práva.
+    Horizont neurčuje.
+  citace:
+  - text: a nic nebrání military marshal law, což je vyhlášení vojenského staného práva.
+    cas: "32:30"
+  osoby:
+  - {osoba: donald-trump, vztah: pozitivni, kontext: "Podle Zítka může vyhlásit stanné právo"}
+  vazby:
+  - {na: zitko-2026-11-22-55, typ: opakovani}
+  predikce:
+    horizont: neurčeno
+    stav: ceka
+- id: zitko-2026-12-12-58
+  typ: postoj
+  temata: [valka-ukrajina-prubeh, media-propaganda]
+  nadpis: Senát ČR v Kyjevě jako „hanba“ a hollywoodská turistika; senátoři zdarma vs. honorované celebrity (Zítko, 12. 12. 2026)
+  text: |
+    Zítko ostře kritizuje návštěvu českých senátorů v Kyjevě jako „hanbu“ a „cirkusové vystoupení“. Tvrdí, že celebrity za
+    „hollywoodskou turistiku“ na Ukrajinu dostaly stovky milionů a miliony (Jolie přes 20 mil. USD, Van Damme asi 1,5 mil., Penn asi
+    4 mil.), kdežto senátoři prý jen letenku a diety. Sdílí příspěvek Hynka Charouše, který vystoupení označil za „infantilní,
+    nechutné a vrcholně trapné“. Ostré urážky (idioti, „banderovská ukronacistická prdel“) jsou bez výzvy k násilí.
+  citace:
+  - text: banda idiotů z korporace Česko, myslím si, že si říkají senátoři, tak se takhle předvedli.
+    cas: "27:04"
+  - text: infantilní, nechutné a vrcholně trapné vystoupení
+    cas: "29:32"
+  osoby:
+  - {osoba: angelina-jolie, vztah: negativni, kontext: "Podle Zítka dostala za výlety na Ukrajinu aspoň 20 mil. USD a „zbytky adrenochromu“"}
+  - {osoba: sean-penn, vztah: negativni, kontext: "Podle Zítka dostal za cestu do Kyjeva asi 4 mil. USD"}
+  - {osoba: jean-claude-van-damme, vztah: negativni, kontext: "Podle Zítka dostal za cestu do Kyjeva asi 1,5 mil. USD"}
+  - {osoba: hynek-charous, vztah: pozitivni, kontext: "Zítko sdílí jeho kritiku senátorů"}
+  - {osoba: volodymyr-zelenskyj, vztah: negativni, kontext: "Vystoupení v Kyjevě označuje za „banderovské“"}
+  vazby:
+  - {na: tarabova-2026-12-11-01, typ: souhlas}
+- id: zitko-2026-12-12-59
+  typ: predikce
+  temata: [valka-ukrajina-prubeh]
+  nadpis: "Zítko — poválečné uspořádání: Rusko dostane území, USA suroviny a 350 mld., Čína zakázky (12. 12. 2026)"
+  text: |
+    Zítko předpovídá, že velká část území Ukrajiny bude postoupena Rusku, suroviny připadnou USA, Trump bude chtít zpět 350 mld.
+    z éry „falešného Bidena“, Čína dostane zakázky na obnovu a Ukrajině zůstane „sláva“. Horizont neurčuje.
+  citace:
+  - text: Takhle nějak to v rámci toho poválečného uspořádání se dá predikovat, že to takhle dopadne.
+    cas: "30:27"
+  osoby:
+  - {osoba: joe-biden, vztah: negativni, kontext: "Podle Zítka „falešný Biden“, jehož éra vytvořila dluh 350 mld."}
+  - {osoba: donald-trump, vztah: neutralni, kontext: "Podle Zítka bude chtít zpět 350 mld."}
+  vazby:
+  - {na: zitko-2026-11-22-56, typ: souhlas}
+  predikce:
+    horizont: neurčeno
+    stav: ceka
+- id: zitko-2026-12-12-60
+  typ: tvrzeni
+  temata: [konspirace-deep-state-qanon]
+  nadpis: Trump na Floridě 23 dní, shutdown od 12. 12. a „Operation Blackout“ jako indicie blackoutu (Zítko, 12. 12. 2026)
+  text: |
+    Zítko skládá „indicie“: Trump s Melanií odjel 12. 12. na 23 dní do Mar-a-Lago („zimní Bílý dům“), Bílý dům je opuštěný
+    a oplocený, government shutdown má začít téhož dne v 00:01 východního času a Bílý dům sdílel mem „Operation Blackout“
+    se zmínkou o zabavení 17 mld. USD. Podle něj to vede k „deseti dnům temnoty“, na něž někteří čekají „jako děti cestou do
+    Chorvatska“. Zmiňuje i Melaniinu knihu a věnečky připomínající „KV“ a Eviččinu „časovou osu“ (Eva Decroix).
+  citace:
+  - text: Q nám říkal, že Blackout je nezbytný a tím to bude začínat
+    cas: "34:55"
+  osoby:
+  - {osoba: donald-trump, vztah: pozitivni, kontext: "Podle Zítka odjel na 23 dní do Mar-a-Lago"}
+  - {osoba: melania-trumpova, vztah: neutralni, kontext: "Odjela s Trumpem, kniha a věnečky"}
+  - {osoba: eva-decroix, vztah: pozitivni, kontext: "Zítko odkazuje na její „časovou osu“"}
+  vazby:
+  - {na: zitko-2026-12-12-37, typ: posun}
+  - {na: zitko-2026-11-29-22, typ: posun}
+- id: zitko-2026-12-12-61
+  typ: predikce
+  temata: [konspirace-deep-state-qanon]
+  nadpis: Zítko — blackout („deset dnů temnoty“) a po něm spuštění kvantového finančního systému (12. 12. 2026)
+  text: |
+    Zítko tvrdí, že podle Q je blackout nezbytný a teprve po něm se spustí kvantový finanční systém s krytím zlatem, a že „už
+    tam budeme velmi brzy“. Zmiňuje i JFK Jr. (obrázek holubice míru) a Trumpa v kostýmu Batmana jako „Q-drops“.
+  citace:
+  - text: Q nám říkal, že Blackout je nezbytný a tím to bude začínat a teprve potom bude kvantový spuštěn finanční systém s krytím zlatem.
+    cas: "34:55"
+  - text: vypadá to, že už tam budeme velmi brzy.
+    cas: "34:49"
+  osoby:
+  - {osoba: john-f-kennedy-jr, vztah: pozitivni, kontext: "Obrázek holubice míru jako indicie"}
+  vazby:
+  - {na: zitko-2026-11-29-22, typ: opakovani}
+  predikce:
+    horizont: velmi brzy (do cca 18. 12. 2026)
+    stav: ceka
+- id: zitko-2026-12-12-62
+  typ: predikce
+  temata: [konspirace-deep-state-qanon, volby-2026]
+  nadpis: Zítko — okno k odhalení volebního podvodu v USA do 18. 12. (12. 12. 2026)
+  text: |
+    Zítko opakuje, že časové okno odhalení podvodu v amerických volbách 3. 11. končí 18. 12., a připojuje G20 v Miami 14.–15. 12.
+  citace:
+  - text: časové okno odhalení podvodu v amerických volbách 3. listopadu v tom poločase je do 18. prosince
+    cas: "35:12"
+  vazby:
+  - {na: zitko-2026-12-12-38, typ: opakovani}
+  - {na: zitko-2026-11-28-07, typ: opakovani}
+  predikce:
+    horizont: do 18. 12. 2026
+    horizont_do: 2026-12-18
+    stav: ceka
+- id: zitko-2026-12-12-63
+  typ: predikce
+  temata: [konspirace-deep-state-qanon, digitalni-kontrola]
+  nadpis: "Zítko — EBS: obrazovky zčernají na 72 s a objeví se slovo „Reset“ (12. 12. 2026)"
+  text: |
+    Zítko čte příspěvek, podle něhož na každé obrazovce nastane 72 s černé a na jeden snímek zelené slovo „Reset“ bez dalšího
+    vysvětlení, a přidává, že to ukazuje, jak bude probíhat EBS; radí „zůstat v klidu“.
+  citace:
+  - text: Každá obrazovka zčerná na 72 sekund. Poté se na jednu sekundu zobrazí jediné zelené slovo Reset.
+    cas: "01:28:47"
+  vazby:
+  - {na: zitko-2026-12-12-35, typ: opakovani}
+  predikce:
+    horizont: neurčeno
+    stav: ceka
+- id: zitko-2026-12-12-64
+  typ: tvrzeni
+  temata: [konspirace-deep-state-qanon]
+  nadpis: Central Casting — Biden popraven před inaugurací, Jim Carrey, Čermák a „jiný Babiš“ jako figuranti; klon za 3–6 měsíců (Zítko, 12. 12. 2026)
+  text: |
+    Zítko opakuje, že Biden byl popraven před inaugurací a veřejně vystupoval figurant s jinýma ušima, nosem a bradou. Originál
+    údajně podepsal bombardování Jugoslávie a hrozilo se Klausovi a Mečiarovi, že ČSR „udělají totéž“, pokud se nerozdělí.
+    Rozdíly ukazuje i na Jimu Carreym a Tomáši Čermákovi (jiná jizva ve tvaru ještěrky, uši, oči). Tvrdí, že maska je levná,
+    kdežto klon vznikne za 3–6 měsíců v biolabech, které „bílé klobouky“ zlikvidovaly, a že dvojníků Trumpa i Putina je
+    minimálně 20. Podle něj je dnešní Babiš „jiný než původní“ a říká „tak jsme se nechali napálit“.
+  citace:
+  - text: no zapadlý očíčka za maskou, to je fejkovej Joe Biden
+    cas: "38:55"
+  - text: maska není vůbec nic drahýho, klon je podstatně dražší, ale dokázali ho vyrobit za tři až šest měsíců v těch biolabácích
+    cas: "39:15"
+  osoby:
+  - {osoba: joe-biden, vztah: negativni, kontext: "Podle Zítka popraven a nahrazen figurantem"}
+  - {osoba: jim-carrey, vztah: neutralni, kontext: "Podle Zítka nahrazen dvojníkem"}
+  - {osoba: tomas-cermak, vztah: neutralni, kontext: "Podle Zítka má jinou jizvu, uši a oči než původní"}
+  - {osoba: andrej-babis, vztah: negativni, kontext: "Podle Zítka „jiný Babiš než původní“"}
+  - {osoba: vaclav-klaus, vztah: neutralni, kontext: "Podle Zítka mu hrozili rozdělením ČSR"}
+  - {osoba: vladimir-meciar, vztah: neutralni, kontext: "Podle Zítka mu hrozili rozdělením ČSR"}
+  - {osoba: vladimir-putin, vztah: neutralni, kontext: "Podle Zítka má minimálně 20 dvojníků"}
+  - {osoba: donald-trump, vztah: neutralni, kontext: "Podle Zítka má minimálně 20 dvojníků a je izolován v Cheyenne Mountain"}
+  vazby:
+  - {na: zitko-2026-12-12-03, typ: opakovani}
+  - {na: zitko-2026-11-22-08, typ: opakovani}
+  - {na: zitko-2026-12-02-04, typ: opakovani}
+- id: zitko-2026-12-12-65
+  typ: tvrzeni
+  temata: [covid-vakciny]
+  nadpis: 65 % obyvatel „zabodáno biologickou zbraní“ (def. Boyla) a komiks o neočkovaném „superhrdinovi Péťovi“ (Zítko, 12. 12. 2026)
+  text: |
+    Zítko opakuje, že v českých zemích je údajně „zabodáno“ 65 % lidí biologickou zbraní hromadného ničení, a odvolává se na
+    definici prof. Francise Boyla. Vzpomíná na vlastní komiks z let 2021–2022 o neočkovaném „superhrdinovi Péťovi“, který
+    jako neočkovaný údajně dokáže „nakazit a zabít“ očkované (humorná nadsázka bez reálného terče). Poškozeným doporučuje produkty
+    firmy Bewit (reklama není zpracována).
+  citace:
+  - text: údajně je zabodáno v zemích českých, moravských a slezkých 65% lidí biologickou zbraní hromadného ničení
+    cas: "00:48"
+  - text: Péťa není očkovaný. A to mu dává super schopnost nakazit a zabít ty, kteří očkovaní jsou.
+    cas: "40:06"
+  osoby:
+  - {osoba: francis-boyle, vztah: pozitivni, kontext: "Odvolává se na jeho definici biologické zbraně"}
+  - {osoba: jirina-bohdalova, vztah: rozporuplny, kontext: "Označena za „expertku na zapíchávání lidí biologickou zbraní“, ale chválí její hlas ve Večerníčku"}
+  vazby:
+  - {na: zitko-2026-11-26-02, typ: opakovani}
+- id: zitko-2026-12-12-66
+  typ: tvrzeni
+  temata: [covid-vakciny, media-propaganda]
+  nadpis: Vyškovská nemocnice „hraje covidové hry“; viry nebyly izolovány, chřipka je detoxikace (Zítko, 12. 12. 2026)
+  text: |
+    Zítko označuje omezení návštěv na interním oddělení nemocnice ve Vyškově od 13. 12. za „covidové hry“ a vyzývá „vakcinology,
+    epidemiology a virology“ (jmenuje Turánka a „paní doktorku Zelenou“), aby přestali „hrát hru na viry“. Opakuje, že SARS-CoV-2,
+    HIV, AIDS ani H1N1 nebyly nikdy izolovány, že příznaky jsou detoxikace těla a „chřipka je ten lék“ (odkaz na Rudolfa Steinera),
+    a že exozomy nelze „chytit“. Odvolává se na Mikea Yeadona, Kevina McKernana a výrok krajského soudu v Ústí nad Labem
+    ve svém případě; až „vyplave nový netopýr“, budou prý lidi opět „terorizovat a zkoušet jejich poslušnost“.
+  citace:
+  - text: to, že se vaše tělo detoxikuje, to, že máte příznaky ... že chřipka je ten lék
+    cas: "43:05"
+  - text: že nikdy virus SARS-CoV-2 nebyl izolovan
+    cas: "44:25"
+  osoby:
+  - {osoba: turanek, vztah: negativni, kontext: "Podle Zítka „věřící“ v existenci virů"}
+  - {osoba: rudolf-steiner, vztah: pozitivni, kontext: "Podle Zítka říkal, že chřipka je lék"}
+  - {osoba: mike-yeadon, vztah: pozitivni, kontext: "Uveden jako bývalý viceprezident Pfizeru tvrdící, že virus nebyl izolován"}
+  - {osoba: kevin-mckernan, vztah: pozitivni, kontext: "Uveden mezi lékaři, kteří popírají izolaci viru"}
+  vazby:
+  - {na: zitko-2026-11-27-19, typ: opakovani}
+- id: zitko-2026-12-12-67
+  typ: tvrzeni
+  temata: [covid-vakciny]
+  nadpis: Japonsko (prof. Kojima) — úmrtnost dvakrát očkovaných prý pětkrát vyšší (Zítko čte A17 News, 12. 12. 2026)
+  text: |
+    Zítko souhlasně čte zprávu A17 News, že Japonsko vydalo varování pro očkované: úmrtnost po dvou dávkách je prý pětkrát vyšší
+    než u neočkovaných a podle prof. Kojimy nelze s mRNA vakcínami pokračovat. Podle Zítka už Japonci říkají „pravdu“ i v mainstreamu.
+  citace:
+  - text: ve srovnání s těmi, kteří nejsou očkováni proti covidu, je úmrtnost pětkrát vyšší, pokud se necháte očkovat dvakrát
+    cas: "48:23"
+  osoby:
+  - {osoba: seiji-kojima, vztah: pozitivni, kontext: "Cituje jeho varování před mRNA vakcínami"}
+- id: zitko-2026-12-12-68
+  typ: tvrzeni
+  temata: [covid-vakciny, valka-ukrajina-prubeh]
+  nadpis: "RFK Jr.: ukrajinské biolaby sbírají slovanskou DNA pro etnické zbraně (Zítko, 12. 12. 2026)"
+  text: |
+    Zítko cituje Roberta F. Kennedyho Jr., že asi 30 biologických laboratoří na Ukrajině sbírá ruskou, tedy slovanskou DNA
+    za účelem biologických zbraní cílených na etnika, tj. na vyhlazení slovanského obyvatelstva. Spojuje to se sběrem stěrů,
+    které podle něj armáda posílala do Izraele.
+  citace:
+  - text: schromažďují ruskou nebo chcete-li slovanskou DNA s cílem vytvořit biologické zbraně cílené na konkrétní etnika
+    cas: "37:39"
+  osoby:
+  - {osoba: robert-f-kennedy-jr, vztah: pozitivni, kontext: "Cituje jeho tvrzení o biolabech na Ukrajině"}
+  vazby:
+  - {na: zitko-2026-12-02-09, typ: souhlas}
+  - {na: zitko-2026-11-28-09, typ: souhlas}
+- id: zitko-2026-12-12-69
+  typ: tvrzeni
+  temata: [konspirace-deep-state-qanon, volby-2026]
+  nadpis: USA Incorporation (1871) končí, Fed končí; volby v USA „nebudou potvrzeny“ (Zítko, 12. 12. 2026)
+  text: |
+    Zítko tvrdí, že USA Inc., založená 1871, a soukromý Fed končí a USA se po 250 letech vracejí k republice. Čte svůj facebookový
+    příspěvek: volby v USA nebudou potvrzeny, vojenská operace je v závěrečné fázi a „past je téměř uzavřena“; volby byly
+    návnadou, Trump bude posledním korporátním prezidentem. Blokaci Save America Act vykládá jako nástroj k odhalení spolupracovníků
+    deep statu, zmiňuje statistické anomálie (víc voličů než obyvatel) a shromažďování vojenských jednotek.
+  citace:
+  - text: USA Incorporation ... finito bude 2026 a Donald Trump bude posledním korporátním prezidentem Spojených států
+    cas: "54:49"
+  osoby:
+  - {osoba: donald-trump, vztah: pozitivni, kontext: "Podle Zítka provádí vojenskou operaci a bude posledním korporátním prezidentem"}
+  vazby:
+  - {na: zitko-2026-12-12-28, typ: opakovani}
+- id: zitko-2026-12-12-70
+  typ: stoch-teror
+  temata: [konspirace-deep-state-qanon, volby-2026]
+  nadpis: Volební podvodníci v USA „zaslouženě potrestáni“ za velezradu (Zítko, 12. 12. 2026)
+  text: |
+    Ve čteném příspěvku Zítko souhlasně říká, že „oboje volby“ budou zaslouženě potrestány jako krádež voleb, akt velezrady
+    a vlastizrady, a že „zločinci“ a spolupracovníci deep statu na straně demokratů i republikánů se odhalí. Terč je kolektivní,
+    trest není upřesněn; hraniční.
+  citace:
+  - text: oboje dvoje volby zaslouženě budou potrestány, protože je to ukradení voleb, jeden z nejtěžších zločinů, akt velezrady a vlastizrady
+    cas: "55:33"
+  vazby:
+  - {na: zitko-2026-12-12-69, typ: opakovani}
+  teror:
+    terc: volební podvodníci a spolupracovníci deep statu (demokraté i republikáni)
+    hranicni: true
+- id: zitko-2026-12-12-71
+  typ: postoj
+  temata: [konspirace-deep-state-qanon]
+  nadpis: Proč to trvá tak dlouho — společnost není připravena, plán brání občanské válce (Zítko, 12. 12. 2026)
+  text: |
+    Zítko vysvětluje zpoždění „velkého probuzení“ tím, že společnost není připravena a okamžité zveřejnění všeho by vyvolalo
+    národní konflikt a občanskou válku s civilními oběťmi. Tvrdí, že Trump už v roce 2017 mohl vyhlásit výjimečný stav, ale hrozil
+    by chaos kvůli spícím buňkám a termobarickým zbraním (jaderné prý „už nejsou“). „Dodržujeme pečlivě naplánovaný vojenský
+    harmonogram“, informace se veřejnosti sdělují postupně a nejtěžší je „odprogramování“ lidí z matrixu; lidi přirovnává
+    k dětem ptajícím se na cestě do Chorvatska „kdy už tam budem“. Herci prý hrají „hlavní kokoty“, zatímco skuteční
+    představitelé deep statu jsou dávno vyměnění.
+  citace:
+  - text: by hrozilo vypuknutí toho národního konfliktu, že by vznikla občanská válka
+    cas: "58:41"
+  - text: Dodržujeme pečlivě naplánovaný vojenský harmonogram
+    cas: "59:00"
+  osoby:
+  - {osoba: donald-trump, vztah: pozitivni, kontext: "Podle Zítka postupuje záměrně pomalu pro ochranu společnosti"}
+  vazby:
+  - {na: zitko-2026-12-12-26, typ: opakovani}
+- id: zitko-2026-12-12-72
+  typ: stoch-teror
+  temata: [konspirace-deep-state-qanon]
+  nadpis: Souhlasné líčení poprav Hillary Clintonové, Obamy, Bushe a Cheneyho (Zítko, 12. 12. 2026)
+  text: |
+    Zítko v rámci výkladu, proč to trvá, říká, že kdyby „vyndali“ popravy Hillary Clintonové, Obamy, Bushe, Cheneyho „a dalších“,
+    hrozila by občanská válka. Popravy tak podává jako existující, jen zatím nezveřejněné; souhlasný tón, pojmenované osoby,
+    výzva ke konkrétnímu násilí neznělo; hraniční.
+  citace:
+  - text: kdyby tohle všechno vyndali, ty popravy Hillary Clinton, Obama, Bush, Cheney a další
+    cas: "58:41"
+  osoby:
+  - {osoba: hillary-clinton, vztah: negativni, kontext: "Podle Zítka popravena (neveřejněno)"}
+  - {osoba: barack-obama, vztah: negativni, kontext: "Podle Zítka popraven (neveřejněno)"}
+  - {osoba: george-w-bush, vztah: negativni, kontext: "Podle Zítka popraven (neveřejněno)"}
+  - {osoba: dick-cheney, vztah: negativni, kontext: "Podle Zítka popraven (neveřejněno)"}
+  vazby:
+  - {na: zitko-2026-12-01-15, typ: opakovani}
+  teror:
+    terc: Hillary Clintonová, Barack Obama, George W. Bush, Dick Cheney
+    hranicni: true
+- id: zitko-2026-12-12-73
+  typ: tvrzeni
+  temata: [covid-vakciny, konspirace-ceskoslovensko]
+  nadpis: Experiment „vstávání na pípnutí“ — lidé jsou stádo (NPC), proto je marné hledat většinu pro ČSR (Zítko, 12. 12. 2026)
+  text: |
+    Zítko pouští cizí video se sociálním experimentem (lidé vstávají v čekárně po pípnutí) a komentuje, že se podobně lidé chovali
+    u roušek, rozestupů a gelů (podle něj více než 90 % obyvatel). Z experimentu i ze zprávy, že „každý druhý je NPC“, a z 65 %
+    „zabodaných“ vyvozuje, že hledat většinovou podporu pro Československo je „holá fantasmagorie a utopie“. Chválí Janu Peterkovou
+    jako „lvici“, která od března 2020 bránila děti, a řidiče autobusu ze Šumperka, který nenechal na nádraží čtrnáctiletého kluka
+    bez peněz. Kritizuje „idioty na sociálních sítích“, kteří radili očkovat a nosit roušky; urážky („zombíci“) jsou bez výzvy k násilí.
+    Z cizího videa přebírá, že covid byl zaměřen na bělochy a Slovany, adresněji na Čechoslováky.
+  citace:
+  - text: hledat tady u nás nějakou většinu, většinovou podporu směrem Československu je holá fantasmagorie a úplná utopie
+    cas: "01:03:53"
+  - text: to, co začnou dělat všichni, tak automaticky v rámci prediktivního programování začnou dělat všichni a vůbec se neptaj, proč to je
+    cas: "01:08:16"
+  osoby:
+  - {osoba: jana-peterkova, vztah: pozitivni, kontext: "Označena za „lvici“, která od března 2020 bránila děti"}
+  - {osoba: suchomel, vztah: negativni, kontext: "Kritizován za „většinovou vizi“ (viz také volby)"}
+  vazby:
+  - {na: zitko-2026-11-26-02, typ: posun}
+- id: zitko-2026-12-12-74
+  typ: tvrzeni
+  temata: [konspirace-ceskoslovensko]
+  nadpis: Reparace, majetek Čechoslováků a ústava — suverénem je lid, ne Klaus ani Zeman (Zítko, 12. 12. 2026)
+  text: |
+    Zítko opakuje, že 37 let po „podvodu s operací STB, KGB“ byl Čechoslovákům ukraden státní majetek (voda, půda, lesy) v hodnotě
+    miliard na jednotlivce a že válečné reparace dluží Německo Čechoslovákům, nikoli korporacím z roku 1993; podíl na jednoho
+    prý přesahuje dva miliony. Suverénem je podle ústavy lid, ne Klaus či Zeman. Slovenské důchody (300–500 eur) staví proti
+    rakouským (přes 2000) a tvrdí, že po rozdělení jsme „občané EU třetí kategorie“.
+  citace:
+  - text: ten podíl žijících Čechoslováků na těchto válečných reparací je víc jak dva miliony na jednotlivce
+    cas: "51:11"
+  osoby:
+  - {osoba: vaclav-klaus, vztah: negativni, kontext: "Podle Zítka není suverén"}
+  - {osoba: milos-zeman, vztah: negativni, kontext: "Podle Zítka není suverén"}
+  vazby:
+  - {na: zitko-2026-12-02-08, typ: opakovani}
+  - {na: zitko-2026-11-29-06, typ: opakovani}
+- id: zitko-2026-12-12-75
+  typ: tvrzeni
+  temata: [konspirace-ceskoslovensko]
+  nadpis: Zlatá bula sicilská (1212) jako dědické právo na území; střed Evropy a Praha jako okultní místo (Zítko, 12. 12. 2026)
+  text: |
+    Zítko odvozuje právo Čechů, později Čechoslováků na území ze Zlaté buly sicilské z 26. 9. 1212 (Přemysl Otakar I.)
+    a z roku 1918. Většinová podpora pro ČSR podle něj nebyla ani v letech 1918 a 1945. Tvrdí, že střed Evropy je energeticky
+    klíčový a Praha „okultní město“, proto na Československo útočí „temné síly“, jdou prý i po něm a po pardonování
+    covidových zločinů.
+  citace:
+  - text: jsme dostali dědičně toto území dokumentem Zlatá Bula Sicilská v roce 1212
+    cas: "01:31:03"
+  - text: Praha je okultní místo, město prostě s obrovskou okultistickou tradicí
+    cas: "01:33:19"
+- id: zitko-2026-12-12-76
+  typ: postoj
+  temata: [volby-2026, politicky-system]
+  nadpis: Volby jsou podvod, nové strany nemají smysl; řešením hlasování na blockchainu (Zítko, 12. 12. 2026)
+  text: |
+    Zítko odmítá zakládání nových stran a účast ve volbách na papírky („naděje, sklamání“ dokola), protože volby jsou
+    podvod (Smartmatic, Dominion, Eset) a střídání Babiš–Fiala–Babiš–Rakušan se bude opakovat. Kritizuje Suchomelovu „většinovou
+    vizi sedmi milionů“ jako koledování si o stejný výsledek. Jediným řešením je hlasování na blockchainu kontrolovatelné na
+    kvantovém telefonu a jednání s vítěznými mocnostmi o obnově ČSR; metodiku Litoměřic a shromažďování „jasánků“ označuje
+    za podobné vstávání na písknutí.
+  citace:
+  - text: ale teď jakýkoliv volby jsou podvod
+    cas: "01:36:06"
+  - text: dokud nebude hlasování na blockchainu to je technologie která není cinknutelná na kvantovým telefonu
+    cas: "01:37:07"
+  osoby:
+  - {osoba: suchomel, vztah: negativni, kontext: "Kritizuje jeho „většinovou vizi sedmi milionů lidí“"}
+  - {osoba: andrej-babis, vztah: negativni, kontext: "Střídání Babiš–Fiala–Babiš"}
+  - {osoba: petr-fiala, vztah: negativni, kontext: "Střídání Babiš–Fiala–Babiš"}
+  - {osoba: vit-rakusan, vztah: negativni, kontext: "Označen za další „kokota“ v pořadí"}
+  vazby:
+  - {na: zitko-2026-11-22-53, typ: opakovani}
+  - {na: zitko-2026-11-29-13, typ: opakovani}
+- id: zitko-2026-12-12-77
+  typ: predikce
+  temata: [volby-2026, politicky-system]
+  nadpis: Zítko — v rámci GESARA/NESARA do 120 dnů nové volby (12. 12. 2026)
+  text: |
+    Zítko předpovídá, že v rámci GESARA/NESARA budou do 120 dnů nové volby (s hlasováním na blockchainu).
+  citace:
+  - text: v rámci Gesara Nesara do 120 dnů budou nový volby
+    cas: "01:37:22"
+  vazby:
+  - {na: zitko-2026-12-12-76, typ: opakovani}
+  predikce:
+    horizont: do 120 dnů (začátek neurčen)
+    stav: ceka
+- id: zitko-2026-12-12-78
+  typ: postoj
+  temata: [kauzy]
+  nadpis: Zítko se brání stíhání, je financován z darů, ne z USAID či neziskovek (12. 12. 2026)
+  text: |
+    Zítko vysvětluje, že nevysílal, protože se brání soudům, policii a probační službě, aby neskončil ve vězení („Zítko ve vězení
+    nemůže vysílat“). Zdůrazňuje, že nemá USAID ani sponzoring Člověka v tísni a neziskovek, ale financuje se z vlastních zdrojů
+    a darů.
+  citace:
+  - text: že nemám USAID, nejsem sponzorovaný člověkem v tísni ani žádnejma těmahle neziskovkama
+    cas: "01:38:52"
+  osoby:
+  - {osoba: clovek-v-tisni, vztah: negativni, kontext: "Zítko se vymezuje, že není jím sponzorován"}

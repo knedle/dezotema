@@ -3322,3 +3322,47 @@ osoby:
   popis: Kněz a politik; podle Zítka mezi oceněnými Společností pro obranu svobody projevu.
   sledovany: false
   vlastni_stranka: false
+- slug: mike-flynn
+  jmeno: Michael Flynn
+  aliasy: [Mike Flynn]
+  sledovany: false
+  vlastni_stranka: false
+- slug: kash-patel
+  jmeno: Kash Patel
+  sledovany: false
+  vlastni_stranka: false
+- slug: angelina-jolie
+  jmeno: Angelina Jolie
+  sledovany: false
+  vlastni_stranka: false
+- slug: sean-penn
+  jmeno: Sean Penn
+  sledovany: false
+  vlastni_stranka: false
+- slug: jean-claude-van-damme
+  jmeno: Jean-Claude Van Damme
+  sledovany: false
+  vlastni_stranka: false
+- slug: hynek-charous
+  jmeno: Hynek Charouš
+  aliasy: [Hinek Charouš]
+  sledovany: false
+  vlastni_stranka: false
+- slug: rudolf-steiner
+  jmeno: Rudolf Steiner
+  sledovany: false
+  vlastni_stranka: false
+- slug: mike-yeadon
+  jmeno: Mike Yeadon
+  aliasy: [Micah Eden]
+  sledovany: false
+  vlastni_stranka: false
+- slug: seiji-kojima
+  jmeno: Seiji Kojima
+  aliasy: [Serii Kojima]
+  sledovany: false
+  vlastni_stranka: false
+- slug: jirina-bohdalova
+  jmeno: Jiřina Bohdalová
+  sledovany: false
+  vlastni_stranka: false
