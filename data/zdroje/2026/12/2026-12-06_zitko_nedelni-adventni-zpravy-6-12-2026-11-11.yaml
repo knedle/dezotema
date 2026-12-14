@@ -601,7 +601,11 @@ vyroky:
   predikce:
     horizont: 10. 12. 2026 (kritické období); cena pod 50 tis. USD bez data
     horizont_do: 2026-12-10
-    stav: ceka
+    stav: castecne
+    vyhodnoceni:
+    - datum: 2026-12-15
+      text: 'Bitcoin 10. 12. 2026 klesl pod 50 tis. USD (denní uzávěr cca 46 900 USD podle CoinMarketCap, pokles po zvýšení sazeb Fedem). „Kritické období“ či reset celosvětového finančního systému ale nenastalo.'
+      stav: castecne
 - id: zitko-2026-12-06-34
   typ: predikce
   temata:

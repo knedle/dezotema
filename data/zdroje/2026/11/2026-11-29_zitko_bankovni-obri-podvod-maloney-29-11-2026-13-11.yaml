@@ -175,11 +175,14 @@ vyroky:
   predikce:
     horizont: 1. 12. 2026
     horizont_do: 2026-12-01
-    stav: ceka
+    stav: vyvraceno
     vyhodnoceni:
     - datum: 2026-12-04
       text: 'k 4. 12. (zitko-2026-12-04-34) Zítko už netvrdí, že QFS běží; hlásí, že „začal poslední odpočet“ úrovně Tier 4B a oznámení potrvají do příštího víkendu — termín 1. 12. tedy nenastal, posunut na 12.–13. 12.'
       stav: ceka
+    - datum: 2026-12-15
+      text: '1. 12. přechod na QFS nezačal, Fed, MMF ani SWIFT operace nezmrazily; Zítko termín posunul na 12.–13. 12. (zitko-2026-12-04-34), ani ten nenastal.'
+      stav: vyvraceno
 - id: zitko-2026-11-29-13
   typ: tvrzeni
   temata:

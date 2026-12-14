@@ -296,7 +296,11 @@ vyroky:
   predikce:
     horizont: do příštího víkendu (12.–13. 12. 2026)
     horizont_do: 2026-12-13
-    stav: ceka
+    stav: vyvraceno
+    vyhodnoceni:
+    - datum: 2026-12-15
+      text: 'Do víkendu 12.–13. 12. žádná oznámení o Tier 4B/QFS nepřišla; Zítko 12. 12. QFS dál spojuje až s budoucím blackoutem (zitko-2026-12-12).'
+      stav: vyvraceno
 - id: zitko-2026-12-04-35
   typ: predikce
   temata:

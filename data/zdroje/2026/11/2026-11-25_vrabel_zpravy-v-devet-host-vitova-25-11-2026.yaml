@@ -326,7 +326,11 @@ vyroky:
   predikce:
     horizont: summit EU 26. 11. 2026
     horizont_do: 2026-11-26
-    stav: ceka
+    stav: vyvraceno
+    vyhodnoceni:
+    - datum: 2026-12-15
+      text: 'Na summitu 26. 11. Babiš půjčku neodhlasoval, naopak se proti podmiňování rozpočtu půjčkou postavil; Vrabel sám 26. 11. termín posunul „kolem Vánoc“ (vrabel-2026-11-26-02).'
+      stav: vyvraceno
 - id: vrabel-2026-11-25-12
   typ: tvrzeni
   temata:

@@ -155,10 +155,13 @@ vyroky:
   predikce:
     horizont: 1.–7. 12. 2026 (temnota, stanné právo, EBS, JFK Jr.); 20. 12. 2026; 1. 1. 2027 (odtajnění)
     horizont_do: 2026-12-07
-    stav: ceka
+    stav: vyvraceno
     vyhodnoceni:
     - {datum: 2026-12-06, text: '6. 12. Zítko říká, že „probíhá závěrečná fáze“, čte o 10denním blackoutu a EBS, ale zároveň označuje dění za „zkoušku před skutečným krokem, spuštěním EBS“; blackout ani JFK Jr. do té doby nenastaly (JFK Jr. má „co nevidět“ uvidět) — viz [Nedělní adventní zprávy](/zdroje/2026-12.md#2026-12-06_zitko_nedelni-adventni-zpravy-6-12-2026-11-11).', stav: ceka}
     - {datum: 2026-12-12, text: '12. 12. Zítko (Večerníček) znovu říká, že „už tam budeme velmi brzy“; blackout („Operation Blackout“, Trump 23 dní na Floridě, shutdown) pokládá za nezbytný předstupeň spuštění kvantového finančního systému, ale stále nenastal — viz [Večerníček 12. 12.](/zdroje/2026-12.md#2026-12-12_zitko_vecernicek-12-12-2026-21-21).', stav: ceka}
+    - datum: 2026-12-15
+      text: '„Deset dní temnoty“ od 1. 12. ani další body „jízdního řádu“ do 7. 12. nenastaly; Zítko blackout dál ohlašuje jako budoucí (zitko-2026-12-12).'
+      stav: vyvraceno
 - id: zitko-2026-11-29-23
   typ: predikce
   temata:
@@ -175,7 +178,11 @@ vyroky:
   predikce:
     horizont: příští týden (30. 11.–6. 12. 2026); 51. stát neurčeno
     horizont_do: 2026-12-06
-    stav: ceka
+    stav: vyvraceno
+    vyhodnoceni:
+    - datum: 2026-12-15
+      text: 'Kanada se v uvedeném týdnu 51. státem USA nestala.'
+      stav: vyvraceno
 - id: zitko-2026-11-29-24
   typ: postoj
   temata:

@@ -608,7 +608,11 @@ vyroky:
   predikce:
     horizont: tento týden (do 7. 12. 2026)
     horizont_do: 2026-12-07
-    stav: ceka
+    stav: vyvraceno
+    vyhodnoceni:
+    - datum: 2026-12-15
+      text: 'Žádná poprava (Fauciho ani „dvojníka“) v týdnu 3.–7. 12. nebyla doložena.'
+      stav: vyvraceno
 - id: zitko-2026-12-03-33
   typ: predikce
   temata:
