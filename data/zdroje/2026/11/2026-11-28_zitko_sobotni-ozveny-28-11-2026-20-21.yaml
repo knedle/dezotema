@@ -271,6 +271,7 @@ vyroky:
     stav: vyvraceno
     vyhodnoceni:
     - {datum: 2026-12-04, text: 'K 4. 12. Fuellmich stále není propuštěn — Zítko v [Pátečním poselství](/zdroje/2026-12.md#2026-12-04_zitko_patecni-poselstvi-4-12-2026-11-11) uvádí, že propuštění zablokoval prokurátor odvoláním, a vyzývá k psaní dopisů. Týdenní horizont (5. 12.) se nenaplňuje.', stav: ceka}
+    - {datum: 2026-12-12, text: 'K 12. 12. Fuellmich stále není propuštěn — Zítko v [Sobotním portálu](/zdroje/2026-12.md#2026-12-12_zitko_sobotni-portal-12-12-2026-12-12) uvádí, že ho soudce sice propustil na 2/3 trestu, ale prokurátor se odvolal a je zadržen v Lingenu; přeje mu propuštění odvolacím soudem. Týdenní horizont uplynul.'}
     - {datum: 2026-12-05, text: 'K 5. 12. (konec týdenního horizontu) Fuellmich není propuštěn – Zítko v [Mikulášské nadílce](/zdroje/2026-12.md#2026-12-05_zitko_mikulasska-nadilka-5-12-2026-11-11) uvádí, že soud v úterý rozhodl o propuštění na 2/3 trestu, ale prokurátor to zdržuje, a zve na protest u věznice Lingen. Týdenní horizont se nenaplnil.', stav: vyvraceno}
 - id: zitko-2026-11-28-17
   typ: tvrzeni

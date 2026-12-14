@@ -3290,3 +3290,35 @@ osoby:
   popis: Aktivista, s nímž Zítko pořádal pochod ke slovenskému zastupitelství k uctění gen. Lučanského.
   sledovany: false
   vlastni_stranka: false
+- slug: william-makis
+  jmeno: William Makis
+  popis: Kanadský lékař, jehož ukázky o úmrtích po vakcínách cituje Zítko.
+  sledovany: false
+  vlastni_stranka: false
+- slug: jack-kruse
+  jmeno: Jack Kruse
+  popis: Americký lékař, jehož teorii o světle a strukturované vodě Zítko souhlasně referuje.
+  sledovany: false
+  vlastni_stranka: false
+- slug: jamie-dimon
+  jmeno: Jamie Dimon
+  popis: Šéf JP Morgan; podle Zítka nahrazen hercem.
+  sledovany: false
+  vlastni_stranka: false
+- slug: buzz-aldrin
+  jmeno: Buzz Aldrin
+  popis: Astronaut Apolla 11; Zítko ho uvádí v souvislosti s tvrzením, že přistání na Měsíci byl podvod.
+  sledovany: false
+  vlastni_stranka: false
+- slug: cheryl-manning-hudson
+  jmeno: Cheryl Manning Hudson
+  aliasy: [Čeryl Manning Hudson]
+  popis: Zdroj Zítkova tvrzení o zrušení USA Inc. a splacení dluhů.
+  sledovany: false
+  vlastni_stranka: false
+- slug: petr-pitha
+  jmeno: Petr Piťha
+  aliasy: [Monsignor Piťha]
+  popis: Kněz a politik; podle Zítka mezi oceněnými Společností pro obranu svobody projevu.
+  sledovany: false
+  vlastni_stranka: false
