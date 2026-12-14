@@ -1,0 +1,33 @@
+zdroj:
+  id: 2026-12-14_rajchl_k-rezignaci-policejniho-prezidenta-14-12-2026
+  mluvci: rajchl
+  kanal: Jindřich Rajchl
+  titul: K dnešní rezignaci policejního prezidenta (14. 12. 2026)
+  datum: 2026-12-14
+  url: https://www.facebook.com/100063460865205/videos/2229467764267778
+  prepis: prepisy/done/2026-12-14_Jindřich-Rajchl_42K-views-56K-reactions-K-dnešní-rezignaci-policejníh.txt
+  delka: "00:02:04"
+  rezim: standard
+  poznamka: 2 min; zpracováno celé (automaticky), jediné téma. Stochastický teror nezazněl.
+vyroky:
+- id: rajchl-2026-12-14-01
+  typ: postoj
+  temata:
+  - kauzy
+  - politicky-system
+  nadpis: Vondrášek měl rezignovat už po střelbě na FF UK; teď ať odejde i Rakušan (Rajchl, 14. 12. 2026)
+  text: |
+    K rezignaci policejního prezidenta Martina Vondráška Rajchl říká, že přišla „mnohem později, než
+    měla“. Odstoupit měl hned po střelbě na Filozofické fakultě, resp. po „ostudné“ tiskové konferenci
+    s Vítem Rakušanem, kde podle Rajchla oba lživě tvrdili, že bylo všechno v pořádku. Připomíná, že
+    osobně znal Lenku Šimůnkovou, matku zavražděné Elišky, která jim toto chování tvrdě vyčítala, a podle
+    něj ji to dohnalo k zoufalému kroku. Doufá, že odejde i Rakušan, za Dozimetr i za toto „lidské
+    selhání“. Od nového vedení policie čeká, že bude stíhat korupční špičky a skutečné hrozby, a ne lidi
+    „za špatný názor“, který nevyhovuje „eurosoudruhům“, médiím a „lepšolidské scéně“. Souvisí
+    s [dokumentem o selhání policie na FF UK](/temata/media-propaganda/2026.md#rajchl-2026-05-29-01).
+  citace:
+  - text: Martin Vondrášek měl rezignovat už dávno. Tento krok přišel mnohem později, než přijít měl.
+    cas: "00:24"
+  osoby:
+  - {osoba: martin-vondrasek, vztah: negativni, kontext: 'Měl odstoupit hned po střelbě na FF UK'}
+  - {osoba: vit-rakusan, vztah: negativni, kontext: 'Lhal na tiskové konferenci po střelbě, má odejít kvůli Dozimetru i „lidskému selhání“'}
