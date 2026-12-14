@@ -1,0 +1,373 @@
+zdroj:
+  id: 2026-12-13_rajchl_nedelni-vysilani-stehlik-ven-13-12-2026
+  mluvci: rajchl
+  kanal: Jindřich Rajchl
+  titul: Stehlík ven! – nedělní živé vysílání (13. 12. 2026)
+  datum: 2026-12-13
+  url: https://www.facebook.com/100063460865205/videos/2369289663908680
+  prepis: prepisy/done/2026-12-13_Jindřich-Rajchl_Stehlík-ven.txt
+  delka: "01:00:16"
+  rezim: standard
+  poznamka: Nedělní vysílání (1 h), zpracována všechna témata (automaticky). Nezpracováno jako téma
+    úvod (florbal, nový mikrofon, svatba v Uničově), rekordní čísla jeho FB a poděkování za příchod Adama
+    Šejny do PRO. Pasáž o odpojování elektřiny (44:24–49:00) sdílela i Tarabová 14. 12. (tam přeskočeno).
+    Stochastický teror, oba hraniční – „armáda ukrajinských migrantů“ jako největší nebezpečí pro občany
+    a „šmejdi, násilníci, vetřelci“ (skupina, dehumanizace bez výzvy k násilí); Petr Pavel jako
+    „nejodpornější lidská bytost“. Zelenského označení „narkoman“ a „prodal by babičku na orgány“ jsou
+    urážky bez výzvy k trestu, proto jen v postoji. Ověřeno v přepisu.
+vyroky:
+- id: rajchl-2026-12-13-01
+  typ: postoj
+  temata:
+  - migrace
+  nadpis: Strážník, který „srovnal“ drzého Ukrajince, ukazuje cestu; za podlézání Ukrajincům může Fialova vláda
+    (Rajchl, 13. 12. 2026)
+  text: |
+    Rajchl chválí strážníka městské policie z videa, které sdílel a které mělo podle něj za 6 hodin
+    1,3 mil. zhlédnutí. Strážník si „bez servility a vazalského podlézání“ poradil s „ukrajinským šmejdem“,
+    který spáchal přestupek, choval se drze a pronesl „podprahovou výhrůžku“, že si pro peníze dojede na
+    Ukrajinu. Podle Rajchla to dokazuje, že obyčejní lidé už mají dost migrantů, kteří se chovají, „jako
+    že jim to tu patří“. Viní předchozí vládu Petra Fialy, že z Ukrajinců dělala „nadvrstvu“, a připomíná
+    Rakušanův výrok, že jsou Ukrajinci slušnější než Češi. Ukrajinci by podle něj měli být vděční za
+    poskytnuté přístřeší.
+  citace:
+  - text: To oni by měli být vděční za to, že jsme jim tady poskytli přístřeší. To oni by se podle toho
+      měli chovat a ne ještě být drzý a neurvalý na příslušníka městské policie.
+    cas: "06:00"
+  osoby:
+  - {osoba: petr-fiala, vztah: negativni, kontext: 'Jeho vláda podle Rajchla „podlézala“ Ukrajincům'}
+  - {osoba: vit-rakusan, vztah: negativni, kontext: 'Připomíná jeho výrok, že Ukrajinci jsou slušnější než Češi'}
+- id: rajchl-2026-12-13-02
+  typ: tvrzeni
+  temata:
+  - migrace
+  - politicky-system
+  podtema: Justice a ukrajinská kriminalita
+  nadpis: Soud nevzal do vazby dva Ukrajince po přepadení doručovatelky – dvojí metr oproti Čechům; podpora
+    Tejcovy odpovědnosti soudců (Rajchl, 13. 12. 2026)
+  text: |
+    Dva Ukrajinci podle Rajchla se zbraní přepadli poštovní doručovatelku, ale soud je nevzal do vazby,
+    přestože to navrhovala obžaloba. Vysvětluje tři důvody vazby (útěková, koluzní, předstižná) a tvrdí,
+    že u Čechů soudy útěkovou vazbu často dovozují už z nemovitosti či účtu v zahraničí, kdežto
+    u cizinců, kteří mohou odjet na Ukrajinu „a už je nikdo nikdy neuvidí“, obavu neshledají. Proto plně
+    podporuje návrh ministra spravedlnosti Tejce zavést odpovědnost soudců a státních zástupců za
+    pochybení. Chce pro něj ve Sněmovně hlasovat a připouští i odvolání soudce, jehož propuštěný
+    obviněný spáchá další vážný čin. Kritiky návrhu z opozice a médií nazývá „šmejdy“.
+  citace:
+  - text: Proč bychom neměli mít možnost odvolat souce, který nepošle někoho do vazby, když ten pachatel
+      následně spáchá nějaký trestný čin.
+    cas: "11:31"
+  osoby:
+  - {osoba: jeronim-tejc, vztah: pozitivni, kontext: 'Za jeho návrhem odpovědnosti soudců a státních zástupců „absolutně stojí“'}
+- id: rajchl-2026-12-13-03
+  typ: tvrzeni
+  temata:
+  - migrace
+  - media-propaganda
+  podtema: Justice a ukrajinská kriminalita
+  nadpis: Ukrajinec se sekerou proti 14leté dívce chce překvalifikaci na opilství; média národnost skrývají
+    (Rajchl, 13. 12. 2026)
+  text: |
+    Rajchl popisuje případ 43letého Ukrajince, který se podle něj pokusil násilím dostat do domu, kde byly
+    dvě dívky, a po 14leté se ohnal sekerou. Je souzen pro pokus o vraždu. U soudu nejdřív útok popřel,
+    a když ho usvědčila kamera, chtěl s obhájcem překvalifikaci na trestný čin opilství. Rajchl říká, že
+    jako advokát by takovou obhajobu nevzal. Médiím vyčítá, že v titulcích psala „cizinec“, „vetřelec“
+    a „násilník“ a národnost uváděla až ve třetím či čtvrtém odstavci, což by u Poláka nebo Bulhara
+    neudělala.
+  citace:
+  - text: Kdyby to byl Polák, kdyby to byl Bulhar, kdyby to byl Sreb, kdyby to byl Slovák, tak to tam máme
+      takhle vypálené hned titulku. Ale protože to je ukrajinec, tak je tam napsáno cizinec.
+    cas: "16:11"
+- id: rajchl-2026-12-13-04
+  typ: stoch-teror
+  temata:
+  - migrace
+  - valka-nato-rusko
+  nadpis: Největším nebezpečím pro Čechy není ruská armáda, ale „armáda ukrajinských migrantů“ (Rajchl, 13. 12.
+    2026)
+  text: |
+    Po popisu obou případů Rajchl prohlašuje, že největším nebezpečím pro bezpečnost občanů ČR není ruská
+    armáda, ale „armáda ukrajinských migrantů“, kteří se chovají jako pachatelé z uvedených případů. Na
+    ukrajinské pachatele předtím použil označení „šmejdi, násilníci, vetřelci“. Skupina je pojmenovaná,
+    jde o dehumanizující rámování (migranti jako nepřátelská armáda), ale bez výzvy k násilí, proto
+    hraniční. Dodává, že v Praze se počet cizinců mezi lety 2021 a 2024 zvýšil z 61 tisíc na 359 tisíc
+    a dnes je cizinec „každý čtvrtý“ obyvatel Prahy.
+  citace:
+  - text: Takže nikoliv ruská armáda, ale je to armáda ukrajinských migrantů, kteří tady sem přišli do České
+      republiky… Tahle armáda je nebezpečním pro občany České republiky.
+    cas: "17:12"
+  - text: Opravdu nemáte obavu, že ti lidé budou těhle dva šmejdi násilníci, vetřelci do České republiky,
+      že budou páchat další trestnou činnost.
+    cas: "09:51"
+  teror:
+    terc: Ukrajinští migranti v ČR
+    hranicni: true
+- id: rajchl-2026-12-13-05
+  typ: postoj
+  temata:
+  - petr-pavel
+  - valka-nato-rusko
+  nadpis: Pavlův výrok „je jen otázka času“ by bez imunity byl šířením poplašné zprávy; Rusko na útok nemá
+    (Rajchl, 13. 12. 2026)
+  text: |
+    Rajchl tvrdí, že kdyby Petr Pavel neměl imunitu, okamžitě by na něj podal trestní oznámení pro šíření
+    poplašné zprávy za větu, že dopad ruských raket na naše území je „jen otázka času“. Mluvit
+    o možnosti je podle něj legitimní názor, Pavel ale tvrdí jistotu. Rusko podle Rajchla nemá záměr
+    napadnout střední Evropu, a ani by na to nemělo, protože na okupaci celé Ukrajiny by bylo třeba
+    5–6 milionů vojáků. Jde prý o „flagrantní strašení“, aby lidé dávali peníze zbrojařům. Vysvětluje
+    také, že prezident může spáchat jen velezradu, žalovat ho může Senát a soudí Ústavní soud, kde má
+    Pavel podle něj „většinu“.
+  citace:
+  - text: Ale on neříká, že to je eventualita. On říká, že je to jistota. On říká, že je to jenom otázkou
+      času… No, jestli tohle není šíření poplašné zprávy, tak já už nevím, co jiné.
+    cas: "19:09"
+  osoby:
+  - {osoba: petr-pavel, vztah: negativni, kontext: 'Za výrok o ruských raketách by na něj bez imunity podal trestní oznámení'}
+  vazby:
+  - {na: rajchl-2026-12-08-01, typ: posun}
+- id: rajchl-2026-12-13-06
+  typ: postoj
+  temata:
+  - media-propaganda
+  - migrace
+  - covid-vakciny
+  nadpis: Oni strašejí kvůli penězům (covid, klima, Rusko), my varujeme před migrací zadarmo (Rajchl, 13. 12.
+    2026)
+  text: |
+    Když PRO varuje před migrací (z Ukrajiny i z Afriky kvůli migračnímu paktu) nebo před Green Dealem,
+    je to podle Rajchla označováno za strašení. Výroky o ruských raketách se naopak vydávají za
+    zodpovědnou politiku. Hlavní rozdíl vidí v penězích: strašení covidem, klimatickou krizí i Ruskem
+    má podle něj vždy společného jmenovatele „dejte nám peníze“ – na vakcíny pro Pfizer a Modernu, na
+    emisní povolenky a na zbraně, místo na nemocnice, školy a důchody. Peníze nakonec končí u korporací
+    patřících BlackRocku. On sám chce „jen hlas“. Tvrdí, že i Seznam už přiznal, že migrační pakt
+    znamená přijmout 30 tisíc migrantů nebo platit 15 mld. Kč ročně.
+  citace:
+  - text: Oni, když vás straší COVIDem, oni, když vás straší klimatickou krizí, oni, když vás straší Ruskem,
+      po každé to má jeden společný jmenovatel. Dejte nám vaše peníze.
+    cas: "22:47"
+- id: rajchl-2026-12-13-07
+  typ: predikce
+  temata:
+  - migrace
+  - suverenita-eu
+  nadpis: Výjimka z migračního paktu kvůli Ukrajincům skončí – „jen otázka času“ (Rajchl, 13. 12. 2026)
+  text: ČR má prý výjimku z migračního paktu kvůli přijatým Ukrajincům, ale Rajchl předpovídá, že skončí
+    a EU pak bude chtít, aby ČR přijala 30 tisíc migrantů, nebo platila 15 mld. Kč ročně.
+  citace:
+  - text: Prý máme výjimku, že tady máme Ukrajince, otázka je, jak dlouho ta výjimka bude trvat… To je jenom
+      otázka času.
+    cas: "21:52"
+  predikce:
+    horizont: neurčeno („jen otázka času“)
+    stav: ceka
+- id: rajchl-2026-12-13-08
+  typ: tvrzeni
+  temata:
+  - nato-zbrojeni-militarizace
+  - petr-pavel
+  nadpis: Pavel chce zbrojní nákupy bez výběrových řízení pro své „kamarádíčky“; smysl mají jen drony
+    a antibalistika (Rajchl, 13. 12. 2026)
+  text: |
+    Petr Pavel podle Rajchla navrhl, aby prezidentská kancelář pomáhala s výběrem zbraní a aby zbrojní
+    nákupy za desítky miliard probíhaly bez výběrového řízení. Rajchl to „překládá“ tak, že jde o zakázky
+    z ruky pro „kamarádíčky, kteří Petra Pavla platí“, předražené jako polní kuchyně. Tanky a děla považuje
+    za „zbytečné harampádí“, protože tanky „sem nikdy nepřijedou“. Smysl podle něj má protidronová
+    a antibalistická obrana, nakupovaná ve výběrovém řízení, ideálně od českých firem nebo s podmínkou
+    průmyslové spolupráce, aby peníze zůstaly doma. Za takové názory ho prý opozice označuje za ruského
+    agenta.
+  citace:
+  - text: Já neříkám, buďme bezbraní. Já jenom říkám, že sem žádné tanky nepřijedou. Nepřijedou.
+    cas: "27:28"
+  osoby:
+  - {osoba: petr-pavel, vztah: negativni, kontext: 'Nákupy bez výběrka mají podle Rajchla posloužit jeho „kamarádíčkům“'}
+- id: rajchl-2026-12-13-09
+  typ: postoj
+  temata:
+  - valka-ukrajina-prubeh
+  nadpis: Míru brání Zelenskyj – „za peníze by prodal babičku na orgány“; teď to říká i Trump (Rajchl,
+    13. 12. 2026)
+  text: |
+    Rajchl opakuje, že už 4,5 roku tvrdí, že uzavření míru brání Ukrajina a Volodymyr Zelenskyj. Ten se
+    podle něj díky válce stává neodvolatelným, zbytečně odkládá volby a může dál „škemrat“ o pomoc
+    a rozkrádat ji. Na smrti spoluobčanů mu prý nezáleží. Totéž podle Rajchla „včera“ řekl Donald Trump,
+    takže měl pravdu on. Za povinnost politiků považuje prosadit mír.
+  citace:
+  - text: Je mu úplně jedno, že jeho spoluobčané umírají, protože prostě to je člověk, který by za peníze
+      prodal na orgány svůj babičku.
+    cas: "29:27"
+  osoby:
+  - {osoba: volodymyr-zelenskyj, vztah: negativni, kontext: 'Brání míru, rozkrádá pomoc, „prodal by babičku na orgány“'}
+  - {osoba: donald-trump, vztah: pozitivni, kontext: 'Podle Rajchla teď potvrzuje, že míru brání Zelenskyj'}
+- id: rajchl-2026-12-13-10
+  typ: predikce
+  temata:
+  - suverenita-eu
+  - valka-ukrajina-prubeh
+  nadpis: EU ustoupí od krizového fondu pro Ukrajinu, ale prosadí 100 mld. eur půjčky (Rajchl, 13. 12. 2026)
+  text: Rajchl opakuje odmítnutí přístupu Ukrajiny ke krizovému fondu EU (395 mld. eur) a spoléhá na veto
+    Maďarska a Slovenska (Fica). Předpovídá, že EU „brzy“ od fondu jako taktický ústupek odstoupí, ale
+    prosadí půjčku 100 mld. eur, kterou rovněž odmítá jako peníze pro „zlaté bidety“.
+  citace:
+  - text: Půjdou s tím, že řeknou, dobře, tak my ustupujeme v tom krizovém fondu, to jim tedy nedáme, ale
+      bude tam těch 100 miliard ta půjčka.
+    cas: "31:16"
+  osoby:
+  - {osoba: robert-fico, vztah: pozitivni, kontext: 'Spoléhá, že Slovensko s Maďarskem návrh vetuje'}
+  predikce:
+    horizont: brzy (při nejbližším schvalování rozpočtu EU)
+    stav: ceka
+  vazby:
+  - {na: rajchl-2026-12-09-01, typ: posun}
+- id: rajchl-2026-12-13-11
+  typ: postoj
+  temata:
+  - politicky-system
+  - valka-ukrajina-prubeh
+  nadpis: Mendelová má za kritiku Zelenského zatykač – opozice, která brání Stehlíka, mlčí; „farizejové“
+    (Rajchl, 13. 12. 2026)
+  text: |
+    Bývalá mluvčí Zelenského Julia Mendelová podle Rajchla v rozhovorech řekla, že Zelenskyj je diktátor,
+    omezuje svobodu slova, zavírá oponenty, chová se agresivně a podle jejího přesvědčení bere drogy.
+    Ukrajina na ni prý vydala zatykač a Evropský parlament jí nedovolil vystoupit. Opozice (Šebelová)
+    se podle něj bije za Stehlíka „kvůli názoru“, ale k Zelenskému, který chce kritičku „zavřít“, mlčí.
+    Nazývá ji pokryteckou a „farizeji“. Sám Zelenského označuje za „arogantního narcise, narkomana“,
+    válečného zločince a toho, kdo rozkrádá pomoc.
+  citace:
+  - text: Neskutečné pokrytectví. Jste farizejové. Jste prostě falešní jak pětník.
+    cas: "35:00"
+  osoby:
+  - {osoba: julie-mendelova, vztah: pozitivni, kontext: 'Uvádí její svědectví o Zelenském jako věrohodné'}
+  - {osoba: volodymyr-zelenskyj, vztah: negativni, kontext: '„Arogantní narcis, narkoman“, válečný zločinec'}
+  - {osoba: sebelova, vztah: negativni, kontext: 'Jako příklad pokrytecké opozice, která hájí Stehlíka'}
+- id: rajchl-2026-12-13-12
+  typ: postoj
+  temata:
+  - politicky-system
+  - petr-pavel
+  podtema: Odvolání Eduarda Stehlíka
+  nadpis: „Stehlík ven“ – státní úředník obvinil ministra z vlastizrady, dohazoval zakázky synovi, „vyčistil“
+    Pavlův životopis (Rajchl, 13. 12. 2026)
+  text: |
+    Odvolání historika Eduarda Stehlíka Rajchl obhajuje. Státní úředník se podle něj politicky angažoval
+    s Milionem chvilek a obvinil vysokého představitele státu (ministra Zůnu) z trestného činu, když řekl,
+    že vedení MO „bude souzeno“ za vlastizradu. Na podobnou kritiku Šejny a Kubáska za účast na
+    demonstraci za remigraci ve volném čase připomíná opozici dvojí metr. Stehlík by u něj „letěl první
+    den“, protože prý dohazoval zakázky firmě svého syna a v Pavlově životopise z roku 2014 zamlčel
+    členství v KSČ, což Rajchl označuje za falšování. Přinesl také ukrajinskou vlajku do Lidic, přestože
+    banderovci byli podle Rajchla „nejkrutější nacističtí zločinci“. Prý není vystudovaný historik, ale
+    učitel ruštiny. Opozici vadí jen to, že šlo o „poslušného sluhu Petra Pavla“.
+  citace:
+  - text: Pro mě člověk, který přinese ukrajinskou vlajku do Terezína nebo do Lidic, musí odejít první den.
+    cas: "41:02"
+  osoby:
+  - {osoba: eduard-stehlik, vztah: negativni, kontext: 'Odvolání obhajuje, viní ho z aktivismu, zakázek pro syna a falšování Pavlova životopisu'}
+  - {osoba: mikulas-minar, vztah: negativni, kontext: 'Stehlík se podle něj „paktuje“ s Milionem chvilek'}
+  - {osoba: jaromir-zuna, vztah: pozitivni, kontext: 'Bere ho v ochranu proti obvinění z vlastizrady'}
+  - {osoba: sejna, vztah: pozitivni, kontext: 'Příklad dvojího metru – kritizován za účast na demonstraci ve volném čase'}
+  - {osoba: franta-kubasek, vztah: pozitivni, kontext: 'Příklad dvojího metru – kritizován za účast na demonstraci ve volném čase'}
+- id: rajchl-2026-12-13-13
+  typ: stoch-teror
+  temata:
+  - petr-pavel
+  nadpis: Pavel jako dobrovolný sluha komunistického režimu – „nejodpornější lidská bytost“, kult osobnosti
+    jako za Stalina (Rajchl, 13. 12. 2026)
+  text: |
+    Rajchl opakuje, že Petr Pavel dobrovolně vstoupil do KSČ, byl předsedou základní organizace a školil
+    se na rozvědčíka, aby sloužil režimu proti disidentům, např. Kunderovi, kterému prý proto dnes nechce
+    dát vyznamenání. To je podle něj „tisíckrát horší“ než udavači StB, kteří jednali pod nátlakem. Kdo
+    dobrovolně nutí lidi sloužit režimu, mučí je a vyhrožuje jim, je podle něj „ta nejodpornější lidská
+    bytost“, a proto pro Pavla „nemá špetku respektu“. Kritizuje i „kult osobnosti“ (Pavlova figurka
+    v betlému), „Stalin by zblednul závistí“. Výrok míří na pojmenovanou osobu a je dehumanizující, ale
+    bez výzvy k trestu, proto hraniční.
+  citace:
+  - text: Dobrovolně ty lidi tímhle tím způsobem nutit k tomu, aby sloužili tomu režimu, mučit je, vyhrožovat
+      jim… to je ta nejodpornější lidská bytost. Právě proto Petr Pavel pro mě nemá špetku respektu.
+    cas: "44:01"
+  osoby:
+  - {osoba: petr-pavel, vztah: negativni, kontext: 'Dobrovolný komunistický rozvědčík, „nejodpornější lidská bytost“'}
+  teror:
+    terc: Petr Pavel
+    hranicni: true
+  vazby:
+  - {na: rajchl-2026-11-01-03, typ: posun}
+- id: rajchl-2026-12-13-14
+  typ: tvrzeni
+  temata:
+  - ceny-energie
+  - suverenita-eu
+  nadpis: EU chce nařízením umožnit omezit či odpojit elektřinu v jiných státech – kvůli německému Green Dealu
+    (Rajchl, 13. 12. 2026)
+  text: |
+    Evropská komise podle Rajchla připravuje nařízení, podle kterého by při blackoutu v jednom státě mohly
+    ostatní státy omezit spotřebu (např. jen jeden spotřebič) nebo odpojit odběratele, domácnosti až
+    po průmyslu. „Překládá“ to tak, že Německo po zavření jaderných a uhelných elektráren (Merkelová,
+    von der Leyenová) při „Dunkelflaute“ nemá elektřinu, spaluje mazut a problém chce „rozprostřít“
+    na ostatní, stejně jako u migračního paktu. Nařízení by bylo přímo vymahatelné. Česko podle něj už teď
+    platí za robustní přenosovou soustavu, která pojímá německé přebytky, a na emisních povolenkách
+    7 000 Kč na hlavu ročně proti asi 300 Kč v Německu („17× víc“). Odmítá být „kolonií“ a vyzývá
+    Babišovu vládu, aby se nařízení postavila.
+  citace:
+  - text: Já už odmítám platit za německé problémy z českých kapes.
+    cas: "48:00"
+  - text: Já prostě už odmítám, abychom byli jejich kolonie.
+    cas: "49:00"
+  osoby:
+  - {osoba: ursula-von-der-leyen, vztah: negativni, kontext: 'Spoluodpovědná za zavírání německých elektráren, teď chce nástroj na odpojování'}
+  - {osoba: angela-merkelova, vztah: negativni, kontext: 'Zavřela jaderné elektrárny po Fukušimě'}
+  - {osoba: andrej-babis, vztah: pozitivni, kontext: 'Doufá, že vláda půjde proti nařízení „plnou parou“'}
+- id: rajchl-2026-12-13-15
+  typ: postoj
+  temata:
+  - media-propaganda
+  - politicky-system
+  nadpis: Nevěřte mediálním nálepkám na Vondráčka – dejte nám šanci jako Němci AfD (Rajchl, 13. 12. 2026)
+  text: Média podle Rajchla posledních 14 dní nesmyslně útočí na Libora Vondráčka, „asi začíná být vidět“.
+    Vyzývá voliče, aby mediálním nálepkám nevěřili, nevolili podle médií a dali PRO šanci, „jakou půjde
+    Německo s AfD“.
+  citace:
+  - text: Přestaňte jim věřit. Přestaňte volit tak, jak oni po vás chtějí ta média.
+    cas: "49:50"
+  osoby:
+  - {osoba: libor-vondracek, vztah: pozitivni, kontext: 'Hájí ho proti mediálním útokům'}
+- id: rajchl-2026-12-13-16
+  typ: postoj
+  temata:
+  - politicky-system
+  podtema: Program PRO
+  nadpis: Program deregulace – proti rušení nemocnic (Šluknov), zákazu alkoholu po 22 h i prodeje živých kaprů
+    (Rajchl, 13. 12. 2026)
+  text: |
+    Rajchl odmítá zavírání porodnic a nemocnic. Zastane se spolku ze Šluknovského výběžku, kde má být
+    zrušena nemocnice pro spádovou oblast 54 tisíc lidí, a chce zachovat aspoň pohotovost. Nebude hlasovat
+    pro návrh ministra Vojtěcha omezit prodej alkoholu po 22. hodině. Pokud by ho Vojtěch prosadil
+    s opozicí, šlo by podle Rajchla o podraz na koalici. Odmítá i nápad pana Pospíšila zakázat prodej
+    živých kaprů. Chce se chlubit „počtem zrušených zákonů“, nařízení a směrnic EU. Stát má podle něj
+    zajistit bezpečnost, zdravotnictví, školství a sociální služby a jinak se „nemá plést lidem do
+    života“.
+  citace:
+  - text: A víte, čem já se vám budu chlubit? Nepočtem přijatých nových zákonů. Počtem zrušených zákonů.
+    cas: "53:00"
+  osoby:
+  - {osoba: adam-vojtech, vztah: negativni, kontext: 'Odmítá jeho návrh omezit prodej alkoholu po 22. hodině'}
+  - {osoba: jiri-pospisil, vztah: negativni, kontext: 'Odmítá jeho nápad zakázat prodej živých kaprů'}
+- id: rajchl-2026-12-13-17
+  typ: postoj
+  temata:
+  - migrace
+  - politicky-system
+  nadpis: Na Ukrajince peníze vždycky jsou, na důchody ne; PRO je 15 z 200 – ANO a Motoristé mají na ukrajinskou
+    migraci jiný názor (Rajchl, 13. 12. 2026)
+  text: |
+    Podle Rajchla za 4,5 roku nikdo neřekl, že nejsou peníze na Ukrajinu, zbrojení nebo dávky ukrajinským
+    migrantům, kteří jsou podle něj převážně ekonomičtí migranti. Na důchody, nemocnice a sociální služby
+    ale prý peníze chybí. Ukrajincům, kteří jedou na dovolenou, by „zítra“ odebral dočasnou ochranu a při
+    návratu je podřídil českému azylovému právu. Nemá na to ale sílu, protože PRO a partneři mají 15 ze
+    200 poslanců a většina ANO i Motoristů považuje ukrajinské migranty za přínosnou levnou pracovní
+    sílu. Ta podle Rajchla zvyšuje kriminalitu, bere lidem práci a snižuje mzdy, je to „cesta do pekla“.
+    Voliče vyzývá, aby místo „už s tím něco udělejte“ přesvědčovali okolí: „udělejme“.
+  citace:
+  - text: Takže jestli chcete, aby se s tím něco stalo, tak nepíšte už s tím něco udělejte, pane Reichle.
+      Píšte už s tím něco udělejme.
+    cas: "57:00"
+  osoby:
+  - {osoba: andrej-babis, vztah: rozporuplny, kontext: 'Koaliční partner, ANO má ale podle něj na ukrajinskou migraci jiný názor'}
