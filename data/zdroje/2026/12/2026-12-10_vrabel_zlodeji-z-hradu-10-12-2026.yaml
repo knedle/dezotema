@@ -1,0 +1,166 @@
+zdroj:
+  id: 2026-12-10_vrabel_zlodeji-z-hradu-10-12-2026
+  mluvci: vrabel
+  kanal: Ladislav Vrabel
+  titul: Zloději z hradu
+  datum: 2026-12-10
+  url: https://www.facebook.com/100087923704145/videos/3304848716372558
+  prepis: prepisy/done/2026-12-10_Ladislav-Vrabel_34K-views-18K-reactions-10-12-2026-Zloději-z-hradu-La.txt
+  delka: "00:12:25"
+  rezim: vrabel
+  poznamka: Krátký samostatný monolog (12 min) ke zprávě, že prezidentská kancelář chce radit armádě s výběrem
+    zbraní. Přehled má 7 položek a výroků je 6, z toho 3 hraniční stochastický teror. (1) Zmínka o popravách
+    zkorumpovaných v Číně a sekání rukou v islámských zemích, s vtipem o useknutí ruky prezidentovi, kterou
+    Vrabel výslovně odmítá („to nemyslím… asi jsou nějaké humánnější metody“). (2) „Ukrajinci jsou náckové…
+    všichni jsou náckové.“ (3) Režim, který loví lidi na frontu, jako „zvěř“ a Zelenskyj jako „zrůda“. Ve
+    všech třech případech jde o dehumanizaci nebo naznačený trest bez přímé výzvy, proto hraniční. Výrok
+    o prezidentské kanceláři souhlasí s dřívějším výrokem ze Zpráv téhož dne. Ověřeno v přepisu.
+  prehled:
+  - tema: Prezidentská kancelář chce radit armádě s výběrem zbraní
+    text: Hrad ani prezident nemají co radit s nákupem zbraní, jde o korupci bez výběrových řízení přes „přítele“
+      s kontakty na americké zbrojaře.
+    vyrok: vrabel-2026-12-10-27
+  - tema: Republika rozkradená od roku 1989
+    text: továrny, banky, výroba jídla a léků jsou pryč, rozkradli to politici, a dnes nemáme ani penicilin.
+    vyrok: vrabel-2026-12-10-28
+  - tema: Vystrčil na Ukrajině kryje zbrojní nákupy
+    text: Ukrajina nás nechrání, konflikt se nás netýká; lidé mrznou a nemají na jídlo, ale na Ukrajinu
+      a zbraně miliardy jsou.
+    vyrok: vrabel-2026-12-10-29
+  - tema: Tresty za korupci v Číně a islámských zemích
+    text: zmiňuje popravy a sekání rukou, odmítá je, ale ptá se, jak se můžeme na rozkrádání dívat.
+    vyrok: vrabel-2026-12-10-30
+  - tema: Justice chrání rozkrádající politiky; Robinson a Brand
+    text: 4 % rozpočtu jdou na policii a soudy, aby chránily systém; kritici režimu končí ve vězení jako
+      v Británii.
+    vyrok: vrabel-2026-12-10-31
+  - tema: Korupce dovedla Ukrajinu do války, odvody na ulicích
+    text: zkorumpovaná elita poslala chudé do války, TCK loví lidi na ulicích; politici, kteří podporují
+      Zelenského, jsou „lumpové“.
+    vyrok: vrabel-2026-12-10-32
+  - tema: Výzva k odvaze
+    text: politici a soudci mlčí kvůli platům, obyčejní lidé ze strachu; vyzývá k odvaze, sám prý kvůli boji
+      s korupcí přišel o podniky.
+    vyrok: vrabel-2026-12-10-31
+vyroky:
+- id: vrabel-2026-12-10-27
+  typ: postoj
+  temata:
+  - nato-zbrojeni-militarizace
+  - petr-pavel
+  nadpis: Prezidentská kancelář nemá co radit armádě s výběrem zbraní – „motyka z Hradu“ a nákupy bez výběrových
+    řízení (Vrabel, 10. 12. 2026)
+  text: |
+    Vrabel se zlobí, že prezidentská kancelář chce radit armádě s výběrem zbraní. Prezident podle něj
+    zastupuje zemi navenek a výběr zbraní mu nepřísluší. Popisuje „zákonný“ postup: analýza resortů,
+    návrh vlády, projednání v parlamentu, zadání ministerstvu obrany a výběrové řízení. Dnes se prý kvůli
+    válce na Ukrajině výběrová řízení nedělají a „každá motyka z Hradu“ může radit, co koupit, za kolik
+    a od koho, protože „přítel po boku“ má v Americe kontakty u zbrojařů.
+  citace:
+  - text: Každý může přijít z hradu a říct, ale my vám teď budeme radit, co máte koupit a za kolik a od koho.
+      Protože můj přítel po boku má v Americe kontakty u zbrojářů.
+    cas: "02:01"
+  osoby:
+  - {osoba: petr-pavel, vztah: negativni, kontext: 'Hrad chce radit s nákupy zbraní, podle Vrabela kvůli kontaktům na zbrojaře'}
+  vazby:
+  - {na: vrabel-2026-12-10-06, typ: souhlas}
+  - {na: rajchl-2026-12-13-08, typ: souhlas}
+- id: vrabel-2026-12-10-28
+  typ: postoj
+  temata:
+  - politicky-system
+  nadpis: Politici od roku 1989 rozkradli republiku – továrny, banky, výrobu léků i jídla (Vrabel, 10. 12. 2026)
+  text: Celé je to podle Vrabela o korupci a o tom, že je země rozkradená. Od roku 1989 zmizely továrny,
+    podniky, banky i výroba jídla, léků a strojů, a dnes prý nemáme ani penicilin. Všechno podle něj
+    rozkradli politici, kteří si pak zavedli výběrová řízení, a ta teď kvůli válce obcházejí.
+  citace:
+  - text: Kdo to všechno vlastní, tu republiku? Celá republika pryč. A jak se to mohlo stát? Všechno to udělali
+      ty politici.
+    cas: "01:52"
+- id: vrabel-2026-12-10-29
+  typ: postoj
+  temata:
+  - valka-ukrajina-prubeh
+  - ceny-energie
+  nadpis: Vystrčil v Kyjevě dělá krytí zbrojním nákupům; konflikt se nás netýká, lidé mrznou, na Ukrajinu
+    miliardy jsou (Vrabel, 10. 12. 2026)
+  text: |
+    Předseda Senátu Vystrčil podle Vrabela jezdí na Ukrajinu a mluví o tom, že nás Ukrajina chrání, aby
+    vytvořil „krytí“ pro zbrojní nákupy. Konflikt je podle Vrabela mezi Ruskem a Ukrajinou, resp. NATO,
+    ne mezi Ruskem a ČR. Lidé nemají čím topit, svícení je luxus a jídlo je předražené a podřadné. Na
+    Ukrajinu, zbraně a Ukrajince ale miliardy jsou.
+  citace:
+  - text: Žádný krytí pro nás Ukrajina nedělá. My nemáme s tím konfliktem na Ukrajině politicky vůbec, co
+      dočinění, kdyby se do toho naši politici nemontovali.
+    cas: "04:03"
+  osoby:
+  - {osoba: milos-vystrcil, vztah: negativni, kontext: 'Cestou do Kyjeva prý vytváří krytí pro zbrojní nákupy'}
+- id: vrabel-2026-12-10-30
+  typ: stoch-teror
+  temata:
+  - politicky-system
+  nadpis: Popravy za korupci v Číně, sekání rukou v islámských zemích – „neříkám, že bychom měli“, i ruku
+    prezidentovi (Vrabel, 10. 12. 2026)
+  text: |
+    Vrabel uvádí, že v Číně zkorumpované úředníky a politiky popravují a v islámských zemích zlodějům sekají
+    ruce, „a nekrade se tam až zas tak moc“. Hned dodává, že to nenavrhuje, a žertuje, že nemyslí, že by se
+    měla useknout „pomocná ruka“, kterou nabízí prezident. Nemyslí ani popravu toho, kdo „rozprodá celou
+    republiku“, „asi jsou nějaké humánnější metody“. Jde o tresty pro pojmenovaný terč (zkorumpovaní
+    politici, narážka na prezidenta), výslovně odmítnuté, proto hraniční.
+  citace:
+  - text: A teď neříkám, že bychom měli lidem sekat ruku, jo, když nabídne pomocnou ruku támhle prezident,
+      že bychom můj měli useknout. To nemyslím. Ani nemyslím to, že prostě, když někdo rozprodá celou republiku,
+      že bychom je měli popravit.
+    cas: "06:00"
+  osoby:
+  - {osoba: petr-pavel, vztah: negativni, kontext: 'Žert o useknutí „pomocné ruky“ prezidenta'}
+  teror:
+    terc: Zkorumpovaní politici, narážka na prezidenta Pavla
+    hranicni: true
+- id: vrabel-2026-12-10-31
+  typ: tvrzeni
+  temata:
+  - politicky-system
+  - dsa-cenzura
+  nadpis: Policie a soudy chrání rozkrádající politiky; kritici končí ve vězení jako Robinson a Brand v Británii
+    (Vrabel, 10. 12. 2026)
+  text: |
+    Kolem 4 % rozpočtu podle Vrabela jde na policii, státní zastupitelství a soudy, aby chránily systém
+    a politiky, kteří rozkrádají zemi. Kdo se postaví, toho zavřou. Jako příklady uvádí Tommyho Robinsona,
+    kterému v Anglii prý hrozí desetiletí vězení, a Russella Branda, který podle něj dostal deset a půl
+    roku za kritiku britské politiky. Politici, soudci a europoslanci podle něj mlčí kvůli vysokým platům
+    a výsluhám, obyčejní lidé ze strachu. Vyzývá k odvaze a připomíná, že od roku 2003 bojuje proti
+    korupci a přišel kvůli tomu o podniky.
+  citace:
+  - text: Přátelé, odvahu. Odvahu. Odvahu prostě, že jako člověk může žít celý život jako zbabilec.
+    cas: "11:40"
+  osoby:
+  - {osoba: tommy-robinson, vztah: pozitivni, kontext: 'Prý mu hrozí desetiletí vězení za kritiku politiky'}
+  - {osoba: russell-brand, vztah: pozitivni, kontext: 'Prý dostal 10,5 roku vězení za kritiku britské politiky'}
+- id: vrabel-2026-12-10-32
+  typ: stoch-teror
+  temata:
+  - valka-ukrajina-prubeh
+  nadpis: „Ukrajinci jsou náckové… všichni“, režim lovící lidi na frontu je „zvěř“, Zelenskyj „zrůda“ (Vrabel,
+    10. 12. 2026)
+  text: |
+    Vrabel se ptá, proč máme platit za Ukrajinu, a dodává: „To, že Ukrajinci jsou náckové, nebo že mají
+    hodně nácků, ne, všichni jsou náckové, to není přece náš problém.“ Ukrajinská zkorumpovaná elita podle
+    něj poslala chudé do války proti Rusku za peníze Západu a jednotky TCK „loví“ lidi na ulicích. Ukrajinu
+    nazývá nacistickým režimem, který vyvražďuje vlastní obyvatelstvo. Takové chování (a souvislost
+    s návrhem posílat Ukrajince bez potvrzení od armády zpět) označuje za „zvěř“ a Zelenského za „zrůdu“,
+    s níž se naši „lumpové“ politici objímají. Kolektivní nálepka národa a dehumanizace pojmenovaných
+    terčů, ale bez výzvy k násilí, proto hraniční.
+  citace:
+  - text: To, že Ukrajinci jsou náckové, nebo že mají hodně nácků, ne, všichni jsou náckové, to není přece
+      náš problém.
+    cas: "05:40"
+  - text: A oni toho zelenského pořád někde támhle si s ním podávají ruku… S touhle s tou zrůdou.
+    cas: "09:45"
+  osoby:
+  - {osoba: volodymyr-zelenskyj, vztah: negativni, kontext: '„Zrůda“, v čele nacistického režimu'}
+  teror:
+    terc: Ukrajinci, Volodymyr Zelenskyj
+    hranicni: true
+  vazby:
+  - {na: vrabel-2026-12-10-26, typ: posun}
