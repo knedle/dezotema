@@ -1,0 +1,47 @@
+zdroj:
+  id: 2026-12-11_tarabova_delegace-senatu-cr-v-kyjeve-11-12-2026
+  mluvci: tarabova
+  kanal: Lenka Tarabová
+  titul: Delegace Senátu ČR v Kyjevě… a můj komentář (11. 12. 2026)
+  datum: 2026-12-11
+  url: https://m.facebook.com/watch/?v=1154220933893650&_rdr
+  prepis: prepisy/done/2026-12-11_Lenka-Tarabová_72K-views-26K-reactions-DELEGACE-SENÁTU-ČR-V-KYJEVĚ-a-.txt
+  delka: "00:03:09"
+  rezim: standard
+  poznamka: 3 min; vlastní komentář Tarabové (do 02:25), pak vložená ukázka z videa senátní delegace
+    (heslovité projevy podpory Ukrajině), ta se nezpracovává. Senátoři nejsou jmenováni. Označení „trapní
+    šašci“ je urážka bez výzvy k trestu, proto nejde o stochastický teror.
+vyroky:
+- id: tarabova-2026-12-11-01
+  typ: postoj
+  temata:
+  - politicky-system
+  - valka-ukrajina-prubeh
+  podtema: Politická kultura
+  nadpis: Delegace Senátu v Kyjevě jako „delegace trapných šašků“ (Tarabová, 11. 12. 2026)
+  text: |
+    Tarabová reaguje na video, které se šíří ze sociálních sítí a ukazuje delegaci Senátu ČR v Kyjevě.
+    Odvolává se na své zkušenosti z mnoha zahraničních cest, kdy zastupovala Sdružení nájemníků
+    v předsednictvu Mezinárodní unie nájemníků. Na nich prý potkala lidi arogantní i burany, ale nikdy
+    nikoho, koho by označila za „trapného šaška“. Za vystoupení senátorů, plné hesel jako „Ukrajina nás
+    spojila“ nebo „Slava Ukrajini“, se podle svých slov stydí, protože jde o reprezentaci státu, a označuje
+    ho za nehorázné, odsouzeníhodné, trapné a směšné.
+  citace:
+  - text: To, co předvedla delegace Senátu v Kijevě, tak to je delegace trapných šašků.
+    cas: "01:30"
+  - text: Já se stydím, že toto jsou představitelé našeho státu, že toto je reprezentace našeho státu.
+    cas: "01:43"
+- id: tarabova-2026-12-11-02
+  typ: postoj
+  temata:
+  - politicky-system
+  podtema: Politická kultura
+  nadpis: Za složení Senátu mohou nevoliči (Tarabová, 11. 12. 2026)
+  text: |
+    Podle Tarabové se tito senátoři dostali do Senátu demokraticky a „díky nám všem“, kteří nechodí
+    k volbám nebo nepřemýšlejí, komu dají hlas. Proto si podle ní nemáme na co stěžovat, i když je to
+    „velmi smutné“.
+  citace:
+  - text: Bohužel tito lidé se dostali do Senátu. Díky nám, nám všem, vám všem, kteří odmítají chodit k
+      volbám, kteří odmítají přemýšlet, komu dají svůj hlas.
+    cas: "01:58"
