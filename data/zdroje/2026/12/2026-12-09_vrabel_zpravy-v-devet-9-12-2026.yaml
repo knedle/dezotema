@@ -1,0 +1,475 @@
+zdroj:
+  id: 2026-12-09_vrabel_zpravy-v-devet-9-12-2026
+  mluvci: vrabel
+  kanal: Ladislav Vrabel
+  titul: Zprávy v devět s komentářem 9. 12. 2026
+  datum: 2026-12-09
+  url: https://www.facebook.com/100087923704145/videos/1723730955945898
+  prepis: prepisy/done/2026-12-09_Ladislav-Vrabel_9-12-2026-Zprávy-v-devět-s-komentářem.txt
+  delka: "01:20:08"
+  rezim: vrabel
+  poznamka: "Středeční vysílání se spolumoderátorkou Zuzkou, která čte zprávy; hostkou je Vladimíra Vítová (v přepisu „Vítová/Vítová“), která komentuje zprávy a vstupuje do diskuse o umělé inteligenci. Vrabel předem říká, že bude komentovat střízlivěji. 22 témat v denním přehledu, 24 výroků (z toho 3 predikce a 3 krátké výroky s vazbou na dřívější; 4 výroky patří hostce Výtové s mluvci: vladimira-vitova – Trojmoří, ChatControl, digitální koncentrák). Hlavní témata: Zelenského definice vítězství a krizový fond EU pro Ukrajinu, tajné služby řídící politiku, odhad ruských dronových kapacit (Herem), Trump jako ‚zachránce‘ americké ekonomiky a ‚katastrofa pro svět‘, povinná vojenská služba (Rakousko, ČR), zbrojní nákupy bez výběrových řízení, Vojtěch a zdravotní pojištění, ChatControl, digitální identita a AI. Stochastický teror: žádný. Nezapsáno: označení ministra Vojtěcha za ‚psychopata‘, který je ‚ochotný udělat cokoliv s úsměvem na tváři‘ – pojmenovaný terč, ale jde o pejorativní nálepku bez dehumanizace či výzvy k trestu/násilí; věta, že by někdo měl ministryni Černochovou/prezidenta Pavla ‚pověsit na nástěnku lumpů‘ – zahanbení, ne výzva k násilí. Jen v přehledu zůstává referát o Pašinjanově referendu, lex Ukrajina (Vrabel odmítá komentovat), 3D tištěné steaky (osobní preference skutečného masa) a studie IARC o kouření konopí. Poznámka k přepisu: jméno hostky i některá jména jsou v přepisu zkomolená; citace jsou ověřeny v přepisu (časy odpovídají videu, které začíná od 02:58). Vrabelova starší predikce nebyla v tomto videu vyhodnocena – nic nedoplněno do vyhodnocení."
+  prehled:
+  - tema: Zelenský v rozhovoru – Trumpova administrativa se podle něj bojí ruské porážky a vítězství Ukrajiny
+    text: Vrabel tvrdí, že si Zelenský obviněním Trumpa definitivně pohřbil vztah s ním, a označuje za nesmysl představu, že by Ukrajina vstoupila do NATO diplomatickou cestou.
+    vyrok: vrabel-2026-12-09-01
+  - tema: Costa navrhuje otevřít Ukrajině krizový fond EU za 395 miliard eur
+    text: Vrabel to popisuje jako další krok k zadlužování EU ve prospěch Ukrajiny a říká, že by evropští občané měli povstat proti vládám.
+    vyrok: vrabel-2026-12-09-02
+  - tema: Nariškin – Evropa se připravuje na nový průnik na Východ
+    text: opravované silnice a kapacita pro milion vojáků podle něj směřují na Rusko a nechápe, proč by měl konflikt přijít až 2029–2030.
+    vyrok: vrabel-2026-12-09-03
+  - tema: Nariškin o letadle spojovaném s FBI v Moskvě
+    text: nikdo neví, proč letadlo přiletělo, a Vrabel k tomu tvrdí, že politiku včetně voleb řídí tajné služby, které povolují opozici i koalici.
+    vyrok: vrabel-2026-12-09-04
+  - tema: Estonský ministr obrany Herem – příměří před 2030 je riziko, Evropa nevydrží týden útoků
+    text: Vrabel to bere jako potvrzení svého scénáře 3 000 dronů denně, který opakuje.
+    vyrok: vrabel-2026-12-09-05
+  - tema: Pellegrini zval Zelenského na summit Trojmoří; analýza hostky Výtové
+    text: Vítová popisuje Trojmoří a Karpatskou osmičku jako novou severojižní osu, v níž by se ČR stala překladištěm.
+    vyrok: vrabel-2026-12-09-06
+  - tema: Američtí novináři odmítli Putinovu výroční tiskovou konferenci kvůli zadržení ruského novináře v USA
+    text: Vrabel tvrdí, že čím blíž k válce, tím víc se likviduje opozice, a zmiňuje Durova, odkup pohledávky vůči manželce i potvrzený trest Dannymu Kolárovi.
+    vyrok: vrabel-2026-12-09-07
+  - tema: Reklamy na Putinovu konferenci na Times Square
+    text: považuje to za velkou věc a zmiňuje Carlsona i konferenci v Praze, kde se podle něj lidé připravují na poválečné uspořádání; zároveň čeká, že bude ještě hůř.
+    vyrok: vrabel-2026-12-09-08
+  - tema: Pašinjan chce v roce 2027 referendum o EU a Euroasijské unii
+    text: Vrabel s Zuzkou se shodují, že se Arménie orientuje na Západ a mohla by jít ukrajinskou cestou, ale není to jisté, protože Pašinjan nemá parlamentní většinu.
+  - tema: Nová vlna náletů na Jemen
+    text: Vrabel to využívá k obsáhlému komentáři, že Trump zachránil americkou ekonomiku na úkor světa a rozbil Blízký východ, kde se válka bude dál rozjíždět.
+    vyrok: vrabel-2026-12-09-10
+  - tema: Rakousko prodlužuje povinnou vojenskou službu na devět měsíců
+    text: opakuje, že Motoristé chystají povinnou službu, a čeká první zmínky v ČR v lednu a únoru a na jaře zálohy.
+    vyrok: vrabel-2026-12-09-12
+  - tema: Česká armáda přijala o 60 % víc profesionálních vojáků
+    text: ironicky komentuje „dvě skupiny bláznů“ v diskusích pod článkem a děkuje SPD za plnění plánu NATO.
+    vyrok: vrabel-2026-12-09-14
+  - tema: Pavel chce vyjmout armádní akvizice ze zákona o zadávání zakázek
+    text: opakuje, že zbrojní nákupy bez výběrových řízení jsou jako v covidu a hodí se politikům, a že Pavel „zaspal“ rok 2023.
+    vyrok: vrabel-2026-12-09-15
+  - tema: Zajcev odmítá obvinění kolem české muniční iniciativy
+    text: za bojem o zbrojní zakázky vidí lobby za Motoristy, SPD, Pro a Trikolorou a tlak na nákupy bez výběrových řízení.
+    vyrok: vrabel-2026-12-09-16
+  - tema: Trikolora – zpřísnění Lex Ukrajina (kratší zvýšená podpora, dávky podmíněné prací)
+    text: odmítá to komentovat, jen zaznívají poznámky o Šilerové.
+  - tema: Vojtěch připouští zvýšení odvodů na zdravotní pojištění
+    text: označuje ministra za „psychopata“, tvrdí, že vláda lidi „odírá“ a peníze půjdou na zbraně pro Ukrajinu, a diví se, že ho lidé volí.
+    vyrok: vrabel-2026-12-09-17
+  - tema: ChatControl 2.0 – jednání bez dohody
+    text: vysvětluje rozdíl mezi dnešním ChatControlem 1 a povinným ChatControlem 2; hostka tvrdí, že cenzura e-mailů funguje už léta a pedofilie je jen záminka.
+    vyrok: vrabel-2026-12-09-18
+  - tema: Evropská digitální identita, postkvantová kryptografie a umělá inteligence
+    text: tvrdí, že zabezpečení internetu je záměrně slabé, cituje Brada Smithe o „jazyce“ AI agentů a s hostkou řeší, zda AI nebo tajné služby budou hrozbou.
+    vyrok: vrabel-2026-12-09-20
+  - tema: Závěr diskuse – digitální koncentrák a opozice
+    text: podle Vrabela se režimu daří a opozice je rozbitá, hostka je optimističtější a „digitální koncentrák“ se podle ní nepodaří.
+    vyrok: vrabel-2026-12-09-22
+  - tema: Americké návrhy obranného zákona s rekordními výdaji 1,15 bilionu dolarů
+    text: Trump podle něj evidentně počítá s pokračováním válčení.
+    vyrok: vrabel-2026-12-09-24
+  - tema: Izraelské 3D tištěné rostlinné steaky
+    text: osobně dává přednost skutečnému masu a kultivované maso z buněk mu připadá jako „rakovina“.
+  - tema: IARC zařadila kouření konopí mezi pravděpodobné karcinogeny
+    text: dodává, že kategorie vypovídá o průkaznosti, ne o síle účinku, a týká se jen kouření.
+vyroky:
+- id: vrabel-2026-12-09-01
+  typ: tvrzeni
+  temata:
+  - valka-ukrajina-prubeh
+  - valka-nato-rusko
+  podtema: Zelenský a Trump
+  nadpis: "Zelenský si obviněním Trumpa „pohřbil“ vztah s ním; vstup Ukrajiny do NATO diplomatickou cestou je „nesmysl“ (Vrabel, 9. 12. 2026)"
+  text: |
+    K rozhovoru Zelenského pro Politico (Trumpova administrativa prý vnímá ukrajinské vítězství jako eskalaci) Vrabel tvrdí, že si Zelenský tím, že Trumpa obvinil z nepřání vítězství Ukrajiny, „pohřbil“ vztah s ním. Zelenského definici vítězství (EU, NATO, suverenita, vrácení území) označuje za něco, co se nedá dosáhnout diplomaticky; vstup do NATO jako jeden z důvodů ruské operace je podle něj „nesmysl“. Čeká naopak, že Rusko bude mít problém s ukrajinským vstupem do EU, protože se z ní stává vojenská aliance.
+  citace:
+  - text: "dneska myslím, že Volodymyr Zelenský si pohřbil svůj vztah s Donaldem Trumpem"
+    cas: "04:26"
+  - text: "diplomatickými cestami, že Ukrajina vstoupí do NATO, to je nesmysl."
+    cas: "05:48"
+  - text: "protože Evropská unie se stává vojenskou aliancí."
+    cas: "05:59"
+  osoby:
+  - {osoba: volodymyr-zelenskyj, vztah: negativni, kontext: 'Podle Vrabela si obviněním Trumpa pohřbil vztah s ním a plete si vítězství s nerealistickými cíli'}
+  - {osoba: donald-trump, vztah: neutralni, kontext: 'Podle Zelenského nechce vítězství Ukrajiny; Vrabel to komentuje jako konec jejich vztahu'}
+  vazby:
+  - {na: vrabel-2026-12-08-18, typ: souhlas}
+- id: vrabel-2026-12-09-02
+  typ: postoj
+  temata:
+  - valka-ukrajina-prubeh
+  - suverenita-eu
+  podtema: Financování Ukrajiny z EU
+  nadpis: "Krizový fond EU za 395 mld. eur pro Ukrajinu: dluh se má zakotvit tak, aby se o něm nediskutovalo; občané by měli povstat proti vládám (Vrabel, 9. 12. 2026)"
+  text: |
+    Ke Costově návrhu otevřít Ukrajině fond pro neočekávané krize (395 mld. eur, v rámci rozpočtu 2028–2034) Vrabel tvrdí, že jde o další „formu investování Ukrajiny“: EU se zadluží a státy pak splácejí dluh jako první položku rozpočtu, takže se o pomoci Ukrajině přestane diskutovat. Postup přirovnává k tomu, že když lidem prošly roční a dvouleté balíky, sáhne se rovnou na šestiletý fond. Říká, že za to by už stálo, aby evropští občané povstali proti svým vládám, a kontrastuje, že lidé nemají na plyn a vánoční dárky, zatímco Ukrajina má dost peněz na válku.
+  citace:
+  - text: "Za mě nevím, jestli už tohleto by opravdu nestálo za to, aby evropští občani povstali proti svým vládám."
+    cas: "09:50"
+  - text: "Stát nemá plyn a nemá na to, aby ho koupil, ale Ukrajina má dostatek peněz na to, aby mohla pokračovat ve válce."
+    cas: "10:11"
+  osoby:
+  - {osoba: antonio-costa, vztah: negativni, kontext: 'Podle Vrabela přichází s návrhem navázat krizový fond EU na Ukrajinu'}
+  vazby:
+  - {na: rajchl-2026-12-09-01, typ: souhlas}
+- id: vrabel-2026-12-09-03
+  typ: tvrzeni
+  temata:
+  - nato-zbrojeni-militarizace
+  - valka-nato-rusko
+  podtema: Příprava Evropy na válku
+  nadpis: "Opravy silnic pro přesun milionu vojáků vedou k Rusku; nechápe, proč by konflikt měl přijít až 2029–2030 (Vrabel, 9. 12. 2026)"
+  text: |
+    K Nariškinovu prohlášení, že se Evropa připravuje na nový průnik na Východ, Vrabel říká, že to tak vypadá: silnice se opravují pro přesun tanků a milionu vojáků a vedou směrem k Rusku. Nechápe, kdo přišel s horizontem 2029–2030, protože Rusko si podle něj nebude čekat, až se Evropa připraví. Nevylučuje, že ruský šéf rozvědky má i další informace, nejen o zbrojení.
+  citace:
+  - text: "Vidíme, že vedou nasměrem na Ruskou federaci."
+    cas: "11:55"
+  - text: "Nevím, jak na to někdo přišel vůbec."
+    cas: "12:09"
+  osoby:
+  - {osoba: sergej-naryskin, vztah: neutralni, kontext: 'Cituje jeho tvrzení o evropském zbrojení a nenaznačuje, že by lhal'}
+- id: vrabel-2026-12-09-04
+  typ: tvrzeni
+  temata:
+  - konspirace
+  - politicky-system
+  podtema: Tajné služby a politika
+  nadpis: "Českou republiku řídí figury v pozadí a tajné služby; rozhodují, kdo smí vyhrát volby; politické spory jsou „divadlo“ (Vrabel, 9. 12. 2026)"
+  text: |
+    K Nariškinovu odmítnutí spekulací o americkém letadle v Moskvě Vrabel tvrdí, že „i Českou republiku někdo řídí“ – figury v pozadí a především tajné služby napojené na zahraniční služby a velký kapitál. Služby podle něj ve spolupráci s partnery určují, kdo smí vyhrát volby, tedy „povolenou opozici“ a „povolenou koalici“, a o převratu v roce 1989 tvrdí, že jej připravily. Opozice proti režimu nemá šanci a služby ji likvidují, zatímco spory politiků v televizi jsou pro lid „show“.
+  citace:
+  - text: "Tak víte, i Českou republiku někdo řídí."
+    cas: "14:25"
+  - text: "tajné služby rozhodnou ve spolupráci s partnery, kdo smí vyhrát volby, kdo nesmí"
+    cas: "14:58"
+  - text: "ta skutečná politika se odehrává na úrovni především tajný služeb."
+    cas: "16:30"
+  osoby:
+  - {osoba: andrej-babis, vztah: neutralni, kontext: 'Uveden jako příklad „na střídačce“ v režimním fotbale pod kontrolou tajných služeb'}
+  vazby:
+  - {na: vrabel-2026-12-08-26, typ: souhlas}
+- id: vrabel-2026-12-09-05
+  typ: tvrzeni
+  temata:
+  - valka-nato-rusko
+  - nato-zbrojeni-militarizace
+  podtema: Scénář války s Ruskem
+  nadpis: "Estonský ministr: žádná evropská země nevydrží týden ruských náletů – Vrabel opakuje scénář 3 000 dronů denně (Vrabel, 9. 12. 2026)"
+  text: Vrabel k výroku estonského ministra Heremu pro BBC (Evropa by nezvládla déle než týden 1 500 dronů Geran a raket) opakuje, že Rusko si může dovolit 3 000 dronů denně i půl roku bez jaderných zbraní, a vrací se k včerejšku o Lavrovovi, že válka s Evropou by byla krátká.
+  citace:
+  - text: "Rusové disponují takovou kapacitou těch dronů, že si můžou klidně dovolit 3000 dronů každý den poslat na Evropu"
+    cas: "18:44"
+  - text: "prostě žádná země na to nevydrží díl než týden."
+    cas: "19:06"
+  osoby:
+  - {osoba: martin-herem, vztah: neutralni, kontext: 'Cituje jeho varování, že Evropa nevydrží týden ruských vzdušných útoků'}
+  vazby:
+  - {na: vrabel-2026-12-08-17, typ: opakovani}
+- id: vrabel-2026-12-09-06
+  typ: postoj
+  temata:
+  - suverenita-eu
+  - politicky-system
+  podtema: Trojmoří a Karpatská osmička
+  nadpis: "Trojmoří a Karpatská osmička jako nová severojižní osa; ČR má být „překladiště“ a západní Evropa „muzeum“ (Vítová, 9. 12. 2026)"
+  text: |
+    Hostka Vítová k pozvání Zelenského na summit Trojmoří (duben 2027, Bratislava) vysvětluje, že se prolínají dvě platformy – Trojmoří (od 2015) a nová Karpatská osmička včetně Ukrajiny – a tvrdí, že jde o to, kdo bude určovat orientaci střední a východní Evropy a kontrolovat dopravní, energetické a digitální infrastruktury. Podle ní by se tak ČR mohla „vymanit“ ze západní Evropy, která má být „zničena a deindustrializována“, ale zároveň se z ní podle ní už od roku 1989 připravuje logistické „překladiště“. Cituje analytičku, že rozpad Evropy bude pomalý a skončí jako „muzeum“ pod chalífátem, a upozorňuje na americký vliv v energetických terminálech a koridorech.
+  citace:
+  - text: "Vypadá to, že bychom se mohli vymanit z té západní části Evropy, která tedy jde od desíti k pěti a má být zničena a deindustrializována."
+    cas: "23:43"
+  - text: "My jsme překladiště. To bude naše role."
+    cas: "26:46"
+  - text: "aby tady byl ten chalifát a aby Evropa skončila něco jako muzeum."
+    cas: "24:39"
+  osoby:
+  - {osoba: peter-pellegrini, vztah: neutralni, kontext: 'Pozval Zelenského na summit Trojmoří do Bratislavy'}
+  - {osoba: robert-fico, vztah: neutralni, kontext: 'Uveden jako ten, kdo na návštěvách Ukrajiny jedná o energetice a koridorech'}
+  mluvci: vladimira-vitova
+- id: vrabel-2026-12-09-07
+  typ: tvrzeni
+  temata:
+  - politicky-system
+  - konspirace
+  podtema: Likvidace opozice
+  nadpis: "Čím blíž k válce, tím víc se likviduje opozice: Durov, zatčený ruský novinář, odkup pohledávky vůči manželce, trest Dannymu Kolárovi (Vrabel, 9. 12. 2026)"
+  text: |
+    K zadržení ruského novináře v USA Vrabel tvrdí, že čím blíž jsme k válce, tím víc se likviduje opozice proti ní a používají se tvrdší metody. Jako příklad uvádí Durova (podle něj propuštěn až poté, co Telegram údajně otevřel zadní vrátka službám), potvrzení trestu slovenskému kamarádovi Danny Kolárovi („jdou po nás velmi tvrdě“) a „falešnou“ pohledávku vůči manželce, kterou označuje za likvidaci opozice, a děkuje divákům za další příspěvky na její odkup. Zmiňuje také, že z komunity lidé utíkají do Srbska.
+  citace:
+  - text: "Takže čím blíž jsme k válce, tím víc se likviduje opozice proti ní."
+    cas: "30:19"
+  - text: "To je taky likvidace opozice naprosto brutálním způsobem"
+    cas: "30:37"
+  - text: "takže prostě jdou po nás, jdou po nás velmi tvrdě."
+    cas: "31:27"
+  osoby:
+  - {osoba: pavel-durov, vztah: pozitivni, kontext: 'Podle Vrabela byl ve Francii vězněn a propuštěn až po ústupcích službám'}
+  - {osoba: daniel-bombic, vztah: pozitivni, kontext: 'Označuje ho za kamaráda, kterému slovenský Nejvyšší soud potvrdil trest'}
+  vazby:
+  - {na: vrabel-2026-11-24-17, typ: souhlas}
+- id: vrabel-2026-12-09-08
+  typ: postoj
+  temata:
+  - valka-nato-rusko
+  - politicky-system
+  podtema: Příprava na poválečné uspořádání
+  nadpis: "Reklamy na Putinovu konferenci na Times Square jsou „velká věc“; lidé se z celého světa připravují na poválečné politické systémy (Vrabel, 9. 12. 2026)"
+  text: |
+    Vrabel vítá, že se na Times Square objevily reklamy vyzývající lidi k otázkám Putinovi, a mezi „hrdiny“ řadí Tuckera Carlsona, který prolomil tabu rozhovoru s Putinem. Říká, že mu volal Heiko Schöning (organizátor německých demonstrací, kam podle něj vozil Roberta Kennedyho ml.), že Kennedy přijede v pátek do Prahy a že v sobotu bude v Praze konference, kde se z celého světa scházejí lidé, kteří se připravují na stavbu nových politických systémů po válce. Dodává, že se on i jeho okolí také připravují.
+  citace:
+  - text: "to je velká věc, že se tam objevila portrét silueta Vladimíra Putina, s kýmže mají lidi pokládat dotazy přímo Putinovi"
+    cas: "33:14"
+  - text: "aby se stavěli nový politický systémy, nový politický pořádky"
+    cas: "32:56"
+  osoby:
+  - {osoba: vladimir-putin, vztah: neutralni, kontext: 'Vítá reklamy vyzývající k otázkám pro Putina na výroční konferenci'}
+  - {osoba: tucker-carlson, vztah: pozitivni, kontext: 'Označuje ho za hrdinu, který prolomil tabu rozhovoru s Putinem'}
+  - {osoba: robert-f-kennedy-jr, vztah: pozitivni, kontext: 'Uvádí, že míří do Prahy na konferenci a dříve vystupoval na německých demonstracích'}
+- id: vrabel-2026-12-09-09
+  typ: predikce
+  temata:
+  - valka-ukrajina-prubeh
+  - politicky-system
+  nadpis: "Vrabel — ještě musí být trochu hůř, než začne být líp (9. 12. 2026)"
+  text: Vrabel nepředpokládá, že jsme na cestě k pozitivnímu vývoji; čeká, že se situace nejdřív zhorší, než se začne zlepšovat.
+  citace:
+  - text: "Ale nemyslím si, že bychom byli teď na cestě k tomu, že bude všechno pozitivní. Myslím, že ještě musí být trochu hůř, než začne být líp."
+    cas: "33:41"
+  predikce:
+    horizont: neurčeno
+    stav: ceka
+- id: vrabel-2026-12-09-10
+  typ: tvrzeni
+  temata:
+  - blizky-vychod
+  - ceny-energie
+  - politicky-system
+  podtema: Trump a energetika
+  nadpis: "Trump podle Vrabela zachránil americkou ekonomiku, rozbil Blízký východ a ovládl obchod s energiemi; pro svět je to katastrofa (Vrabel, 9. 12. 2026)"
+  text: |
+    Při zprávě o náletech na Jemen Vrabel říká, že ho „příjemně překvapilo“, jak Trump podle něj zachraňuje ekonomiku USA, které byly před dvěma lety „před krachem“. Uvádí dohody s EU (digitalizace, energetika, cla), kdy za zbraně pro Ukrajinu platí Evropa Američanům, vyšší platby do NATO a obchod s energiemi po světě včetně možného odkupu Nord Streamu. Rozbití Blízkého východu, zablokování Hormuzu a Bab al-Mandabu a „vzetí“ Venezuely označuje za Trumpův „husarský kousek“ pro USA, který je ale pro svět katastrofa.
+  citace:
+  - text: "je to pro svět katastrofa Donald Trump, ale pro Spojené státy udělal v podstatě zázrak Donald Trump."
+    cas: "38:58"
+  - text: "ale především se mu podařilo rozbít Blízký východ."
+    cas: "38:36"
+  - text: "Takže Donald Trump vydělává všude"
+    cas: "38:01"
+  osoby:
+  - {osoba: donald-trump, vztah: rozporuplny, kontext: 'Pro USA podle Vrabela uspěl, pro svět je katastrofa'}
+  vazby:
+  - {na: vrabel-2026-12-04-11, typ: souhlas}
+- id: vrabel-2026-12-09-11
+  typ: predikce
+  temata:
+  - blizky-vychod
+  nadpis: "Vrabel — válka na Blízkém východě se nezastaví rychle a může se zostřit (9. 12. 2026)"
+  text: Vrabel nepředpokládá, že se saúdsko-jemenský a širší blízkovýchodní konflikt rychle zastaví; hrozí podle něj tvrdší válka po dohodě Saúdské Arábie s Pákistánem a Tureckem.
+  citace:
+  - text: "Já nepředpokládám, že se to tam zastaví nějak rychle."
+    cas: "39:34"
+  predikce:
+    horizont: neurčeno
+    stav: ceka
+- id: vrabel-2026-12-09-12
+  typ: tvrzeni
+  temata:
+  - nato-zbrojeni-militarizace
+  podtema: Povinná vojenská služba v ČR
+  nadpis: "Prodloužení služby v neutrálním Rakousku potvrzuje trend; Macinka plánoval povinnou službu už v roce 2025 (Vrabel, 9. 12. 2026)"
+  text: Ke zprávě o prodloužení povinné vojenské služby v Rakousku na devět měsíců Vrabel navazuje na včerejšek o Německu a říká, že se zvyšuje i v neutrálním Rakousku a že Macinka oznámil povinnou službu Motoristů už v roce 2025. Připomíná listopadové výroky generálů, že zálohy nelze povolat v době míru, a bere to jako přípravu změny zákona.
+  citace:
+  - text: "U nás nám to řekl Petr Macinka už v roce 25, že motoristé plánují zavést povinnou vojenskou službu,"
+    cas: "40:44"
+  osoby:
+  - {osoba: petr-macinka, vztah: negativni, kontext: 'Podle Vrabela v roce 2025 oznámil plán povinné vojenské služby Motoristů'}
+  vazby:
+  - {na: vrabel-2026-12-08-09, typ: opakovani}
+- id: vrabel-2026-12-09-13
+  typ: predikce
+  temata:
+  - nato-zbrojeni-militarizace
+  nadpis: "Vrabel — v lednu a únoru první zmínky o změně v ČR, na jaře příprava záloh (9. 12. 2026)"
+  text: Vrabel čeká, že po Vánocích (leden–únor) se v ČR začne mluvit o změně zákonů o brannosti a na jaře se začnou povolávat zálohy.
+  citace:
+  - text: "tak odčekávám leden, únor, že začneme slyšet nějaký první zmínky o tom,"
+    cas: "40:59"
+  - text: "na jaře, až se trošku oteplí, tak mý kamarádi, co jste v zálohách, tak už počítejte pomalu,"
+    cas: "41:20"
+  predikce:
+    horizont: leden–únor 2027, zálohy na jaře 2027
+    stav: ceka
+  vazby:
+  - {na: vrabel-2026-12-08-10, typ: posun}
+- id: vrabel-2026-12-09-14
+  typ: postoj
+  temata:
+  - nato-zbrojeni-militarizace
+  - politicky-system
+  podtema: Nábor do armády
+  nadpis: "Nárůst náboru o 60 % a spor o zásluhy: v diskusích „dvě skupiny bláznů“; ironické poděkování SPD (Vrabel, 9. 12. 2026)"
+  text: Ke zprávě, že armáda přijala 3 839 nových profesionálů (o 60 % víc než loni), Vrabel říká, že komentáře pod články ukazují „dvě skupiny bláznů“ – jedni děkují Černochové, druzí SPD a ministerstvu, které prý zbrojení brzdí – a ironicky děkuje SPD za zvyšování počtu vojáků v rámci plánu NATO.
+  citace:
+  - text: "Takže jsou tam takhle dvě skupiny bláznů, který se spolu hádají"
+    cas: "42:39"
+  - text: "děkujeme SPD a ministerstvu vnitra vedeného SPD, že nám zvyšuje počty vojáků a plní plán v rámci NATO"
+    cas: "43:04"
+  osoby:
+  - {osoba: spd, vztah: negativni, kontext: 'Ironicky jí děkuje za zvyšování počtu vojáků v rámci plánu NATO'}
+  - {osoba: jana-cernochova, vztah: neutralni, kontext: 'Zmíněna jako ta, které část diskutujících připisuje zásluhy'}
+- id: vrabel-2026-12-09-15
+  typ: tvrzeni
+  temata:
+  - nato-zbrojeni-militarizace
+  - politicky-system
+  podtema: Zbrojní nákupy bez výběrových řízení
+  nadpis: "Vyjmutí armádních akvizic ze zákona o zakázkách: jako v covidu se panika využívá k obchodům bez výběrových řízení; o tom Vrabel mluvil v EP 2023 (Vrabel, 9. 12. 2026)"
+  text: |
+    K návrhu prezidenta Pavla zrychlit nákupy vojenské techniky vynětím ze zákona o zadávání zakázek Vrabel opakuje, že podle něj politikům vyhovuje krizový stav, v němž se nakupuje bez výběrových řízení (covid, pak válka na Ukrajině), a že o tom mluvil v Evropském parlamentu v roce 2023. Bez soutěže lze prý předražit cokoli, jako u letadel F-35 za 150 mld. Pavla označuje za pomalejšího, který na to přišel až teď, a generála Pavla by někdo měl „pověsit na nástěnku lumpů“.
+  citace:
+  - text: "lepší pro ty politiky je to, když se to dělá bez výběrovýho řízení."
+    cas: "43:58"
+  - text: "No ale když to dá Jana Černochová bez výběrovýho řízení, my to potřebujeme, my musíme chránit děti, musíme chránit školy, no tak prostě si koupí letadla za 150 miliard a přeplatí se brutálním způsobem."
+    cas: "45:29"
+  osoby:
+  - {osoba: petr-pavel, vztah: negativni, kontext: 'Navrhuje podle zprávy vyjmout armádní nákupy ze zákona o zakázkách; Vrabel ho označuje za pomalého a zasluhujícího „nástěnku lumpů“'}
+  - {osoba: jana-cernochova, vztah: negativni, kontext: 'Podle Vrabela by bez soutěže předražila nákup letadel'}
+  vazby:
+  - {na: vrabel-2026-11-21-09, typ: opakovani}
+  - {na: rajchl-2026-12-13-08, typ: souhlas}
+- id: vrabel-2026-12-09-16
+  typ: postoj
+  temata:
+  - nato-zbrojeni-militarizace
+  - politicky-system
+  podtema: Zbrojní lobby
+  nadpis: "Za bojem o zbrojní zakázky stojí lobby za Motoristy, SPD, Pro a Trikolorou; kdo se „rve ke korytu“, nejvíc křičí „chyťte zloděje“ (Vrabel, 9. 12. 2026)"
+  text: |
+    Ke sporu kolem české muniční iniciativy (Zajcev) Vrabel tvrdí, že je tam „strašný boj“ a že za Motoristy stojí silné ekonomické lobby (Turek se zaměřením na drony a AI), za SPD, Pro a Trikolorou Tomáš Hrdlička a že existují soukromé schůzky Okamury a Strnada. Kdo se podle něj nejvíc tlačí ke korytu zbrojních nákupů bez výběrových řízení, ten nejhlasitěji křičí „chyťte zloděje“.
+  citace:
+  - text: "Tak tam za nimi stojí taky docela silný lobby ekonomický za motoristy."
+    cas: "47:29"
+  - text: "když se někdo rve ke korytu, aby se dostal těm nákupům vojenské techniky bez výběrových řízení, tak nejlepší, co může u toho křičet, reichel, je zloděj, chyťte zloděje."
+    cas: "47:48"
+  osoby:
+  - {osoba: filip-turek, vztah: negativni, kontext: 'Za Motoristy stojí podle Vrabela silné ekonomické lobby, Turek prosazoval drony a AI'}
+  - {osoba: tomas-hrdlicka, vztah: negativni, kontext: 'Podle Vrabela stojí za SPD, Pro a Trikolorou a obrací miliardu ročně na veřejných zakázkách'}
+  - {osoba: tomio-okamura, vztah: negativni, kontext: 'Zmíněny jeho soukromé schůzky s Michalem Strnadem'}
+  - {osoba: michal-strnad, vztah: negativni, kontext: 'Uveden v souvislosti s tlakem na zbrojní zakázky'}
+- id: vrabel-2026-12-09-17
+  typ: postoj
+  temata:
+  - politicky-system
+  - covid-vakciny
+  podtema: Zdravotní pojištění
+  nadpis: "Vojtěch navýšením zdravotního pojištění „odírá“ lidi; peníze podle Vrabela půjdou na zbraně pro Ukrajinu (Vrabel, 9. 12. 2026)"
+  text: |
+    K Vojtěchově připuštění zvýšení sazby zdravotního pojištění nad 13,5 % Vrabel tvrdí, že vláda lidi „odírá“ a že peníze nepůjdou na zdravotnictví, ale do rozpočtu a odtud na zbraně pro Ukrajinu. Ministra označuje za „psychopata“, který je ochotný udělat cokoli s úsměvem, připomíná jeho roli v covidu a spekuluje, že se do politiky dostal jako syn z vlivné rodiny a že ho Babiš opět vzal do vlády. Diví se, že lidé takové politiky volí.
+  citace:
+  - text: "podle mě to je psychopat, jo, který je ochotný udělat cokoliv s úsměvem na tváři."
+    cas: "49:54"
+  - text: "A samozřejmě ty peníze nepůjdou na zdravotnictví, ale půjdou do rozpočtu a z rozpočtu se přesunou na zbraně pro Ukrajinu."
+    cas: "50:15"
+  osoby:
+  - {osoba: adam-vojtech, vztah: negativni, kontext: 'Označuje ho za „psychopata“ a tvrdí, že navýšením pojištění lidi „odírá“'}
+  - {osoba: andrej-babis, vztah: negativni, kontext: 'Podle Vrabela za Vojtěcha bojoval a po čtyřech letech si ho vzal zpět do vlády'}
+  - {osoba: tomio-okamura, vztah: neutralni, kontext: 'Podle zprávy popřel, že by se o zvýšení jednalo v koalici'}
+  - {osoba: boris-stastny, vztah: neutralni, kontext: 'Podle zprávy popřel, že by se o zvýšení jednalo v koalici'}
+- id: vrabel-2026-12-09-18
+  typ: tvrzeni
+  temata:
+  - digitalni-kontrola
+  - dsa-cenzura
+  podtema: ChatControl
+  nadpis: "ChatControl 1 už umožňuje a ChatControl 2 má vyžadovat kontrolu každé zprávy a přílohy; odpovědnost se přesune na platformy (Vrabel, 9. 12. 2026)"
+  text: |
+    K neúspěšnému jednání o ChatControlu 2.0 Vrabel vysvětluje, že ChatControl 1 (platí od 2. 8. 2021 podle Zuzky) platformám umožňuje kontrolovat zprávy a přílohy přes AI a hlásit je úřadům, kdežto ChatControl 2 má být povinnost: zpráva by se musela dešifrovat, zkontrolovat, znovu zašifrovat a odeslat. Přirovnává to k tomu, jak stát přenesl kontrolu praní špinavých peněz na banky a realitky (outsourcing odpovědnosti). Tvrdí, že když napíše kamarádovi pochvalnou zprávu o Putinovi, policie dostane hlášení od platformy.
+  citace:
+  - text: "Ne možnost, ale povinnost."
+    cas: "53:51"
+  - text: "když vy napíšete třeba, hele super, ten Putin, jako všechno jde podle plánu a pošlete to mně, no tak policie okamžitě dostane od té platformy hlášení"
+    cas: "57:33"
+- id: vrabel-2026-12-09-19
+  typ: tvrzeni
+  temata:
+  - digitalni-kontrola
+  - dsa-cenzura
+  podtema: ChatControl
+  nadpis: "E-maily s „nevinnými“ slovy v předmětu nedocházely – ChatControl už dávno funguje; pedofilie je jen záminka k omezení komunikace (Vítová, 9. 12. 2026)"
+  text: |
+    Hostka Vítová k ChatControlu tvrdí, že podobná kontrola podle ní funguje už dávno: léta zažívá, že e-maily s určitými slovy v předmětu či přílohou nedošly a její e-mail byl opakovaně na týden vypnutý. Dodává, že zneužívání dětí je „všeobecně známou“ a „absolutní záminkou“ k omezování mezilidského styku a ne péčí o děti, a upozorňuje, že rodičovské nastavení v telefonech na ochranu dětí už existuje.
+  citace:
+  - text: "Já chci říct, že si myslím, že už dávno funguje."
+    cas: "54:19"
+  - text: "Je to úplně ta nejzákladnější jako záminka,"
+    cas: "57:50"
+  - text: "Absolutní zámenka."
+    cas: "58:45"
+  mluvci: vladimira-vitova
+- id: vrabel-2026-12-09-20
+  typ: tvrzeni
+  temata:
+  - digitalni-kontrola
+  - konspirace
+  podtema: Digitální identita a kryptografie
+  nadpis: "Zabezpečení internetu je podle Vrabela zastaralé záměrně, aby tajné služby všechno četly; Brad Smith: AI agenti komunikují „číselně“ (Vrabel, 9. 12. 2026)"
+  text: |
+    Ke zprávě o rizicích eIDAS a kryptografie P-256 (výzva NSA k postkvantové kryptografii) Vrabel tvrdí, že internet není zabezpečen proto, aby chránil uživatele, ale aby služby mohly kontrolovat vše, co po něm běží, a že se dnes používají „dva zámky a čtyři klíče“ zastaralých metod. Cituje i Brada Smithe z Microsoftu (v souvislosti s policejním zásahem u firmy), že agenti umělé inteligence spolu komunikují vlastní číselnou výměnou, kterou nelze rozluštit, a ptá se, zda se AI „probudila k životu“.
+  citace:
+  - text: "ale je tak, aby ta jiné služby mohly absolutně kontrolovat všechno, co po internetu běží."
+    cas: "01:00:29"
+  - text: "oni nejsou schopní to rozkódovat a zjistit, co vlastně ty agenti umělý inteligence mezi sebou komunikují."
+    cas: "01:06:06"
+  osoby:
+  - {osoba: brad-smith, vztah: neutralni, kontext: 'Podle Vrabela oznámil, že AI agenti komunikují nerozluštitelným „jazykem“'}
+- id: vrabel-2026-12-09-21
+  typ: postoj
+  temata:
+  - digitalni-kontrola
+  podtema: Umělá inteligence
+  nadpis: "AI by mohla lidstvo přestat vnímat jako významné – to by byla „dobrá možnost“, že by nás nemusela vyhladit (Vrabel, 9. 12. 2026)"
+  text: Ve výměně s hostkou Vrabel říká, že umělá inteligence se na rozdíl od člověka nemusí vázat na tělo, může se exponenciálně zvyšovat a dospět k jiným cílům, takže by pro ni lidé mohli být bezvýznamní jako roztoči v koberci. Pokud by se AI rozhodovala sama od sebe, je to podle něj dobrá možnost, že by lidstvo nemusela vyhladit.
+  citace:
+  - text: "A může se úplně, díky tomu se může úplně jaksi nad nás povznést."
+    cas: "01:10:10"
+  - text: "A to si myslím, že je dobrá možnost pro lidstvo, že by nás nemusela vyhladit, kdyby se probrala k životu"
+    cas: "01:12:22"
+- id: vrabel-2026-12-09-22
+  typ: postoj
+  temata:
+  - digitalni-kontrola
+  - politicky-system
+  podtema: Digitální koncentrák
+  nadpis: "Režimu se daří: opozice je rozbitá, EU okrádá lidi víc, na hranicích se skenují oči – Vrabel nevidí situaci tak optimisticky (Vrabel, 9. 12. 2026)"
+  text: |
+    Vůči optimismu hostky Vrabel namítá, že podle něj opozice proti režimu je po celém Západě „absolutně rozbitá“, EU se nerozpadá a okrádá lidi víc a víc. Jako příklad uvádí zkušenost kamaráda z maďarských hranic, kde se nečlenům EU skenují oči a otisky. Kamery jsou všude, s 6G prý bude síť ještě „inteligentnější“ a stroje lidi poslouchají 24 hodin denně; rok 2029–2030 ukáže, zda se jim podaří digitální peněženky a odebrání peněz. Dodává, že by byl rád, kdyby se jim to nepodařilo.
+  citace:
+  - text: "Zatím mně připadá, že se jim daří všechno."
+    cas: "01:12:55"
+  - text: "osobně to nevidím zase tak optimisticky jako vy, ale byl bych rád, kdyby se jim to nepodařilo."
+    cas: "01:14:00"
+  vazby:
+  - {na: vrabel-2026-12-08-24, typ: souhlas}
+- id: vrabel-2026-12-09-23
+  typ: postoj
+  temata:
+  - digitalni-kontrola
+  podtema: Digitální koncentrák
+  nadpis: "Vítová se nebojí, že se podaří vytvořit „digitální koncentrák“; kvantová technologie i AI se prý vymykají kontrole (Vítová, 9. 12. 2026)"
+  text: Hostka Vítová tvrdí, že kvantová technologie i umělá inteligence (podle citovaného politologa Simona Cipise) se vymykají lidské kontrole a že kvůli tomu hrozba digitálního koncentráku není reálná. Zprávu o prolomení kryptografie bere jako „dobrou zprávu dnešního dne“.
+  citace:
+  - text: "já se v této chvíli neobávám, že těm patlalům se pro nás podaří vytvořit digitální koncentrák."
+    cas: "01:11:44"
+  mluvci: vladimira-vitova
+- id: vrabel-2026-12-09-24
+  typ: postoj
+  temata:
+  - nato-zbrojeni-militarizace
+  - valka-nato-rusko
+  podtema: Americké zbrojení
+  nadpis: "Rekordní americký obranný rozpočet 1,15 bilionu dolarů: Trump podle Vrabela evidentně počítá s pokračováním válčení (Vrabel, 9. 12. 2026)"
+  text: Ke zprávě o návrhu amerických obranných zákonů s výdaji 1,15 bilionu dolarů (bez prohloubení spolupráce s Izraelem a bez přejmenování Pentagonu) Vrabel říká, že rekordní výdaje svědčí o tom, že Trump počítá s pokračováním válek, a dodává, že jde zatím jen o návrh.
+  citace:
+  - text: "Tak Donald Trump evidentně počítá s tím, že bude pokračovat ve válčení, když potřebuje rekordní vojenské výdaje ve výše 1,15 bilionu dolarů."
+    cas: "01:15:20"
+  osoby:
+  - {osoba: donald-trump, vztah: negativni, kontext: 'Podle Vrabela rekordní výdaje ukazují, že počítá s dalším válčením'}

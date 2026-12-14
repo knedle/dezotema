@@ -2017,7 +2017,7 @@ osoby:
   vlastni_stranka: false
 - slug: vladimira-vitova
   jmeno: Vladimíra Vítová
-  aliasy: [dr. Vítová]
+  aliasy: [dr. Vítová, Výtová]
   sledovany: false
   vlastni_stranka: false
 - slug: martin-koller
@@ -3008,5 +3008,28 @@ osoby:
   jmeno: Martin Vondrášek
   aliasy: [Vondrášek]
   popis: Policejní prezident ČR, rezignoval 14. 12. 2026
+  sledovany: false
+  vlastni_stranka: false
+- slug: sergej-naryskin
+  jmeno: Sergej Nariškin
+  aliasy: [Nariškin, Naryškin]
+  popis: Ředitel ruské Služby zahraniční rozvědky (SVR)
+  sledovany: false
+  vlastni_stranka: false
+- slug: martin-herem
+  jmeno: Martin Herem
+  aliasy: [Harem]
+  popis: Estonský ministr obrany
+  sledovany: false
+  vlastni_stranka: false
+- slug: pavel-durov
+  jmeno: Pavel Durov
+  aliasy: [Pavel Klecov]
+  popis: Zakladatel a majitel Telegramu
+  sledovany: false
+  vlastni_stranka: false
+- slug: brad-smith
+  jmeno: Brad Smith
+  popis: Prezident společnosti Microsoft
   sledovany: false
   vlastni_stranka: false
