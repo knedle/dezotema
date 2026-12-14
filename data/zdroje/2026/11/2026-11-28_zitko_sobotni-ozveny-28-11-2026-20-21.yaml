@@ -269,6 +269,8 @@ vyroky:
     horizont: v horizontu týdne (cca do 5. 12. 2026)
     horizont_do: 2026-12-05
     stav: ceka
+    vyhodnoceni:
+    - {datum: 2026-12-04, text: 'K 4. 12. Fuellmich stále není propuštěn — Zítko v [Pátečním poselství](/zdroje/2026-12.md#2026-12-04_zitko_patecni-poselstvi-4-12-2026-11-11) uvádí, že propuštění zablokoval prokurátor odvoláním, a vyzývá k psaní dopisů. Týdenní horizont (5. 12.) se nenaplňuje.', stav: ceka}
 - id: zitko-2026-11-28-17
   typ: tvrzeni
   temata:

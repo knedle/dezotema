@@ -3138,3 +3138,42 @@ osoby:
   jmeno: Nicholas Hulscher
   sledovany: false
   vlastni_stranka: false
+- slug: gavin-newsom
+  jmeno: Gavin Newsom
+  sledovany: false
+  vlastni_stranka: false
+- slug: kevin-mcconaughey
+  jmeno: Kevin McConaughey
+  aliasy:
+  - Matthew McConaughey
+  sledovany: false
+  vlastni_stranka: false
+- slug: christopher-leaf
+  jmeno: Christopher Leaf
+  sledovany: false
+  vlastni_stranka: false
+- slug: caroline-bessette
+  jmeno: Caroline Bessetteová
+  sledovany: false
+  vlastni_stranka: false
+- slug: lauren-daigle
+  jmeno: Lauren Daigle
+  aliasy:
+  - Loren Deigel
+  sledovany: false
+  vlastni_stranka: false
+- slug: tiffany-dover
+  jmeno: Tiffany Dover
+  sledovany: false
+  vlastni_stranka: false
+- slug: mike-maloney
+  jmeno: Mike Maloney
+  sledovany: false
+  vlastni_stranka: false
+- slug: filip-johan
+  jmeno: Filip Johan
+  aliasy:
+  - Philipp John
+  popis: Prokurátor z Göttingenu (podle Zítka), který se odvolal proti propuštění R. Fuellmicha; jméno v přepisech nejisté.
+  sledovany: false
+  vlastni_stranka: false
