@@ -1,0 +1,110 @@
+zdroj:
+  id: 2026-12-12_vrabel_kdyz-vam-u-baraku-bouchne-tovarna-12-12-2026
+  mluvci: vrabel
+  kanal: Ladislav Vrabel
+  titul: Když vám u baráku bouchne továrna na výbušniny...
+  datum: 2026-12-12
+  url: https://www.facebook.com/100087923704145/videos/1208099861573437
+  prepis: prepisy/done/2026-12-12_Ladislav-Vrabel_55K-views-538-reactions-Když-vám-u-baráku-bouchne-tov.txt
+  delka: "00:24:27"
+  rezim: vrabel
+  poznamka: "Ranní samostatný monolog (24 min) z horského domku na jihu Srbska, natočený po noční explozi zbrojovky v Baiči; mluví výhradně Vrabel (čte jen komentáře diváků). Přehled má 10 položek, výroků je 5 (z toho 2 opakování dřívějších výroků ze Zpráv téhož dne). Většina videa je osobní vyprávění o noci výbuchu a evakuaci (nezpracováno jako výrok, jen zmíněno v přehledu); obsah s názorem: doporučení být připraven, verze o sabotáži tajných služeb (Sarov, Vrběkice, tip na MI6 a CIA ve spolupráci s Ukrajinou), USA jako rozněcovatel válek, „globalisté“ rozehrávající války přes Ukrajince. Predikce: žádná explicitní (tipy na pachatele jsou hodnocení, ne předpověď). Stochastický teror: nezapsán žádný – označení „globalisté“ a Američané jako rozněcovatelé válek je obvinění bez dehumanizace a výzvy k trestu, Trump „ani nos mezi očima“ je prostá nedůvěra. Vrabelovy starší predikce tu nevyhodnocuje. Nejistá místa přepisu: „Baič/barič“ (Baič), „areál A/B“, „ochuzený oran“ (ochuzený uran), „Zoro“ a „Eva Baupacová“ (diváci), „M6“ (MI6). Citace ověřeny v přepisu."
+  prehled:
+  - tema: Výbuch zbrojovky v Baiči, noční zážitek
+    text: líčí, že ho ve 3:30 probudila rána, viděl záblesk a pohybující se zem a domy, a že výbuch popisuje, aby lidé věděli, jaké to je.
+  - tema: Evakuace a odjezd do domku v horách
+    text: popisuje chaotický odjezd s manželkou a kočkou (bez telefonu, s maskami nenalezenými), a že se ukázalo, že se evakuuje, takže odjeli správně.
+  - tema: Následky výbuchu
+    text: zmiňuje 700 hospitalizovaných, několik mrtvých, vyražená okna a obavu z výbuchu areálu B.
+  - tema: Připravenost na evakuaci a nebezpečí z výbuchu
+    text: radí mít auto s palivem, batoh u dveří a počítat s toxickými látkami, případně radioaktivitou v souvislosti s „nuclear sharing“.
+    vyrok: vrabel-2026-12-12-23
+  - tema: Příčina výbuchu — lidská chyba, nebo sabotáž
+    text: nevěří na lidskou chybu, srovnává to s explozí v Sarově a tipuje na MI6 a CIA ve spolupráci s Ukrajinou.
+    vyrok: vrabel-2026-12-12-24
+  - tema: Vrběkice jako práce tajných služeb
+    text: opakuje, že Vrběkice byly akcí britských a amerických služeb, která měla poštvat lidi proti Rusku a vést k vyhoštění diplomatů.
+    vyrok: vrabel-2026-12-12-25
+  - tema: Američané a Trump jako rozněcovatelé válek
+    text: tipuje, že USA chtějí války všude jinde než doma, a Trumpovi nevěří, protože s Íránem vyjednával a dvakrát ho napadl.
+    vyrok: vrabel-2026-12-12-26
+  - tema: Odplata za Ukrajinu, Ukrajinci jako prostředník globalistů
+    text: odplatu odmítá, tvrdí, že Ukrajinci jsou jen prostředník, přes který globalisté rozehrávají válku, a že se války vždy dlouho připravují.
+    vyrok: vrabel-2026-12-12-27
+  - tema: Srbsko jako neutrální země blízká Rusku
+    text: říká, že je Srbsko jediná skutečně neutrální země a Srby je téměř nemožné obrátit proti Rusku (opakuje).
+    vyrok: vrabel-2026-12-12-05
+  - tema: Závěr — poslouchat vnitřní hlas a být opatrný
+    text: je rád, že odjeli, a doporučuje opatrnost a odjet, pokud to jde.
+vyroky:
+- id: vrabel-2026-12-12-23
+  typ: postoj
+  temata:
+  - nato-zbrojeni-militarizace
+  podtema: Připravenost
+  nadpis: "Být připraven k evakuaci: plná nádrž, batoh u dveří, možná toxické nebo radioaktivní spady (Vrabel, 12. 12. 2026)"
+  text: |
+    Opakuje doporučení být připravený: mít auto s palivem, batoh u dveří se světly a bateriemi a místo, kam odjet. Ze své zkušenosti říká, že sám měl batohy prázdné a zapomněl telefon. Po výbuchu a požáru podle něj hrozí toxické látky, chemikálie, případně radioaktivita v souvislosti s evropským „nuclear sharing“.
+  citace:
+  - text: "vždycky je dobrý mít v nádrži nějaký pohoný, honící hmoty, abyste nezjistili, že vám bouchnu nějaká věc někde u baráku a nemáte kam ject."
+    cas: "16:47"
+  vazby:
+  - {na: vrabel-2026-12-12-03, typ: opakovani}
+- id: vrabel-2026-12-12-24
+  typ: tvrzeni
+  temata:
+  - valka-nato-rusko
+  - konspirace-deep-state-qanon
+  podtema: Výbuchy v Srbsku
+  nadpis: "Exploze v Srbsku nevypadá jako lidská chyba; po Sarovu jde podle Vrabela o sabotáž, tipuje MI6 a CIA ve spolupráci s Ukrajinou (Vrabel, 12. 12. 2026)"
+  text: |
+    Vrabel nevěří, že šlo o lidskou chybu, protože podle něj je sušení výbušnin bezpečný proces a před týdnem prý explodovala výrobna v Sarově, kde zemřelo šest inženýrů. Tvrdí, že to vypadá jako sabotáže „globalistů“, a po zdůraznění, že nemá žádné informace, kterými by to podložil, tipuje MI6 a CIA ve spolupráci s Ukrajinou, stejně jako u Nord Streamu. Vládě a BIS nevěří.
+  citace:
+  - text: "Samozřejmě nemám žádný informace, o který bych se mohl opřít."
+    cas: "19:02"
+  - text: "kdyby si měl typnout, tak bych si typnul na M6 a na CIA ve spolupráci s Ukrajinou, stejně jako Nord Stream"
+    cas: "21:32"
+  vazby:
+  - {na: vrabel-2026-12-12-01, typ: posun}
+- id: vrabel-2026-12-12-25
+  typ: tvrzeni
+  temata:
+  - valka-ukrajina-prubeh
+  - konspirace-deep-state-qanon
+  podtema: Vrběkice
+  nadpis: "Vrběkice jako práce britských a amerických tajných služeb — opakování (Vrabel, 12. 12. 2026)"
+  text: Vrabel opakuje, že Vrběkice byly akcí tajných služeb, která měla poštvat lidi proti Rusku a odůvodnit vyhoštění ruských diplomatů.
+  citace:
+  - text: "vrběkice byla práce tajných služeb, předpokládám, že britských a amerických"
+    cas: "18:45"
+  vazby:
+  - {na: vrabel-2026-12-12-02, typ: opakovani}
+- id: vrabel-2026-12-12-26
+  typ: postoj
+  temata:
+  - valka-nato-rusko
+  nadpis: "USA chtějí války všude jinde, aby udržely nadvládu; Trumpovi nevěří – vyjednával s Íránem a dvakrát ho napadl (Vrabel, 12. 12. 2026)"
+  text: |
+    Vrabel tipuje, že Američané se tváří, že chtějí mír, ale ve skutečnosti chtějí rozeštvávat války po světě, aby doma válka nebyla a udrželi si nadvládu. Jako příklad uvádí Donalda Trumpa, který podle něj dvakrát vyjednával s Íránem a mezitím ho dvakrát napadl, a proto mu nevěří.
+  citace:
+  - text: "Podívejte se na Donalda Trumpa, který vyjednával mír s Iránem dvakrát. Mezi tím je dvakrát napadnul."
+    cas: "19:36"
+  osoby:
+  - {osoba: donald-trump, vztah: negativni, kontext: 'Podle Vrabela vyjednával mír s Íránem a mezitím na něj dvakrát zaútočil, proto mu nevěří'}
+  vazby:
+  - {na: vrabel-2026-12-12-15, typ: souhlas}
+- id: vrabel-2026-12-12-27
+  typ: tvrzeni
+  temata:
+  - valka-ukrajina-prubeh
+  - konspirace-deep-state-qanon
+  nadpis: "Ukrajinci jsou jen prostředník, přes který „globalisti“ rozehrávají válku; velké války se vždy dlouho připravují (Vrabel, 12. 12. 2026)"
+  text: |
+    Na dotaz diváka, zda jde o odplatu za dodávky zbraní Ukrajině, Vrabel odpovídá, že ne, že jde spíš o rozehrávání války. Tvrdí, že Ukrajinci nejednají sami, ale jsou prostředník „globalistů“, kteří ovládají svět a vždy rozehrávali války. První i druhou světovou válku podle něj nevyvolaly jednotlivé incidenty (atentát v Sarajevu, přepadení vysílačky), ale válka se léta připravuje válečnou propagandou, likvidací protiválečné opozice, výrobou zbraní a přechodem ekonomiky na válečnou.
+  citace:
+  - text: "Pochopte to, že Ukrajinci jsou jenom prostředník, přes kterého se rozéhrává válka, kterou rozéhrávají ty globalisti"
+    cas: "20:33"
+  - text: "To se celý připravuje, to se celý organizuje, dělá se válečná propaganda, likviduje se protiválečná opozice"
+    cas: "21:09"
+  vazby:
+  - {na: vrabel-2026-12-12-01, typ: souhlas}
