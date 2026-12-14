@@ -3255,3 +3255,38 @@ osoby:
   popis: Lékař (podle Zítka), autor textu o parazitech ve vakcínách; jméno v přepisu nejisté.
   sledovany: false
   vlastni_stranka: false
+- slug: zuzana-caputova
+  jmeno: Zuzana Čaputová
+  popis: Bývalá slovenská prezidentka; Zítko její gesto u papeže označil za „vakcinační holokaust“.
+  sledovany: false
+  vlastni_stranka: false
+- slug: jiri-zajic
+  jmeno: Jirka Zajíc
+  popis: Zesnulý „spolubojovník“ Pavla Zítka (podle Zítka); jméno v přepisu neověřeno.
+  sledovany: false
+  vlastni_stranka: false
+- slug: david-hawkins
+  jmeno: David Hawkins
+  popis: Autor teorie o vibračních úrovních vědomí (poměr 1 až 750 000), na kterou se Zítko odvolává.
+  sledovany: false
+  vlastni_stranka: false
+- slug: robert-o-becker
+  jmeno: Robert O. Becker
+  popis: Americký lékař a badatel (kniha The Body Electric), podle čteného textu hlavní vědec programu regenerace.
+  sledovany: false
+  vlastni_stranka: false
+- slug: daniel-lipsic
+  jmeno: Daniel Lipšic
+  popis: Slovenský bývalý speciální prokurátor; Zítko ho spojuje s případem gen. Lučanského.
+  sledovany: false
+  vlastni_stranka: false
+- slug: juraj-cintula
+  jmeno: Juraj Cintula
+  popis: Střelec, který postřelil Roberta Fica; Zítko ho zmiňuje jako vězně ve stejné nemocnici.
+  sledovany: false
+  vlastni_stranka: false
+- slug: robert-smuk
+  jmeno: Robert Šmuk
+  popis: Aktivista, s nímž Zítko pořádal pochod ke slovenskému zastupitelství k uctění gen. Lučanského.
+  sledovany: false
+  vlastni_stranka: false

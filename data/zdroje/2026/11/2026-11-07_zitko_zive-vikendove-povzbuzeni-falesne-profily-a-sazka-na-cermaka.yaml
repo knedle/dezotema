@@ -101,6 +101,7 @@ vyroky:
     stav: ceka
     vyhodnoceni:
     - {datum: 2026-12-01, text: 'Kolem narozenin 25. 11. se JFK Jr. neobjevil; 1. 12. Zítko odhalení dál čeká „co nevidět“ — viz [úterní vysílání](/zdroje/2026-12.md#2026-12-01_zitko_uterni-vakcina-informaci-1-12-2026-19-52).', stav: ceka}
+    - {datum: 2026-12-06, text: '6. 12. Zítko opakuje, že JFK Jr. je naživu, byl na procházce s Trumpem a „co nevidět“ ho uvidíme; dosud se veřejně neukázal — viz [Nedělní adventní zprávy](/zdroje/2026-12.md#2026-12-06_zitko_nedelni-adventni-zpravy-6-12-2026-11-11).', stav: ceka}
 - id: zitko-2026-11-07-06
   typ: stoch-teror
   temata:

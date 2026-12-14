@@ -85,6 +85,7 @@ vyroky:
     - datum: 2026-12-04
       text: 'k 4. 12. večer (zitko-2026-12-04-41) stanné právo ani čistka nenastaly; Zítko jen spekuluje o „taškařici“ s aktivací stanného práva a tvrdí, že „jsme ve finální fázi“'
       stav: ceka
+    - {datum: 2026-12-06, text: '6. 12. odkazuje na kolony vojenských vozidel v Chicagu, Baltimore a Bostonu jako dílčí potvrzení a čte o 10denním blackoutu, ten ani sirény však dosud nenastaly; okno do 18. 12. potvrzuje — viz [Nedělní adventní zprávy](/zdroje/2026-12.md#2026-12-06_zitko_nedelni-adventni-zpravy-6-12-2026-11-11).', stav: ceka}
 - id: zitko-2026-12-02-04
   typ: tvrzeni
   temata:
