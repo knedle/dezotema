@@ -80,6 +80,7 @@ vyroky:
     - {datum: 2026-11-24, text: 'Propuštění 25. 11. se nenaplnilo — podle Zítka večer téhož dne (zdroj [24. 11., 19:07](/zdroje/2026-11.md#2026-11-24_zitko_vecerni-vysilani-odvolani-prokuratora-fuellmich-24-11-2026-19-07)) podal prokurátor odvolání a rozhodne vyšší soud; nyní slibuje propuštění do Vánoc. Lhůta 1–2 týdnů dosud běží.', stav: ceka}
     - {datum: 2026-11-28, text: 'Ani propuštění na Díkůvzdání se nenaplnilo — Zítko 28. 11. říká, že naděje „zhasla“ (odvolání prokurátora), a nově slibuje propuštění „v horizontu týdne“ ([Sobotní ozvěny 28. 11.](/zdroje/2026-11.md#2026-11-28_zitko_sobotni-ozveny-28-11-2026-20-21)). Lhůta do cca 8. 12. běží.', stav: ceka}
     - {datum: 2026-12-04, text: 'Ani k 4. 12. není Fuellmich propuštěn — Zítko v [Pátečním poselství](/zdroje/2026-12.md#2026-12-04_zitko_patecni-poselstvi-4-12-2026-11-11) opakuje, že jeho propuštění 24. 11. zablokoval odvoláním prokurátor, a vyzývá k psaní dopisů do vězení. Lhůta do cca 8. 12. běží.', stav: ceka}
+    - {datum: 2026-12-05, text: 'K 5. 12. stále nepropuštěn – Zítko v [Mikulášské nadílce](/zdroje/2026-12.md#2026-12-05_zitko_mikulasska-nadilka-5-12-2026-11-11) tvrdí, že soud v úterý rozhodl o propuštění po 2/3 trestu, ale prokurátor „Filip John“ to obstruuje; ve 14:00 se koná protest u věznice Lingen. Lhůta do cca 8. 12. běží.', stav: ceka}
 - id: zitko-2026-11-24-04
   typ: stoch-teror
   temata:

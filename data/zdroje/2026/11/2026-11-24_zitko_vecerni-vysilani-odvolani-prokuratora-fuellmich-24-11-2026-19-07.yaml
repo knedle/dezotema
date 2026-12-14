@@ -59,6 +59,8 @@ vyroky:
     horizont: do Vánoc 2026
     horizont_do: 2026-12-25
     stav: ceka
+    vyhodnoceni:
+    - {datum: 2026-12-05, text: 'K 5. 12. Fuellmich stále ve vězení – Zítko v [Mikulášské nadílce](/zdroje/2026-12.md#2026-12-05_zitko_mikulasska-nadilka-5-12-2026-11-11) zve na protest u věznice Lingen (5. 12., 14:00) a „drží palce“; propuštění do Vánoc se zatím nenaplnilo ani nevyvrátilo.', stav: ceka}
 - id: zitko-2026-11-24-07
   typ: predikce
   temata:

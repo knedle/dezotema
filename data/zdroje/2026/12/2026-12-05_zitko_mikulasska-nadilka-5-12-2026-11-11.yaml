@@ -1,0 +1,447 @@
+zdroj:
+  id: 2026-12-05_zitko_mikulasska-nadilka-5-12-2026-11-11
+  mluvci: zitko
+  kanal: Československo TV2 (jana peterkova official 3)
+  titul: "Mikulášská nadílka 11:11 — falešné profily, ivermektin a rakovina, chemtrails, Ukrajina, Sheep/Nucleus, Fuellmich u věznice Lingen"
+  datum: 2026-12-05
+  cas: "11:11"
+  url: https://m.facebook.com/watch/?v=4545927432334234&_rdr
+  prepis: prepisy/done/2026-12-06_Československo-TV2_58K-views-40-reactions-jana-peterkova-official-3-v.txt
+  delka: "01:22:14"
+  rezim: standard
+  poznamka: Vysílání sobota 5. 12. 2026 v 11:11 (ověřeno z úvodu „svátek Jitky, 5. prosince v předvečer Mikuláše“; datum 6. 12. v názvu
+    souboru = datum stažení). Zítko sám, vložené dvě písničky a krátká ukázka cizího videa odpůrců očkování (~57:40–58:10, nezpracována).
+    Zpracováno všech 16 témat podkladů (okrajové téma policie/soudů a osobní odvahy zapsáno jako krátký postoj, zbrojní iniciativa
+    jako samostatný postoj). Nezpracovány – organizační pasáže (Mikulášská koleda v Holýšově, pravopisné spekulace o falešném profilu),
+    reklama Bewit (od ~1:11:00 včetně Carbon Elixiru C60). Zapsán stoch. teror jako hraniční (ODS/„Brňáci“/brněnské soudy a policie/Blažek
+    před vojenským tribunálem, trest smrti pro „satanisty“ a prokurátor „Filip John“ s podepsanými, kteří si „vykoledujou větší trest“;
+    rozhodnutí uživatele). Jako stoch. teror NEzapsáno (rozhodnutí uživatele) – očkovaní jako „zombíci“, „ovce“ a „kokoti“ (urážka skupiny
+    bez výzvy k násilí). Další nezapsané prosté urážky – „zloději z Jablonce“, „hejtři, fízlové a agenti“, „prestituti“, „těch debilů je moc“,
+    „Hanáková … nový hejtr“, „falešný menší exot“; popis scénky moderátorů („mrdat fízla, mrdat soudce“) je převyprávění, ne výzva;
+    obvinění Matoviče, Hegera, Kolíkové, Mikulce a Naďa z účasti na vraždě gen. Lučanského a „zločin velezrady a vlastizrady“ bez výzvy
+    k trestu nejsou teror (zapsáno jen v tvrzeních). Citace a časy ověřeny v přepisu.
+vyroky:
+- id: zitko-2026-12-05-01
+  typ: tvrzeni
+  temata:
+  - kauzy
+  - politicky-system
+  nadpis: Vražda gen. Lučanského „zametena jako sebevražda“, v tom prý „jeli“ Matovič, Heger, Kolíková, Mikulec a Naď (Zítko, 5. 12. 2026)
+  text: |-
+    Zítko tvrdí, že vražda generála Lučanského ve věznici v Prešově (6.–9. 12. 2020) zůstala neobjasněna a byla „zametena
+    pod koberec jako sebevražda“, přičemž se podle něj „čím dál víc ukazuje“, že v tom „jeli“ Matovič, Heger, ministryně
+    spravedlnosti Kolíková, ministr vnitra Mikulec a Naď. Nově uvádí podrobnosti: dobitý generál s „visícím okem“ byl převezen do
+    vojenské nemocnice v Ružomberku (asi 165 km), prošel 11,5hodinovou operací, dva telefony nahrávající zákrok zmizely a ředitel
+    nemocnice Lengvarský byl „za odměnu“ ministrem zdravotnictví. Slovensko označuje za „akciovou společnost“ s 5,5 mil. „akcionáři“
+    a tvrdí, že „redukce obyvatelstva je viditelná“ a očkovaní „kapou jako mouchy“.
+  citace:
+  - text: vraždu generála Lučanského, která zatím zůstala neobjasněna a zametena pod koberec jako samovražda
+    cas: "01:22"
+  - text: redukce obyvatelstva je viditelná a vidíte, jak zaočkovaný, zabodaný kapu jako muchy
+    cas: "03:01"
+  osoby:
+  - {osoba: general-lucansky, vztah: neutralni, kontext: 'Oběť údajné vraždy ve věznici v Prešově, případ prý zametený jako sebevražda'}
+  - {osoba: igor-matovic, vztah: negativni, kontext: 'Podle Zítka „jel“ ve vraždě gen. Lučanského'}
+  - {osoba: eduard-heger, vztah: negativni, kontext: 'Podle Zítka zapojen do vraždy gen. Lučanského'}
+  - {osoba: maria-kolikova, vztah: negativni, kontext: 'Jako ministryně spravedlnosti prý zapojena do zametení vraždy'}
+  - {osoba: roman-mikulec, vztah: negativni, kontext: 'Jako ministr vnitra prý zapojen do transportu a zametení vraždy'}
+  - {osoba: jaroslav-nad, vztah: negativni, kontext: 'Podle Zítka mezi těmi, kdo v tom „jeli“'}
+  - {osoba: vladimir-lengvarsky, vztah: negativni, kontext: 'Ředitel nemocnice v Ružomberku, prý „za odměnu“ ministrem zdravotnictví'}
+  vazby:
+  - {na: zitko-2026-11-28-06, typ: posun}
+  - {na: zitko-2026-11-29-21, typ: posun}
+- id: zitko-2026-12-05-02
+  typ: tvrzeni
+  temata:
+  - konspirace-ceskoslovensko
+  - media-propaganda
+  nadpis: Falešné profily s ukradenou identitou, shadow ban Facebooku a „zloději z Jablonce“ s deklarací a podpisovými archy (Zítko, 5. 12. 2026)
+  text: |-
+    Zítko opakuje, že jeho profily i profily Československo TV a ČsTV2 jsou kopírovány „fízly, hejtry a agenty“ (údajně je sdílejí
+    i novináři) a že Facebook mu omezuje dosah a skrývá originály ve vyhledávání. Uvádí počty sledujících originálů a kopií a oznamuje,
+    že nový profil (447 sledujících) za cca 60 dnů od založení získá právo vysílat živě; do té doby vysílá duplicitně na hostujícím
+    profilu. Tvrdí, že „manželé z Jablonce“ vysílají na „Československo TV 17“ a neposílají zpět deklaraci lidu Československa z 27. 5. 2023,
+    podpisové archy ani peníze od diváků; deklarace má sloužit v jednání s vítěznými mocnostmi. Instituce v „korporaci Česko“ jsou podle
+    něj firmy s IČO, takže se zákony nedodržují. Facebook mu prý znovu omezil dosah za příspěvek s porovnáním „originálu a falešného Bidena“.
+  citace:
+  - text: falešných profilů s ukradenou identitou, což je trestný čin, ale, jak už víte, v korporaci Česko, Čechaj, Čechia se zákony ani ústava, ani listina základních práv a svobod nedodržuje
+    cas: "15:46"
+  - text: zloději deklarace lidu Československa, kterou už by pomalu mohli vrátit
+    cas: "21:06"
+  osoby:
+  - {osoba: konstantin-stanko, vztah: negativni, kontext: 'Označen za správce falešného profilu „Pavel Řídko, prezident“ a „hejtra“'}
+  - {osoba: tomas-cermak, vztah: pozitivni, kontext: 'Peníze posílané „originálu Tomáši Čermákovi“, falešný profil prý dělal pravopisné chyby, které by on nenapsal'}
+  - {osoba: jana-peterkova, vztah: pozitivni, kontext: 'Vysílá na jejím hostujícím profilu'}
+  vazby:
+  - {na: zitko-2026-11-22-01, typ: opakovani}
+  - {na: zitko-2026-11-08-04, typ: posun}
+- id: zitko-2026-12-05-03
+  typ: tvrzeni
+  temata:
+  - covid-vakciny
+  nadpis: Ivermektin a mebendazol proti rakovině (studie Anticancer Research, 84,4 %); chemoterapie „zabíjí“ a ivermektin „před vámi schovávají“ (Zítko, 5. 12. 2026)
+  text: |-
+    Zítko cituje příspěvek o studii v časopise Anticancer Research, podle níž 84,4 % pacientů užívajících ivermektin a mebendazol
+    šest měsíců hlásilo vymizení, regresi nebo stabilizaci nádoru, a tvrdí, že rakovinu způsobují paraziti a houby. Doporučuje dietu bez cukru
+    a masa, hladovění a změnu prostředí z kyselého na zásadité. Opakuje, že 97 % lidí zemře na následky chemoterapie, ne rakoviny, a že léčba
+    stojí přes 100 000 dolarů proti několika stovkám dolarů za ivermektin, jehož předávkování je podle něj nemožné (zpráva Fox News „zvláštní“,
+    „museli byste spotřebovat plný trakař“). Facebook podle něj takové zmínky posuzuje jako propagaci drog.
+  citace:
+  - text: rakovinu spôsobují parazity, huby a dalšie nežiaducie věci
+    cas: "27:18"
+  - text: 97% lidí zemře na následky chemoterapie, nikoliv na následky rakoviny
+    cas: "28:18"
+  vazby:
+  - {na: zitko-2026-11-28-23, typ: opakovani}
+  - {na: zitko-2026-11-26-25, typ: posun}
+- id: zitko-2026-12-05-04
+  typ: tvrzeni
+  temata:
+  - covid-vakciny
+  - konspirace
+  nadpis: Chemtrails a elektromagnetická otrava; příznaky podobné chřipce jako „detoxikační reakce“ (Zítko, 5. 12. 2026)
+  text: |-
+    Zítko s odkazem na R. F. Kennedyho Jr. („nejste nemocní, jste otrávení“) tvrdí, že nás „práškují z letadel“ hliníkem,
+    stronciem a baryem ve stonásobném překročení hygienických norem a že lidi lze trávit i elektromagneticky vysokými gigahertzi.
+    Výsledné příznaky podobné chřipce jsou podle něj detoxikační reakce, ne virus. Pozdější pasáž přidává fluor, léky, očkování,
+    glyfosát, kosmetiku a „odtrávené“ jídlo; hliník a „vápnění šišinky“ prý vedou k „totálnímu odpojení některých jedinců“.
+  citace:
+  - text: nepráškujou nás náhodou z letadel nějakýma sračkama, jako je hliník, strontium, barium
+    cas: "30:47"
+  osoby:
+  - {osoba: robert-f-kennedy-jr, vztah: pozitivni, kontext: 'Cituje jeho „nejste nemocní, jste otrávení“'}
+  vazby:
+  - {na: vrabel-2026-11-18-03, typ: souhlas}
+  - {na: zitko-2026-12-01-06, typ: opakovani}
+- id: zitko-2026-12-05-05
+  typ: tvrzeni
+  temata:
+  - covid-vakciny
+  nadpis: Virus SARS-CoV-2 „neexistuje“ (soud v Ústí nad Labem); covid jako nemoc z ozáření a „business model“ (Zítko, 5. 12. 2026)
+  text: |-
+    Zítko opakuje, že SARS-CoV-2 nebyl nikdy izolován, a odvolává se na údajný závěr krajského soudu v Ústí nad Labem, že státní zástupce
+    Werner v Chomutově důkaz izolace nepředložil, „tudíž virus neexistuje“. COVID-19 podle něj „má všechny parametry nemoci z ozáření“
+    a funguje jako business model, který prý popsal R. F. Kennedy Jr.: vakcíny stály 60 miliard dolarů a léčení jejich vedlejších účinků
+    500 miliard. Long covid označuje za vedlejší účinky vakcín.
+  citace:
+  - text: tudíž virus neexistuje. To byl závěr krajského soudu v Ústí nad Labem
+    cas: "32:30"
+  - text: nejdřív si toho svého pacienta vyrobí a potom ho léčí až do smrti
+    cas: "32:49"
+  osoby:
+  - {osoba: david-werner, vztah: negativni, kontext: 'Prý nepředložil soudu důkaz izolace viru'}
+  - {osoba: robert-f-kennedy-jr, vztah: pozitivni, kontext: 'Podle Zítka popsal covidový „business model“ (60 mld. vs. 500 mld. USD)'}
+  vazby:
+  - {na: zitko-2026-11-30-10, typ: opakovani}
+  - {na: zitko-2026-11-27-19, typ: opakovani}
+  - {na: zitko-2026-12-01-06, typ: opakovani}
+- id: zitko-2026-12-05-06
+  typ: postoj
+  temata:
+  - konspirace-ceskoslovensko
+  - politicky-system
+  nadpis: Obnova Československa v souladu s „vyhlášením Moskvy“ — návrat před rok 1990; probuzení způsobila „genocida vakcínami“ (Zítko, 5. 12. 2026)
+  text: |-
+    Zítko ve sdíleném příspěvku („Trump ví, jak NATO, my víme, jak nebýt v NATO“) tvrdí, že obnova Československa je cestou v souladu
+    s vyhlášením Moskvy o návratu před rok 1997 a sám dodává návrat do roku 1990, kdy začaly protiústavní kroky a „brutální korupce“.
+    Podle něj se z „korporace Česko“ každý rok vykrádá bilion korun, politici byli „kooptováni“ a levice i pravice vznikly v Prognostickém
+    ústavu jako „líheň kádrů“, jejichž cílem bylo rozkrást a „finálně vyhladit původní československé obyvatelstvo“. Probuzení
+    prý způsobila až „genocida“ vakcínami („československé Great Awakening“) a povinné vakcíny neprošly díky protestům. Deklarace a podpisové
+    archy mají vstoupit do jednání s vítěznými mocnostmi (Rusko, USA, Čína) a vyzývá k nápadům, kdo má být vyjednavačem za československou stranu.
+  citace:
+  - text: Obnova a zpět vzití Československa je jasnou cestou v souvladu s vyhlášením Moskvy
+    cas: "34:32"
+  - text: probuzení způsobila až genocida původního československého obyvatelstva, páchaná vakcínami, některými šaržemi injekcí COVID-19
+    cas: "36:23"
+  osoby:
+  - {osoba: donald-trump, vztah: pozitivni, kontext: 'Jedna z vítězných mocností v jednání o mírových smlouvách'}
+  vazby:
+  - {na: zitko-2026-12-02-07, typ: posun}
+  - {na: zitko-2026-11-30-02, typ: opakovani}
+- id: zitko-2026-12-05-07
+  typ: tvrzeni
+  temata:
+  - valka-ukrajina-prubeh
+  - konspirace-deep-state-qanon
+  nadpis: Trump prý potvrdil, že deep state zorganizoval válku na Ukrajině — „z 90 % Amerika“, příčinou Majdan 2014 (Zítko, 5. 12. 2026)
+  text: |-
+    Zítko tvrdí, že Trump prohlásil, že deep state záměrně zorganizoval válku na Ukrajině a že detaily zveřejní po jejím skončení, a že
+    „pravda vyjde najevo, jakmile zabíjení přestane“. Válka je podle sdíleného textu z 90 % americká a z 10 % ruská; příčinou je Majdan 2014,
+    zabíjení Rusů na Donbasu, Victoria Nulandová, USAID a NGO, zbraně z USA u teroristů na Blízkém východě, porušování Minských dohod a tlak
+    na vstup do NATO. Odkazuje na slovenský soud (kauza Harabín, 13. 1.), podle něhož Rusko není agresor, a tvrzení „válku začal Putin“
+    označuje za „prestituci“. Uvádí, že měsíčně umírá 25–32 tisíc vojáků, Rusko postupuje „s chirurgickou přesností“ a Putin varoval, že
+    při otevřené účasti států EU nebo Británie „už nebude s kým jednat“. Deep Statu podle něj docházejí peníze a očekává, že „bude
+    to biblické“.
+  citace:
+  - text: Trump říká, že pravda výjde najevo, jakmile zabíjení přestane
+    cas: "45:06"
+  - text: Putin varoval, že pokud se tohle stane, tak velmi dobře se může přihodit situace, že potom v rámci ukončení těchto zabíjecích aktivit, takže už nebude s kým jednat
+    cas: "40:47"
+  osoby:
+  - {osoba: donald-trump, vztah: pozitivni, kontext: 'Prý potvrdil, že deep state zorganizoval válku, a chce ji ukončit'}
+  - {osoba: vladimir-putin, vztah: pozitivni, kontext: 'Jeho varování před otevřenou účastí Evropy; postup Ruska „s chirurgickou přesností“'}
+  - {osoba: volodymyr-zelenskyj, vztah: neutralni, kontext: 'Odmítá novinářské rámování, že válku začal Putin, v souvislosti s dotazem, zda má Zelenskyj odejít'}
+  - {osoba: victoria-nulandova, vztah: negativni, kontext: '„Viktorie Newland“ označena za válečnou štváčku Deep Statu instalovanou USA po Majdanu'}
+  - {osoba: stefan-harabin, vztah: pozitivni, kontext: 'Odkaz na slovenský soud v kauze Harabín: Rusko není agresor'}
+  vazby:
+  - {na: zitko-2026-12-02-09, typ: souhlas}
+  - {na: zitko-2026-11-22-09, typ: souhlas}
+  - {na: zitko-2026-11-28-09, typ: opakovani}
+  - {na: vrabel-2026-11-30-15, typ: souhlas}
+  - {na: rajchl-2026-11-15-08, typ: souhlas}
+  - {na: cernohorsky-2026-11-09-06, typ: souhlas}
+- id: zitko-2026-12-05-08
+  typ: postoj
+  temata:
+  - nato-zbrojeni-militarizace
+  - valka-ukrajina-prubeh
+  nadpis: Zasílání zbraní a munice na Ukrajinu (Vraník, muniční iniciativa) jako „prokázaný zločin velezrady a vlastizrady“ (Zítko, 5. 12. 2026)
+  text: |-
+    Zítko označuje zasílání zbraní, munice a dronů přes „Vraníka alias Bílého koníka“ a muniční iniciativu za „naprosto jednoznačně
+    prokázaný zločin velezrady a vlastizrady“ a tvrdí, že Rusko by na své západní hranici nechtělo „chci války“, ale „chcimíry“, kteří
+    budou garantem toho, že se zbraně dodávat nebudou. Korporace Slovensko a Česko podle něj nejsou schopny spolupráce na mírové bázi.
+  citace:
+  - text: nejenom historicky, že to byl naprosto jednoznačně prokázaný zločin velezrady a vlastizrady
+    cas: "42:36"
+- id: zitko-2026-12-05-09
+  typ: tvrzeni
+  temata:
+  - kauzy
+  - politicky-system
+  nadpis: Sheep a Nucleus marketplace — „přes 100 miliard“ v bitcoinech, soudy a policie v Brně vracejí Jiříkovskému techniku (Zítko, 5. 12. 2026)
+  text: |-
+    Zítko tvrdí, že „hoši z ODS a Brňáci“ ukradli víc než 100 miliard korun, nikoli 3 nebo 12,5 miliardy; Nucleus market činil 12,5 mld.
+    a zbytek přes 90 mld. byl na Sheep marketplace. Podle něj Nejvyšší soud, krajský soud a policie v Brně rozhodly, že Jiříkovský dostane
+    jako „vánoční dárek“ zpět techniku a přístup na peněženky, a Jiříkovský tvrdí, že by „kdyby promluvil, potopil celou ODS“. Blažek prý
+    „stáhl krovky“ rok a půl po odhalení a bitcoiny podle něj pocházely z obchodu s drogami, hlavního zdroje financování CIA.
+  citace:
+  - text: bylo to víc jak 100 miliard
+    cas: "46:52"
+  - text: kdybych promluvil, potopí to celou ODS
+    cas: "48:05"
+  osoby:
+  - {osoba: tomas-jirikovsky, vztah: rozporuplny, kontext: 'Cituje jeho tvrzení, že by promluvením potopil ODS; nabízí další miliardu za propuštění'}
+  - {osoba: pavel-blazek, vztah: negativni, kontext: 'Prý „stáhl krovky a zmizel“ po odhalení kauzy'}
+  - {osoba: zdenka-pokorna, vztah: negativni, kontext: 'Označena za „prestitutku“, která neodhalila skutečnou sumu'}
+  vazby:
+  - {na: zitko-2026-12-01-12, typ: posun}
+  - {na: zitko-2026-11-29-10, typ: opakovani}
+- id: zitko-2026-12-05-10
+  typ: tvrzeni
+  temata:
+  - media-propaganda
+  - konspirace-deep-state-qanon
+  nadpis: Rozhovor „správce systému“ z roku 1968; 99,386 % lidí neuvěří kvůli brainwashingu a MK Ultra (Zítko, 5. 12. 2026)
+  text: |-
+    Zítko doporučuje přečíst údajný rozhovor se „správcem systému“ z roku 1968 (zveřejnila COVID logika) a tvrdí, že mu „99,386 % populace
+    stejně neuvěří“, protože desítky let fungují brainwashingové technologie, MK Ultra a manipulace médií. Rozhovor prý BBC zveřejnila před letem
+    na Měsíc, což označuje za další „fake news“.
+  citace:
+  - text: 99,386% populace stejně neuvěří, protože tady fungují stejně nebo podobně jako v Liští noře Fox News manipulace, fungují tady brainwashingy, fungují tady MK, Ultra a další technologie dlouhá desetiletí
+    cas: "49:38"
+  vazby:
+  - {na: zitko-2026-12-04-11, typ: opakovani}
+- id: zitko-2026-12-05-11
+  typ: tvrzeni
+  temata:
+  - konspirace-deep-state-qanon
+  - rodina-deti
+  nadpis: Satanisté, adrenochrom a 500 000 „ztracených“ dětí na Haiti; přírodní katastrofy jako „sběr dětí“ (Zítko, 5. 12. 2026)
+  text: |-
+    Zítko ve sdíleném příspěvku a vlastním komentáři tvrdí, že uctívači Lucifera pašují zbraně a drogy, zabíjejí politické oponenty
+    a unášejí děti z oblastí postižených katastrofami; zmiňuje půl milionu dětí, které se „ztratily na Haiti“. Přírodní katastrofy
+    i počasí jsou podle něj „kočírovány“ kvůli sběru sirotků jako hlavního produktu pro adrenochrom. Opakuje, že vojenské právo
+    je nadřazeno civilnímu a rozsudky korporátních soudů nad pedofily jsou skandální.
+  citace:
+  - text: půl milionu dětí se ztratilo na Haiti
+    cas: "51:01"
+  vazby:
+  - {na: zitko-2026-12-01-05, typ: posun}
+  - {na: zitko-2026-12-02-02, typ: opakovani}
+  - {na: zitko-2026-12-01-13, typ: opakovani}
+- id: zitko-2026-12-05-12
+  typ: tvrzeni
+  temata:
+  - konspirace-deep-state-qanon
+  nadpis: Q na fotce JFK z roku 1963 a Central Casting — 200 000 dvojníků včetně 900 hollywoodských herců; „fejkový Biden“ (Zítko, 5. 12. 2026)
+  text: |-
+    Zítko ukazuje fotografii Johna F. Kennedyho staršího z doby před atentátem 22. 11. 1963, na níž je podle něj „Q“, a říká, že jen
+    „kořenář a ostatní vymaštěnci“ tvrdí, že se nic neděje. Opakuje, že Central Casting znamená 200 tisíc nahrazených dvojníků včetně
+    900 hvězd z Hollywoodu, a že rozdíly mezi „originálem Bidena“ a „fejkovým, co hrál čtyři roky prezidenta“ nevidí jen „slepý nebo blbý“.
+  citace:
+  - text: central casting, to je záležitost 200 tisíc nahrazených dvojníků, který jsou v oběhu včetně 900 hvězd z Hollywoodu
+    cas: "53:47"
+  osoby:
+  - {osoba: john-f-kennedy-sr, vztah: neutralni, kontext: 'Fotografie s „Q“ z doby před atentátem 1963'}
+  - {osoba: joe-biden, vztah: negativni, kontext: 'Podle Zítka „fejkový“ Biden hrál čtyři roky prezidenta'}
+  vazby:
+  - {na: zitko-2026-12-02-04, typ: opakovani}
+  - {na: zitko-2026-12-04-06, typ: opakovani}
+- id: zitko-2026-12-05-13
+  typ: postoj
+  temata:
+  - covid-vakciny
+  nadpis: Debata s očkovanými „nemá žádnou cenu“ — mají poškozený mozek a nervový systém; „pouze vlky a starat se o svoje vibrace“ (Zítko, 5. 12. 2026)
+  text: |-
+    Zítko odpovídá na otázku, proč „to trvá tak dlouho“, že lidé zasažení očkováním mají poškozený mozek a centrální nervový systém, takže
+    diskuze s nimi je „ztráta času“ a nemá smysl „dávat dohromady ovce, pouze vlky“ a starat se o vlastní vibrace. Ti, kdo dostali
+    „slabší vakcínu“ a nejsou na hřbitově, mají podle něj změněný nervový systém a psychiku. Zdravý selský rozum zvítězil u části lidí
+    (ukázka odpůrců očkování, lékaři vydávající potvrzení bez očkování). Tvrdí také, že lidé v „kutlochu“ jsou otupeni fluorem, léky,
+    glyfosátem, kosmetikou a jídlem. Výrazy typu „zombíci“, „ovce“ a „kokoti“ jsou urážky skupiny a nejsou zapsány jako stoch. teror.
+  citace:
+  - text: tohle diskutování a debata vůbec nemá žádnou cenu
+    cas: "01:00:34"
+  - text: není už třeba dávat dohromady ovce, protože to je úkol nesplnitelný, ale pouze vlky a starat se o svoje vibrace
+    cas: "54:42"
+- id: zitko-2026-12-05-14
+  typ: tvrzeni
+  temata:
+  - covid-vakciny
+  nadpis: Parazité ve vakcínách (Hydra vulgaris, Trypanosoma, Polypodium), SV40 a nedeklarovaná DNA; „26 tisíc šarží“ a placebo pro politiky (Zítko, 5. 12. 2026)
+  text: |-
+    Zítko tvrdí, že vakcíny obsahují nejen tradiční parazity, ale i „smrtelné“ (Hydra vulgaris a Polypodium hydriforme v Moderně,
+    Trypanosoma cruzi a T. brucei v Pfizeru), Morgellony, SV40, formaldehyd, buňky potracených plodů a opičí buňky. Odkazuje na „doktora Martúčiho“
+    („zločin století“) a na Soňu Pekovou, která podle něj zjistila nedeklarovanou DNA pronikající do lidské DNA. Opakuje, že u nás byly čtyři
+    vakcíny a 26 tisíc šarží různé koncentrace a že politici dostávali placebo.
+  citace:
+  - text: bylo 26 tisíc šarží různé koncentrace a politici dostávali placebo
+    cas: "01:03:26"
+  - text: co zjistila Sonja Peková, nedeklarované DNA, která pronikala do vaší DNA a kterou nenapsali vůbec do příbalového letáku
+    cas: "01:02:57"
+  osoby:
+  - {osoba: pekova, vztah: pozitivni, kontext: 'Podle Zítka zjistila nedeklarovanou DNA ve vakcínách'}
+  - {osoba: doktor-martuci, vztah: pozitivni, kontext: 'Cituje jeho text o smrtelných parazitech ve vakcínách („zločin století“; jméno v přepisu nejisté)'}
+  vazby:
+  - {na: zitko-2026-11-26-05, typ: posun}
+  - {na: zitko-2026-11-09-01, typ: opakovani}
+  - {na: zitko-2026-12-02-12, typ: opakovani}
+- id: zitko-2026-12-05-15
+  typ: tvrzeni
+  temata:
+  - covid-vakciny
+  - konspirace-deep-state-qanon
+  podtema: Reiner Fuellmich
+  nadpis: Soud v úterý rozhodl o Fuellmichově propuštění, prokurátor „Filip John“ ho zdržuje; protest u věznice Lingen 5. 12. ve 14:00 (Zítko, 5. 12. 2026)
+  text: |-
+    Zítko tvrdí, že soud v úterý rozhodl o propuštění Reinera Fuellmicha po dvou třetinách trestu, ale v úterý večer do toho „hodil vidle“
+    prokurátor „Filip John“, který propuštění obstruuje, protože Fuellmich byl „právník číslo jedna proti covidové mafii“ a jeho
+    propuštění by bylo součástí „plánu likvidace Deep Stateu“ prokázáním zločinů proti lidskosti a vakcín jako biologické zbraně hromadného
+    ničení. Zve na akci podporovatelů u věznice v Lingenu ve 14:00 (přenosy Dr. Reiner Fuellmich Community, Axiom Resist, Bottle TV),
+    děkuje za dopisy a pohlednice z Československa a postup označuje za „justiční zlovůli“.
+  citace:
+  - text: už soudce rozhodl o propuštění Rainera Filmycha na dvě třetiny na svobodu
+    cas: "01:07:25"
+  - text: to, co se odehrává, je pouze justiční zlovůle
+    cas: "01:09:23"
+  osoby:
+  - {osoba: reiner-fuellmich, vztah: pozitivni, kontext: '„Právník číslo jedna proti covidové mafii“, zve na protest u věznice Lingen'}
+  - {osoba: filip-johan, vztah: negativni, kontext: 'Prokurátor („Filip John“), který podle Zítka obstruuje propuštění'}
+  vazby:
+  - {na: zitko-2026-11-24-05, typ: posun}
+  - {na: zitko-2026-11-28-15, typ: posun}
+  - {na: zitko-2026-12-04-04, typ: posun}
+- id: zitko-2026-12-05-16
+  typ: tvrzeni
+  temata:
+  - covid-vakciny
+  - kauzy
+  nadpis: Nákup 18 milionů dávek vakcín za 8 miliard Kč „do kanálu“; zatajené smlouvy von der Leyenové s Pfizerem (Zítko, 5. 12. 2026)
+  text: |-
+    Zítko s odkazem na deník Epoch a ministerstvo zdravotnictví tvrdí, že z nakoupených 18 milionů dávek byly vyhozeny dávky v hodnotě
+    8 miliard korun, a označuje to za tunelování rozpočtu „korporace“ a okrádání obyvatel (srovnává s Tamiflu při prasečí chřipce).
+    Zmiňuje začerněné smlouvy Ursuly von der Leyenové s Albertem Bourlou z Pfizeru.
+  citace:
+  - text: ale projebali na tom 8 miliard korun
+    cas: "01:10:23"
+  osoby:
+  - {osoba: ursula-von-der-leyen, vztah: negativni, kontext: 'Začerněné smlouvy s Pfizerem'}
+  - {osoba: albert-bourla, vztah: negativni, kontext: 'Smlouvy s Pfizerem utajené'}
+- id: zitko-2026-12-05-17
+  typ: postoj
+  temata:
+  - politicky-system
+  nadpis: Policie, soudy a ministerstva jako „firmy s IČO“; „nenechat si to líbit za žádnou cenu“ (Zítko, 5. 12. 2026)
+  text: |-
+    Zítko opakuje, že policie, ministerstva i soudy všech stupňů jsou jen firmy s IČO, které vydávají firemní rozhodnutí proti nepohodlným
+    lidem. Ke komunikaci na obvodním soudu pro Prahu 2 (sdílel ji Petr Varhaník) a ke klipu řidiče autobusu ze Šumperka říká, že proti
+    nepravosti úředníka, policisty či soudce je třeba osobní odvahy a „nenechat si to líbit za žádnou cenu“.
+  citace:
+  - text: je otázka nenechat si to líbit za žádnou cenu
+    cas: "19:14"
+  osoby:
+  - {osoba: petr-varhanik, vztah: neutralni, kontext: 'Sdílel komunikaci na obvodním soudu pro Prahu 2'}
+- id: zitko-2026-12-05-18
+  typ: predikce
+  temata:
+  - konspirace-ceskoslovensko
+  - valka-ukrajina-prubeh
+  nadpis: Zítko — Čechoslováci „velmi favorizovaní“ v mírových jednáních jako „chcimírové“ (5. 12. 2026)
+  text: Zítko odkazuje na svou dřívější předpověď, že v mírových jednáních budou velmi favorizovaní Čechoslováci jako „chcimírové“ oproti
+    „chci válkám“, protože Rusko nechce mít na západní hranici „chci války“; očekává celosvětový zájem o spolupráci na mírové bázi.
+  citace:
+  - text: velmi favorizovaní v rámci mírových jednání budou Čechoslováci jako historický nárok švejků a chcímírů
+    cas: "41:37"
+  vazby:
+  - {na: zitko-2026-11-18-05, typ: opakovani}
+  - {na: zitko-2026-11-22-56, typ: opakovani}
+  predikce:
+    horizont: neurčeno (v rámci mírových jednání)
+    stav: ceka
+- id: zitko-2026-12-05-19
+  typ: stoch-teror
+  temata:
+  - kauzy
+  - politicky-system
+  podtema: Guantánamo a tribunály
+  nadpis: ODS, „Brňáci“, brněnské soudy a policie a Blažek — „musí stanout před Spravedlivým Vojenským Tribunálem“ (Zítko, 5. 12. 2026)
+  text: Po výkladu o kauze Sheep/Nucleus marketplace Zítko říká, že „všichni zúčastnění“ (ODS, „Brňáci“, Nejvyšší soud, krajský soud a policie v Brně,
+    zmíněn Blažek) musí stanout před vojenským tribunálem. Terč je vymezen skupinově a trest není konkretizován, proto hraniční.
+  citace:
+  - text: všichni zúčastnění musí stanout před Spravedlivým Vojenským Tribunálem, takže hra na spravedlnost nefunguje ani tady v těchto bitcoinech a v týhle mega zlodějně brňáků
+    cas: "48:36"
+  teror:
+    terc: ODS, „Brňáci“, brněnské soudy a policie, Pavel Blažek
+    hranicni: true
+  osoby:
+  - {osoba: pavel-blazek, vztah: negativni, kontext: 'Zahrnut mezi „všechny zúčastněné“, kteří mají stanout před tribunálem'}
+  vazby:
+  - {na: zitko-2026-12-05-09, typ: souhlas}
+- id: zitko-2026-12-05-20
+  typ: stoch-teror
+  temata:
+  - konspirace-deep-state-qanon
+  - rodina-deti
+  nadpis: Trest smrti pro „satanisty“ — uctívače Lucifera, kteří vyrábějí adrenochrom (Zítko, 5. 12. 2026)
+  text: Zítko ve sdíleném příspěvku a vlastní vsuvce říká, že kdo uctívá Lucifera, týrá děti a vyrábí adrenochrom, je vinen zločinem proti lidskosti
+    a „stihne ho trest smrti“, který platí v rámci vojenského práva, i když ho civilní právo zrušilo, a obrací se na „chlapce“ z korporátních soudů,
+    kteří pedofily „pardonovali“. Terč je obecná skupina, částečně čtený příspěvek, proto hraniční.
+  citace:
+  - text: je vinný se zločinou proti lidskosti a stihne ho trest smrti
+    cas: "52:07"
+  - text: tohleto je na trest smrti
+    cas: "52:45"
+  teror:
+    terc: „Satanisté“ — uctívači Lucifera a soudci rozhodující o pedofilech
+    hranicni: true
+  vazby:
+  - {na: zitko-2026-11-25-08, typ: opakovani}
+  - {na: zitko-2026-12-05-11, typ: souhlas}
+- id: zitko-2026-12-05-21
+  typ: stoch-teror
+  temata:
+  - covid-vakciny
+  - konspirace-deep-state-qanon
+  podtema: Reiner Fuellmich
+  nadpis: Prokurátor „Filip John“ a všichni, kdo se pod to podepisují, „si vykoledujou větší trest“ (Zítko, 5. 12. 2026)
+  text: Při komentáři k odkladu Fuellmichova propuštění Zítko říká, že všichni, kdo se pod „justiční zlovůli“ podepisují, si „vykoledují“ o to větší trest;
+    výrok míří na prokurátora „Filipa Johna“ a další zúčastněné bez konkrétní výzvy. Hraniční.
+  citace:
+  - text: všichni, kdo se pod tohle podepisují, jenom si vykoledujou to, že dostanou o to větší trest
+    cas: "01:09:36"
+  teror:
+    terc: Prokurátor „Filip John“ (Filip Johan) a všichni, kdo se pod rozhodnutí podepisují
+    hranicni: true
+  osoby:
+  - {osoba: filip-johan, vztah: negativni, kontext: 'Prokurátor, kterému Zítko předvídá „větší trest“'}
+  vazby:
+  - {na: zitko-2026-12-05-15, typ: souhlas}

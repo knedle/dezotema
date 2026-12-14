@@ -981,6 +981,8 @@ osoby:
   vlastni_stranka: false
 - slug: victoria-nulandova
   jmeno: Victoria Nulandová
+  aliasy:
+  - Newland
   sledovany: false
   vlastni_stranka: false
 - slug: timur-mindic
@@ -2009,6 +2011,8 @@ osoby:
   vlastni_stranka: false
 - slug: reiner-fuellmich
   jmeno: Reiner Fuellmich
+  aliasy:
+  - Filmych
   sledovany: false
   vlastni_stranka: false
 - slug: lukas-hassig
@@ -3174,6 +3178,7 @@ osoby:
   jmeno: Filip Johan
   aliasy:
   - Philipp John
+  - Filip John
   popis: Prokurátor z Göttingenu (podle Zítka), který se odvolal proti propuštění R. Fuellmicha; jméno v přepisech nejisté.
   sledovany: false
   vlastni_stranka: false
@@ -3203,11 +3208,50 @@ osoby:
   jmeno: Zdeňka Pokorná
   aliasy:
   - Zdíša Pokorná
+  - Zdislava Pokorná
   popis: Investigativní novinářka (podle Zítka), která v bitcoinové kauze uváděla nižší částky.
   sledovany: false
   vlastni_stranka: false
 - slug: daniel-knights
   jmeno: Daniel Knights
   popis: Bývalý lékařský ředitel kliniky v Clevelandu, omluvil se očkovaným pacientům (podle Zítka).
+  sledovany: false
+  vlastni_stranka: false
+- slug: general-lucansky
+  jmeno: Lučanský
+  popis: Slovenský generál, zemřel 2020 ve věznici v Prešově; podle Zítka byl zavražděn a případ zametený.
+  sledovany: false
+  vlastni_stranka: false
+- slug: eduard-heger
+  jmeno: Eduard Heger
+  sledovany: false
+  vlastni_stranka: false
+- slug: maria-kolikova
+  jmeno: Mária Kolíková
+  sledovany: false
+  vlastni_stranka: false
+- slug: roman-mikulec
+  jmeno: Roman Mikulec
+  sledovany: false
+  vlastni_stranka: false
+- slug: jaroslav-nad
+  jmeno: Jaroslav Naď
+  sledovany: false
+  vlastni_stranka: false
+- slug: vladimir-lengvarsky
+  jmeno: Vladimír Lengvarský
+  sledovany: false
+  vlastni_stranka: false
+- slug: konstantin-stanko
+  jmeno: Konstantin Stanko
+  sledovany: false
+  vlastni_stranka: false
+- slug: john-f-kennedy-sr
+  jmeno: John F. Kennedy (starší)
+  sledovany: false
+  vlastni_stranka: false
+- slug: doktor-martuci
+  jmeno: „Doktor Martúči“
+  popis: Lékař (podle Zítka), autor textu o parazitech ve vakcínách; jméno v přepisu nejisté.
   sledovany: false
   vlastni_stranka: false
