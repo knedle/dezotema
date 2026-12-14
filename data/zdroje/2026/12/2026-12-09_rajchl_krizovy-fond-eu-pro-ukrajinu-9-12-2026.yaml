@@ -1,0 +1,55 @@
+zdroj:
+  id: 2026-12-09_rajchl_krizovy-fond-eu-pro-ukrajinu-9-12-2026
+  mluvci: rajchl
+  kanal: Jindřich Rajchl
+  titul: Tak teď se podržte – 395 miliard eur z krizového fondu EU pro Ukrajinu (9. 12. 2026)
+  datum: 2026-12-09
+  url: https://www.facebook.com/100063460865205/videos/2159854074897574
+  prepis: prepisy/done/2026-12-09_Jindřich-Rajchl_846K-views-50K-reactions-Tak-teď-se-podržte-ať-neupad.txt
+  delka: "00:03:46"
+  rezim: standard
+  poznamka: 4 min; zpracována všechna témata (automaticky). Stochastický teror nezazněl („šílenci“ na adresu
+    bruselských technokratů je urážka bez výzvy k trestu).
+vyroky:
+- id: rajchl-2026-12-09-01
+  typ: tvrzeni
+  temata:
+  - suverenita-eu
+  - valka-ukrajina-prubeh
+  nadpis: Costa chce Ukrajině otevřít krizový fond EU za 395 mld. eur – po schválení rozpočtu už nepůjde vetovat
+    (Rajchl, 9. 12. 2026)
+  text: |
+    Podle Rajchla chce EU v novém rozpočtu vyčlenit 100 mld. eur na „takzvanou pomoc“ Ukrajině. Tvrdí, že
+    se tam peníze rozkradou a část se ve formě vratek vrátí do kapes evropských politiků. Babiš to podle
+    něj správně odmítl, protože Ukrajina není členem EU. Předseda Evropské rady António Costa navíc
+    navrhuje zpřístupnit Ukrajině krizový fond EU ve výši 395 mld. eur (asi 10 bilionů Kč, „víc než naše
+    roční HDP“). Háček vidí v tom, že rozpočet lze vetovat jen teď. Pokud projde, k uvolnění peněz už bude
+    stačit kvalifikovaná většina a ČR věc neovlivní. Diplomaté podle něj chtějí peníze poslat co nejdřív,
+    hlavně před francouzskými volbami, protože Marine Le Pen by pro to nehlasovala.
+  citace:
+  - text: Takže žádných 100 miliard, přátelé, dalších 395 miliard euro 10 bilionů korun z krizového fondu
+      Evropské unie na Ukrajinu? To se ty lidi už fakt zblázněli?
+    cas: "02:30"
+  osoby:
+  - {osoba: antonio-costa, vztah: negativni, kontext: 'Autor návrhu zpřístupnit Ukrajině krizový fond EU'}
+  - {osoba: andrej-babis, vztah: pozitivni, kontext: 'Chválí ho za odmítnutí 100 mld. eur pro Ukrajinu a vyzývá ho k vetu'}
+  - {osoba: marine-le-pen, vztah: pozitivni, kontext: 'Uvádí ji jako důvod spěchu – sama by pro peníze Ukrajině nehlasovala'}
+- id: rajchl-2026-12-09-02
+  typ: postoj
+  temata:
+  - suverenita-eu
+  - valka-ukrajina-prubeh
+  nadpis: Krizový fond patří členským státům, ne „černé díře jménem Ukrajina“ – Babiš nesmí uhnout (Rajchl,
+    9. 12. 2026)
+  text: |
+    Rajchl návrh absolutně odmítá jako „sebevraždu“ a vyhazování peněz z okna. Krizový fond je podle něj
+    určen pro krize v členských státech, které může v budoucnu potřebovat i ČR. Pokud peníze skončí
+    v „černé díře jménem Ukrajina“, nebudou. Bruselské technokraty a „šílence“ obviňuje z „totální
+    proradnosti“ a z toho, že řídí „bruselskou loď“ do propasti. Doufá, že Babiš „neuhne ani o centimetr“.
+  citace:
+  - text: Absolutní šílenství a ukázka totální proradnosti všech těch evropských technokratů, běrokratů,
+      šílenců, kteří řídí tu bruselskou loď do naprosté propastě.
+    cas: "03:15"
+  osoby:
+  - {osoba: andrej-babis, vztah: pozitivni, kontext: 'Očekává od něj, že návrh nepřipustí'}
+  - {osoba: volodymyr-zelenskyj, vztah: negativni, kontext: '„10 bilionů korun z našich peněz panu Zelenskému fakt poslat nemůžeme“'}
