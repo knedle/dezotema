@@ -1,0 +1,437 @@
+zdroj:
+  id: 2026-12-13_zitko_vecernicek-jen-pockej-13-12-2026-20-20
+  mluvci: zitko
+  kanal: Československo TV2 (jana peterkova official 3)
+  titul: Večerníček Jen počkej! 13/12 20:20 — rodný list jako korporace, energetická farma, Army–Navy, Lavrov a obnova ČSR, Q-drop 55, Čermák „originál“ vs. „figurant“
+  datum: 2026-12-13
+  cas: "20:20"
+  url: https://m.facebook.com/watch/?v=1677680000753527&_rdr
+  prepis: prepisy/done/2026-12-14_Československo-TV2_11-reactions-5-comments-jana-peterkova-official-3-.txt
+  delka: "01:44:24"
+  rezim: standard
+  poznamka: "Vysílání neděle 13. 12. 2026 (třetí adventní neděle; titulek „13/12 VEČERNÍČEK Jen počkej! 20:20“, Zítko v úvodu „máme 13. prosince“; datum v názvu přepisu 14. 12. je datum stažení). Zítko mluví sám. Velká část stopáže je přehrávaný nebo čtený cizí obsah, který se nepřipisuje Zítkovi: kreslená pohádka vlk a zajíc (07:40–21:10), přehrávané kanadské video „Raven z Lasaga Beach“ (22:35–50:30; zapsáno jen, že ho Zítko sdílí a doporučuje, a jeho vsuvky) a čtené příspěvky Míši Nogové (energetická farma, co dělat po smrti, banalita zla; 52:10–1:18:40; zapsáno, že je Zítko čte a doporučuje, plus jeho vlastní vsuvky). Zpracováno všech 12 témat podkladů (26 výroků, z toho 3 predikce a 2 hraniční stoch. teror). Stoch. teror jako hraniční: souhlasné převzetí Lavrovova „zatčení a potrestání“ evropských lídrů, kteří podporovali nacisty na Ukrajině, a demokraté „vzati hákem… přijde bolest“. Jako teror NEzapsáno (rozhodnutí uživatele a urážky bez výzvy): očkovaní jako „zombíci/NPC“ (bezduchá NPCčka), soudce jako „parazit“ (čtený text), vtip o vězních, kteří „uříznou pedofilovi koule“, a urážky (Matovič, „idioti“, „kokoti“ a „kreténi“ z Trenčína, falešný Čermák „úplný debil“, hejtři, fízlové a agenti, šalináci). Nezpracováno: pohádka, úvodní poznámky o florbale, rychlobruslaři Jílkovi a Ledecké, vtip s Goethem, reklama Bewit, pozdrav k svátku Lucie. Přepis je zkomolený (rozsekaný po slovech), citace jsou přejaty bez úprav, časy z přepisu."
+vyroky:
+- id: zitko-2026-12-13-01
+  typ: tvrzeni
+  temata: [kauzy, media-propaganda]
+  nadpis: Zablokovaná stránka „Pavel Zítko“, vysílání z cizí stránky, 60denní lhůta; policie a soudy ho „obtěžují“ (Zítko, 13. 12. 2026)
+  text: |
+    Zítko vysvětluje pauzu ve vysílání tím, že je „neustále obtěžován“ policií, soudy a státními zastupitelstvími, kteří by ho
+    rádi viděli v místnostech, ze kterých se vysílat nedá; příští týden prý bude takovými událostmi „víc než nabitý“. Stránka
+    „Pavel Zítko“ je podle něj zablokovaná pro živé vysílání, proto vysílá z půjčené stránky Jany Peterkové, protože neuplynula
+    60denní lhůta u nově založených stránek (totéž tvrdí o Čermákovi). Na stránce „Pavel Zítko“ je 446 sledujících, plánuje tam
+    přechodné období s vysíláním „na dva telefony“, aby „hejtři, fízlové a agenti“ nevěděli, kam skočit.
+  citace:
+  - text: Pavel, kvé zítko, 446 sledujících tam aktuálně je
+    cas: "04:33"
+  osoby:
+  - {osoba: jana-peterkova, vztah: pozitivni, kontext: "Zapůjčila stránku „jana peterkova official 3“, Zítko jí děkuje"}
+  - {osoba: tomas-cermak, vztah: negativni, kontext: "Podle Zítka by mohl vysílat, protože platí stejná 60denní lhůta jako u něj"}
+  vazby:
+  - {na: zitko-2026-11-15-06, typ: posun}
+- id: zitko-2026-12-13-02
+  typ: postoj
+  temata: [kauzy]
+  nadpis: Podpora „na prstech dvou rukou“, „žádná exilová vláda“, „chcípající kobyla kope nejvíc“ (Zítko, 13. 12. 2026)
+  text: |
+    Na závěr Zítko děkuje podporovatelům, ale tvrdí, že po rozběhnutí „agresivní a zlé kampaně“ by se jejich podpora dala spočítat
+    na prstech dvou rukou, přestože jeho videa za 28 dní vidí „milion plus“; u firmy Bewit je prý podporovatelů 89. Uvádí, že
+    nemá žádnou exilovou vládu, čelí útokům a persekucím policie na domácím hřišti, a že to přibývá, protože „chcípající kobila
+    kope nejvíc“.
+  citace:
+  - text: chcípající kobila kope nejvíc
+    cas: "01:43:58"
+  vazby:
+  - {na: zitko-2026-12-13-01, typ: opakovani}
+- id: zitko-2026-12-13-03
+  typ: tvrzeni
+  temata: [kauzy]
+  nadpis: Zítko o vazbě, odškodnění a trestním oznámení na soudkyni (Zítko, 13. 12. 2026)
+  text: |
+    Zítko připomíná, že je přes dva roky z vazby venku, byl 110 dní vězněn na Slovensku i v Litoměřicích a propuštěn 11. 10. 2024.
+    Stále prý čeká na odškodnění, protože na rozdíl od soudkyně neporušil ani jeden zákon, zatímco ona jich porušila více než deset;
+    trestní oznámení, které na ni podal, je prý dodnes neřešeno.
+  citace:
+  - text: jsem na rozdíl od soudkyně neporušil ani jeden zákon ona jich porušila více jak 10 a podal jsem na ní trestní oznámení který je dodneška neřešeno
+    cas: "01:35:08"
+  vazby:
+  - {na: zitko-2026-11-01-02, typ: opakovani}
+- id: zitko-2026-12-13-04
+  typ: tvrzeni
+  temata: [covid-vakciny]
+  nadpis: Vyškovská nemocnice hraje covidiádu, dokud lékaři hrají hru na „nikdy neizolovaný vir“; exozomy jsou výměšky otrávené buňky (Zítko, 13. 12. 2026)
+  text: |
+    Zítko opakuje, že Vyškovská nemocnice „hraje covidiádu“, dokud s ní lékaři virologové, epidemiologové a vakcinologové budou
+    hrát „hru na nikdy neizolovaný vir covid-19“. Chce, aby exozomy byly konečně nazývány pravými jmény (výměšky otrávené buňky)
+    a skončilo strašení, že na člověka může virus „spoza rohu skočit“.
+  citace:
+  - text: tuhle tu hru na nikdy neizolovaný vir covid-19, no tak to budou hrát dál.
+    cas: "02:32"
+  vazby:
+  - {na: zitko-2026-12-12-66, typ: opakovani}
+- id: zitko-2026-12-13-05
+  typ: tvrzeni
+  temata: [covid-vakciny, konspirace-ceskoslovensko]
+  nadpis: Plandemie nikdy neizolovaného viru jako útok na starší, „vygumování paměti národa“ a zlikvidování příjemců důchodů (Zítko, 13. 12. 2026)
+  text: |
+    Zítko tvrdí, že do korporací Česko a Slovensko byli „zavlečeni“ původní československé obyvatelé a že plandemie „nikdy
+    neizolovaného viru SARS-CoV-2“ se snažila tyto obyvatele vyhladit včetně povinného očkování zaměřeného na starší bezbranné,
+    aby byla „vygumována paměť národa“ a zlikvidovali se zároveň příjemci důchodů, i formou důchodové reformy. Ve vsuvce do
+    cizího videa dodává, že FDA, CDC a WHO byly zneužity k vytvoření „plandemie“, která byla útokem na lidstvo a nástrojem
+    depopulace, genocidy a sterilizace.
+  citace:
+  - text: aby byla vygumována paměť národa a tak aby zlikvidovali současně i to co by byly povinni vyplácet
+    cas: "51:46"
+  vazby:
+  - {na: zitko-2026-11-27-21, typ: opakovani}
+  - {na: zitko-2026-11-30-10, typ: opakovani}
+- id: zitko-2026-12-13-06
+  typ: tvrzeni
+  temata: [konspirace-ceskoslovensko]
+  nadpis: "Rodný list jako základ podvodů: z člověka „právní fikce“, korporace Česko a Slovensko, „akcionáři“ Slovenska (Zítko, 13. 12. 2026)"
+  text: |
+    Zítko uvádí kanadské video jako vysvětlení, jak z lidí rodným listem vytvořili „právní fikci“ místo živého narozeného člověka
+    a jak byla „oklamána“ jejich matka; na to prý navazovaly další podvody včetně „ukradení a rozdělení Československa“. Ve vsuvce
+    tvrdí, že Matovičovy výroky o 5,5 milionu „akcionářů“ Slovenska vycházejí z tohoto systému, a že ti, kdo radí „přestřihnout
+    občanku“ nebo rozvázat občanskoprávní svazek, jsou „idioti“, protože člověk se majetkem korporace stává okamžikem vystavení
+    rodného listu. Podle něj princip podvodu spočíval v tom, že se Československo nejprve rozdělilo a teprve poté byly vytvořeny
+    korporace Česko a Slovensko, do nichž „zavlekli“ původní obyvatele.
+  citace:
+  - text: kdy z vás vytvořili právní fikci místo živého človíčka narozeného
+    cas: "06:11"
+  - text: okamžikem vystavení rodného listu se stáváte majetkem korporace
+    cas: "31:50"
+  osoby:
+  - {osoba: igor-matovic, vztah: negativni, kontext: "Zítko ho označuje za „jebnutého“ a vykládá jeho slova o 5,5 milionu akcionářů Slovenska jako důsledek systému korporací"}
+  vazby:
+  - {na: zitko-2026-11-23-04, typ: opakovani}
+  - {na: zitko-2026-12-01-03, typ: opakovani}
+- id: zitko-2026-12-13-07
+  typ: postoj
+  temata: [konspirace-ceskoslovensko]
+  nadpis: Zítko sdílí a doporučuje video „Raven z Lasaga Beach“ o rodném listu, svěřenském fondu a korporacích (13. 12. 2026)
+  text: |
+    Zítko pouští dva díly kanadského videa (díly 10 a 11 série „101 probuzení“), které podle něj shrnuje „podvod spáchaný na vaší
+    maminku“ a obchodování s rodnými listy jako základ námořního práva a podvodně založených korporací. Doporučuje, aby si video
+    pomalejší pustili opakovaně, a souhlasí s jeho jádrem: že rodný list z člověka dělá obchodovatelnou korporátní entitu. Obsah videa
+    (rodiče jako „správci“, vláda jako „beneficient“, jméno velkými písmeny) je cizí výklad, který Zítko jen přehrává.
+  citace:
+  - text: tak aby jsme to tak nějak měli zhrknutý dohromady pro ty který trošku pomalej chápou tak si to můžou pustit opakovaně
+    cas: "22:10"
+  vazby:
+  - {na: zitko-2026-12-13-06, typ: souhlas}
+- id: zitko-2026-12-13-08
+  typ: tvrzeni
+  temata: [rodina-deti, konspirace-deep-state-qanon]
+  nadpis: "Migranti, ztracené děti a adrenochrom: „8 milionů dětí ročně“, Haiti (Zítko, 13. 12. 2026)"
+  text: |
+    Ve vsuvce do cizího videa Zítko tvrdí, že v Americe byli zneužíváni migranti, kteří hlasovali, a že se ztrácely děti, které byly
+    „zdrojem výroby adrenochromu“ pro pedofilní entity. Podle něj se ročně ztrácí na zemi zhruba 8 milionů dětí („dohledatelný fakt
+    z více zdrojů“) a válečné konflikty a katastrofy byly „vítány“; na Haiti se prý ztratilo 500 tisíc dětí.
+  citace:
+  - text: ztrácelo se ročně na zemi zhruba 8 milionů dětí ročně tohle je dohledatelný fakt z více zdrojů
+    cas: "39:37"
+  vazby:
+  - {na: zitko-2026-11-29-19, typ: opakovani}
+- id: zitko-2026-12-13-09
+  typ: tvrzeni
+  temata: [konspirace]
+  nadpis: Peníze od roku 1971 vznikají vršením dluhu, Fed 1913 a „výlet na Titanicu“ (Zítko, 13. 12. 2026)
+  text: |
+    Zítko ve vsuvce, s odkazem na Mika Maloneyho (Tajemství peněz 4), tvrdí, že „bankovní otrokářský systém“ vytváří od roku 1971
+    peníze vršením dluhu bez krytí zlatem či stříbrem a že proto byl v roce 1913 vytvořen Federal Reserve; odpůrci systému byli
+    podle něj odstraněni „výletem na parníku Titanic“.
+  citace:
+  - text: odstranit odpůrce tohoto systému výletem na parníku Titanic
+    cas: "44:10"
+  osoby:
+  - {osoba: mike-maloney, vztah: pozitivni, kontext: "Zítko se odvolává na jeho Tajemství peněz 4"}
+- id: zitko-2026-12-13-10
+  typ: predikce
+  temata: [konspirace-deep-state-qanon]
+  nadpis: Zítko — kvantový finanční účet bude lidem vracen na základě „vibrací“ a přednastaven v Q-phonu (13. 12. 2026)
+  text: |
+    Ve vsuvce do cizího videa Zítko říká, že kolaterální účet, na kterém se obchodováním rodným listem „zhodnocují“ miliony dolarů,
+    „bude lidem teď vracen“: kvantový finanční účet bude vrácen jedincům podle jejich „vibrací“, přednastaven ve „Q-phonu“ a
+    čerpat se bude v zemi narození. Horizont neurčuje.
+  citace:
+  - text: kvantový finanční účet bude vracen jedincům na základě jejich vibrací jejich energie už to bude připraveno a přednastaveno ve vašem Q-phone
+    cas: "40:41"
+  vazby:
+  - {na: zitko-2026-11-13-06, typ: opakovani}
+  predikce:
+    horizont: neurčeno
+    stav: ceka
+- id: zitko-2026-12-13-11
+  typ: postoj
+  temata: [konspirace]
+  nadpis: "Energetická „farma“: lidé jako potrava neviditelných správců, klíčem je „stát se nestravitelným“ (Zítko čte Míšu Nogovou, 13. 12. 2026)"
+  text: |
+    Zítko čte příspěvek Míši Nogové a doporučuje ho: lidé jsou podle něj „lidská farma“, svět továrna na emoce a systém „žije z tvé
+    reakce“, proto prý východiskem není bojovat, ale „stát se nestravitelným“ a nenaskakovat na provokace. Od sebe přidává, že v
+    komentářích je „množství kokotů ze Strančína, Odinut“, kteří tu šest let nepřetržitě tahají energii (rozčílení krmí systém),
+    a že „hlídači“ systému nemají duši, jako lidé z experimentu „vstávání na písknutí“, který pouštěl den předtím, a přiznává, že i
+    on s udržením klidu „měl problém“.
+  citace:
+  - text: jsme ceným zdrojem pro neviditelné zprávce o kterých si mysleli že se nikdy nedozvíte
+    cas: "54:33"
+  - text: já uznávám že i já jsem s tímhletím měl problém a někdy ten problém se vyklube i v dnešní době a každej se to může učit
+    cas: "01:01:37"
+  osoby:
+  - {osoba: misa-nogova, vztah: pozitivni, kontext: "Zítko čte její příspěvky a doporučuje je"}
+  - {osoba: sas-z-trencina, vztah: negativni, kontext: "Označeni za „kokoty“, kteří prý léta vytahují z lidí energii"}
+  vazby:
+  - {na: zitko-2026-11-26-02, typ: souhlas}
+- id: zitko-2026-12-13-12
+  typ: tvrzeni
+  temata: [konspirace-ceskoslovensko]
+  nadpis: Z 17 % „kristovského typu“ a bezduchých NPC nelze složit víc než 7 milionů Čechoslováků (Zítko, 13. 12. 2026)
+  text: |
+    Zítko, při čtení dalšího příspěvku Míši Nogové, uvádí, že na „našem území“ je neobvykle vysoký podíl (17 %) lidí „kristovského
+    typu“ (v Číně 0,08 %), ale většinu tvoří „bezduchá NPCčka“, která vstávají na písknutí a opičí se po okolí. Podle něj je
+    z toho proto sestavit nadpoloviční počet Čechoslováků, víc než 7 milionů, nerealizovatelné a „cesta do slepé uličky“.
+  citace:
+  - text: podstatně víc je těch bezduchých NPCček který vstávají na písknutí a dělají jako v opice to co vidějí okolo
+    cas: "01:02:38"
+  osoby:
+  - {osoba: misa-nogova, vztah: pozitivni, kontext: "Zítko čte její příspěvek o 17 % lidí kristovského typu"}
+  vazby:
+  - {na: zitko-2026-12-12-73, typ: opakovani}
+- id: zitko-2026-12-13-13
+  typ: postoj
+  temata: [konspirace]
+  nadpis: Zítko sdílí text „Co dělat po smrti fyzického těla“ — tunel světla jako „recyklační brána“ matrixu (13. 12. 2026)
+  text: |
+    Zítko čte a sdílí text o tom, že tunel světla, hologramy příbuzných a „duchovní průvodci“ po smrti jsou simulace a pasti
+    matrixu a duše se má vrátit ke zdroji, ne do „inkarnační farmy“. Vlastní vsuvkou přidává, že světlo na konci tunelu uvidí
+    ten, kdo si „dá sedm žahanců biologické zbraně“. Autorství a obsah textu je cizí; Zítko ho podává jako další střípek skládačky.
+  citace:
+  - text: dej si jednu dvě tři čtyři sedm žahanců biologické zbraně a uvidíš ten tunel a na konci světlo
+    cas: "01:07:17"
+  osoby:
+  - {osoba: misa-nogova, vztah: pozitivni, kontext: "Zítko čte její text o smrti a reinkarnační pasti"}
+- id: zitko-2026-12-13-14
+  typ: postoj
+  temata: [konspirace, media-propaganda]
+  nadpis: Zítko sdílí text „Banalita zla“ a „Vše, co tě naučili ve škole, je lež“ (13. 12. 2026)
+  text: |
+    Zítko čte text Míši Nogové, podle něhož je mnohem větší hrozbou pro lidstvo „dobrý člověk, který věří v autoritu“, než
+    doopravdy zlý, a navazuje, že to bylo vidět v experimentu „vstávání na písknutí“. Následuje čtený text o tom, že „vše, co tě
+    naučili ve škole, je lež“ (éter, obři, mohyly, pyramidy, mumie ve Velkém kaňonu, „stacionární nepohyblivá rovina“ Země a
+    dějepis „založený na víře v kouli rotující strašně rychle“). Hranice mezi čteným textem a Zítkovými slovy není z přepisu
+    jasná; na Zítka se tedy vztahuje jen to, že text sdílí a předává dál.
+  citace:
+  - text: doopravdy zlí lidé představují pro lidstvo mnohem menší hrozbu než v zásadě dobrí lidé kteří věří v autoritu
+    cas: "01:16:28"
+  osoby:
+  - {osoba: misa-nogova, vztah: pozitivni, kontext: "Zítko čte její text Banalita zla"}
+- id: zitko-2026-12-13-15
+  typ: tvrzeni
+  temata: [konspirace-deep-state-qanon]
+  nadpis: Army–Navy jako součást „veřejného souhlasu“ a Great Awakening; zelené dresy znamenají „rozjeto“; „spravedlnost pro zrádce“ (Zítko, 13. 12. 2026)
+  text: |
+    Zítko vykládá americký fotbalový zápas Army–Navy (27:24 pro armádu) jako součást „představení“ a „pokračování veřejného souhlasu
+    s tím, co nakonec se tady bude dít“, tedy součást Great Awakening. Tvrdí, že Trump „má černou rukavici“ a „bude řádit jako černá
+    ruka“, že poprvé v historii nosila armáda zelené dresy („zelená znamená rozjeto, je to stejnej pokyn jako na semaforu“), že
+    Trumpa uvítali jako vítěze a hrdinu při přeletu Air Force One a že četná „sedmnáctka“ (poločas 17:17, 17 bodů ve druhém
+    poločase, Ledecká) je symbolika: „spravedlnost pro zrádce přichází, panika ve Washingtonu“.
+  citace:
+  - text: zelená znamená rozjeto je to stejnej pokyn jako na semaforu
+    cas: "01:25:14"
+  - text: součást pokračování veřejného souhlasu s tím co nakonec se tady bude dít
+    cas: "01:19:24"
+  osoby:
+  - {osoba: donald-trump, vztah: pozitivni, kontext: "Podle Zítka „černá ruka“, uvítaný jako vítěz a hrdina, hlavní postava symboliky zápasu"}
+  vazby:
+  - {na: zitko-2026-12-12-60, typ: souhlas}
+- id: zitko-2026-12-13-16
+  typ: tvrzeni
+  temata: [konspirace-deep-state-qanon]
+  nadpis: Nejvyšší soud USA dal Trumpovi „úplnou moc“, čistka ve výkonné moci se „právě začíná“; pravomoci FBI (Zítko, 13. 12. 2026)
+  text: |
+    Zítko označuje za „mimořádnou zprávu“, že Nejvyšší soud USA dal Trumpovi „úplnou moc“ a že čistka ve výkonné moci se právě
+    začíná. Podle něj je Trump kromě vrchního velitele armády nyní díky vyznamenání Kashe Patela také v FBI a může používat její
+    pravomoci. Přepis je na tomto místě zkomolený.
+  citace:
+  - text: nejvyšší soud USA dal Trumpovi úplnou moc a čistka ve výkonné moci se právě začíná
+    cas: "01:20:09"
+  osoby:
+  - {osoba: donald-trump, vztah: pozitivni, kontext: "Podle Zítka má od Nejvyššího soudu „úplnou moc“ a pravomoci FBI"}
+  - {osoba: kash-patel, vztah: pozitivni, kontext: "Zítko ho uvádí v souvislosti s Trumpovou rolí v FBI"}
+  vazby:
+  - {na: zitko-2026-12-12-57, typ: posun}
+- id: zitko-2026-12-13-17
+  typ: tvrzeni
+  temata: [konspirace-ceskoslovensko, valka-ukrajina-prubeh]
+  nadpis: Lavrov a návrat „před rok 1997“; třetí moment — mírová smlouva vítězných mocností, čl. 106 a 107 Charty OSN, „Rusko není agresor“ (Zítko, 13. 12. 2026)
+  text: |
+    Zítko přebírá, že Rusko „z Moskvy jasně říká“, že se vše vrátí před rok 1997, až do obnovy a zpětvzetí Československa, které
+    je „stabilizačním faktorem energetickým“ a jehož území podle něj garantuje Zlatá bula sicilská z roku 1212. Existují prý „tři
+    momenty“: výsledek první světové války (Versailles), ukotvení ČSR po druhé světové válce včetně „nespochybnitelné platnosti
+    Benešových dekretů“ a nyní uzavření mírové smlouvy vítěznými mocnostmi (po druhé světové válce bylo jen příměří). Tu podle
+    něj uzavřely 18.–19. listopadu v Šen-čenu Rusko, USA a Čína, zatímco Anglie a Francie se „diskvalifikovaly podporou
+    nacistického režimu na Ukrajině“. Odvolává se na čl. 106 a 107 Charty OSN a „rozsudek u Harabina“ z 13. 1. 2026, podle nichž
+    „Rusko není agresor“ a má právo zasáhnout proti nacismu a fašismu kdekoliv bez souhlasu ostatních vítězných mocností.
+  citace:
+  - text: Rusko není agresor takhle rozhodli i na půdě Evropského soudu
+    cas: "01:23:38"
+  - text: třetí moment bude uzavření mírové smlouvy
+    cas: "01:22:56"
+  osoby:
+  - {osoba: sergej-lavrov, vztah: pozitivni, kontext: "Zítko souhlasně přebírá jeho výrok"}
+  vazby:
+  - {na: zitko-2026-12-12-50, typ: posun}
+  - {na: zitko-2026-12-12-75, typ: opakovani}
+- id: zitko-2026-12-13-18
+  typ: predikce
+  temata: [konspirace-ceskoslovensko, valka-ukrajina-prubeh]
+  nadpis: Zítko — mírová smlouva vítězných mocností a „obnova a zpětvzetí“ Československa, vše se „vrátí před rok 1997“ (13. 12. 2026)
+  text: |
+    Zítko podává jako Moskvou ohlášené, že se vše vrátí před rok 1997 a Československo bude obnoveno, a že nyní „nastane třetí
+    moment“ — uzavření mírové smlouvy vítěznými mocnostmi. Horizont neurčuje.
+  citace:
+  - text: vše se vrátí před rok 1997 od tohoto data je to už kousek do roku 1990 do obnovy a zpět vzetí našeho Československa
+    cas: "01:21:00"
+  vazby:
+  - {na: zitko-2026-11-18-05, typ: opakovani}
+  predikce:
+    horizont: neurčeno
+    stav: ceka
+- id: zitko-2026-12-13-19
+  typ: stoch-teror
+  temata: [valka-ukrajina-prubeh]
+  nadpis: "Lavrov: evropští lídři podporující nacisty na Ukrajině „budou zatčení a potrestaní“ (Zítko podává souhlasně, 13. 12. 2026)"
+  text: |
+    Zítko souhlasně přebírá výrok, který přisuzuje Sergeji Lavrovovi: všichni evropští lídři, kteří podporovali „nacisty na
+    Ukrajině“, budou zatčeni a potrestáni a nikdo se neschová; sám ho označuje za „naprosto srozumitelný“. Terč je vymezený
+    skupinou a jde o výzvu k trestu bez popisu násilí; hraniční.
+  citace:
+  - text: všichni evropští lídři kteří podporovali nacisty na Ukrajině budou zatčení a potrestání všichni na celém světě nikdo se neschová
+    cas: "01:20:49"
+  osoby:
+  - {osoba: sergej-lavrov, vztah: pozitivni, kontext: "Zítko souhlasně cituje jeho výrok o zatčení evropských lídrů"}
+  vazby:
+  - {na: zitko-2026-12-02-14, typ: opakovani}
+  teror:
+    terc: evropští lídři, kteří podporovali „nacisty na Ukrajině“
+    hranicni: true
+- id: zitko-2026-12-13-20
+  typ: tvrzeni
+  temata: [valka-ukrajina-prubeh, konspirace-deep-state-qanon]
+  nadpis: Trump 23 dní na Floridě, G20 v Miami s Ruskem a bez Zelenského (Zítko, 13. 12. 2026)
+  text: |
+    Zítko uvádí, že se Trump přestěhoval na 23 dní do Mar-a-Lago na Floridu, kde probíhá G20, a že na otázku, zda tam bude
+    Zelenskyj, odpověděl „v žádném případě ne“; u Putina prý není jasné, zda se zúčastní osobně, nebo telefonicky. Titulek
+    vysílání uvádí „G20 v Miami s Ruskem, ale bez Ukrajiny“.
+  citace:
+  - text: Donald Trump na dotaz jestli tam bude Zelenský tak říkal že v žádném případě ne
+    cas: "01:28:17"
+  osoby:
+  - {osoba: donald-trump, vztah: pozitivni, kontext: "Podle Zítka odpověděl, že Zelenskyj na G20 nebude"}
+  - {osoba: volodymyr-zelenskyj, vztah: neutralni, kontext: "Podle Trumpa (v podání Zítka) na G20 v Miami nebude"}
+  - {osoba: vladimir-putin, vztah: neutralni, kontext: "Zítko neví, zda bude na G20 osobně, nebo telefonicky"}
+  vazby:
+  - {na: zitko-2026-12-12-51, typ: opakovani}
+- id: zitko-2026-12-13-21
+  typ: predikce
+  temata: [konspirace-deep-state-qanon, volby-2026]
+  nadpis: "Zítko — Q-drop 55: do 18. prosince je časové okno, aby demokraté byli „vzati hákem“ za volební podvod (13. 12. 2026)"
+  text: |
+    Zítko cituje „Q-drop 55“ (bouře je nad námi, armáda je rozmístěna ve všech amerických státech) a tvrdí, že do 18. prosince je
+    časové okno, aby demokraté byli „vzati hákem“ za údajný podvod a ukradení voleb 3. listopadu; poté „přijde bolest“.
+  citace:
+  - text: do 18. prosince je časové okno aby vzali hákem demokraty za ten podvod a ukradení voleb poločasových 3. listopadu
+    cas: "01:28:57"
+  osoby:
+  - {osoba: donald-trump, vztah: pozitivni, kontext: "Podle Zítka jde o jeho „vojenskou operaci“ proti volebním podvodníkům"}
+  vazby:
+  - {na: zitko-2026-12-12-62, typ: opakovani}
+  predikce:
+    horizont: do 18. 12. 2026 (5 dní)
+    horizont_do: 2026-12-18
+    stav: ceka
+- id: zitko-2026-12-13-22
+  typ: tvrzeni
+  temata: [volby-2026, konspirace-deep-state-qanon]
+  nadpis: Demokraté „ukradli a podvedli“ volby 3. listopadu; „děti nejsou na prodej“ jako důvod vojenské operace (Zítko, 13. 12. 2026)
+  text: |
+    Zítko tvrdí, že demokraté při volbách 3. listopadu „ukradli a podvedli nehorázným způsobem“ a že hlasovalo víc voličů, než
+    bylo obyvatel státu. Podle něj „vždycky šlo o děti a boží děti nejsou na prodej“ a to je „další jednoznačný fakt“, proč se děje
+    celosvětová vojenská operace.
+  citace:
+  - text: vždycky vždycky šlo o děti a boží děti nejsou na prodej to je další jednoznačný fakt proč se děje tato vojenská operace celosvětová
+    cas: "01:30:02"
+  vazby:
+  - {na: zitko-2026-12-12-69, typ: opakovani}
+- id: zitko-2026-12-13-23
+  typ: stoch-teror
+  temata: [volby-2026, konspirace-deep-state-qanon]
+  nadpis: Demokraté „vzati hákem“ za volební podvod, „teď přijde bolest“ (Zítko, 13. 12. 2026)
+  text: |
+    Zítko v rámci výkladu Q-dropu 55 říká, že do 18. prosince je okno, aby demokraté byli „vzati hákem“ za údajný volební podvod,
+    a že „teď přijde bolest“; předtím dodává „spravedlnost pro zrádce přichází, panika ve Washingtonu“. Terč je skupina (američtí
+    demokraté), trest je naznačen bez popisu konkrétního násilí a bez dehumanizace; hraniční.
+  citace:
+  - text: do 18. prosince je časové okno aby vzali hákem demokraty za ten podvod a ukradení voleb
+    cas: "01:28:57"
+  - text: a teď přijde bolest
+    cas: "01:29:36"
+  vazby:
+  - {na: zitko-2026-12-12-70, typ: opakovani}
+  teror:
+    terc: američtí demokraté
+    hranicni: true
+- id: zitko-2026-12-13-24
+  typ: tvrzeni
+  temata: [kauzy, konspirace-ceskoslovensko]
+  nadpis: Čermák „originál“ vs. „figurant“ — fotografie jizvy, víček a výšky jako důkaz dvojníka (Zítko, 13. 12. 2026)
+  text: |
+    Zítko ukazuje porovnání dvou fotografií: vlevo „originál Tomáš Čermák“ s rovnou a hlubší jizvou, vpravo „figurant vypuštěný
+    24. září z Liberce“, jehož jizva je „zkroucená ještěrka“ končící na spodním víčku, který je o 10 cm nižší, má make-up, „po
+    liftingu“ vytažená víčka a pravděpodobně kontaktní čočky. Jizva se podle něj „vězněním ani ničím jiným nemůže změnit“; vtipkuje,
+    že v Liberci mají „specializované oddělení plastické chirurgie“. Říká, že mu to potvrdily i ženy, které fotky zkoumaly, a že
+    fotky publikoval Jozef Zapletal.
+  citace:
+  - text: vlevo je originál Tomáš Čermák a vpravo falešný fake Čermák
+    cas: "01:37:44"
+  - text: ta jizva se vám vězněním ani ničím jiným nemůže takovýmhle způsobem změnit
+    cas: "01:32:25"
+  osoby:
+  - {osoba: tomas-cermak, vztah: negativni, kontext: "Podle Zítka je propuštěný Čermák „figurant“; k „originálu“ neutrální"}
+  vazby:
+  - {na: zitko-2026-11-04-01, typ: posun}
+- id: zitko-2026-12-13-25
+  typ: tvrzeni
+  temata: [kauzy, media-propaganda]
+  nadpis: Šalináci v „Liščí noře“ věří dvojníkovi, lhaní prý stojí „140 korun měsíčně“; Bernardy a „MK Ultra“ (Zítko, 13. 12. 2026)
+  text: |
+    Zítko tvrdí, že dvojníkovi věří i „nejchytřejší“ skupina na tuzemském internetu, „šalináci v Liščí noře“, a spekuluje, zda
+    na ně Renata Bernardy neudělala „MK Ultra“ nebo brainwashing. Podle něj platí lidi za lhaní a manipulace 140 korun měsíčně, o
+    10 korun méně než za „lhaní na ČT“, a o tyto poplatky jde „Šalingradu“ nejvíc.
+  citace:
+  - text: za to lhaní a manipulace na Šalingradu platí lidi 140 korun měsíčně což je o 10 korun míň než lhaní na naší nedodržující zákon o ČT
+    cas: "01:36:17"
+  osoby:
+  - {osoba: renata-bernardy, vztah: negativni, kontext: "Zítko spekuluje, zda šalinákům neudělala „MK Ultra“ či brainwashing"}
+  vazby:
+  - {na: zitko-2026-10-27-07, typ: opakovani}
+- id: zitko-2026-12-13-26
+  typ: tvrzeni
+  temata: [kauzy]
+  nadpis: "„Není to on“: Čermák nevysílá, nesešel se 1. 11., Zítkův telefon je odposloucháván — „obvinění jako vyšité“ (Zítko, 13. 12. 2026)"
+  text: |
+    Zítko uvádí, že „originál“ Čermák se odmítl setkat naživo 1. listopadu v Holíšově, ač to měl „100 metrů do hospody“, a už
+    víc než 14 dnů nevysílá, ač je jeho profil starší než 60 dnů, takže „každé další video je jen další nezvratný důkaz, že to
+    není on“. Tvrdí, že originál by nikdy nevypustil policejní obvinění „jako vyšité“, které přes tři týdny (od 24. září do 17. 10.)
+    vymýšleli „fízlové a agenti“, a že původní Čermákovo číslo z roku 2023 je dva a půl měsíce „hluché“. Jeho vlastní telefon je
+    podle něj odposloucháván policií 24 hodin denně, takže by šlo kontakt „vytrasovat podle GPS“, a to že mu Čermák volal, mohou
+    věřit jen „šalináci“.
+  citace:
+  - text: každé další video je jen další nezvratný důkaz toho že to není on
+    cas: "01:38:57"
+  - text: originál Tomáš Čermák by nikdy nevypustil policejní obvinění jako vyšité
+    cas: "01:39:26"
+  osoby:
+  - {osoba: tomas-cermak, vztah: negativni, kontext: "Podle Zítka „falešný Čermák“, který nevysílá a nesešel se v Holíšově"}
+  vazby:
+  - {na: zitko-2026-12-13-24, typ: opakovani}
